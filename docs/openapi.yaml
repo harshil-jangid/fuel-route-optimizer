@@ -3,29 +3,23 @@ info:
   title: Fuel Route Planner API
   version: 1.0.0
   description: >
-    Plans a US truck route and the cheapest fuel stops for a vehicle with a
-    500-mile range at 10 miles per gallon.
+    Plans a US truck route and the fuel stops for a vehicle with a 500-mile
+    range at 10 miles per gallon. Stops minimize cost by default; other
+    strategies and route preferences are selectable per request.
 servers:
   - url: http://localhost:8000
 paths:
   /api/v1/route-plan:
     get:
       operationId: getRoutePlan
-      summary: Plan a route with cost-optimal fuel stops
+      summary: Plan a route with fuel stops
       parameters:
         - $ref: '#/components/parameters/Start'
         - $ref: '#/components/parameters/Finish'
-        - name: start_fuel_gallons
-          in: query
-          required: false
-          description: >
-            Fuel in the tank at the start. Defaults to 0: the truck leaves empty
-            and buys its first fuel at the cheapest station near the start.
-          schema:
-            type: number
-            minimum: 0
-            maximum: 50
-            default: 0
+        - $ref: '#/components/parameters/Strategy'
+        - $ref: '#/components/parameters/RoutePreference'
+        - $ref: '#/components/parameters/StopPenalty'
+        - $ref: '#/components/parameters/StartFuel'
       responses:
         '200':
           description: Route, fuel stops and total cost
@@ -58,6 +52,10 @@ paths:
       parameters:
         - $ref: '#/components/parameters/Start'
         - $ref: '#/components/parameters/Finish'
+        - $ref: '#/components/parameters/Strategy'
+        - $ref: '#/components/parameters/RoutePreference'
+        - $ref: '#/components/parameters/StopPenalty'
+        - $ref: '#/components/parameters/StartFuel'
       responses:
         '200':
           description: Leaflet page with the route line and a marker per stop
@@ -115,6 +113,47 @@ components:
       examples:
         city:
           value: Dallas, TX
+    Strategy:
+      name: strategy
+      in: query
+      required: false
+      description: How fuel stops are chosen. See docs/06-algorithms.md.
+      schema:
+        type: string
+        enum: [cheapest, cheapest-exact, fewest-stops]
+        default: cheapest
+    RoutePreference:
+      name: route
+      in: query
+      required: false
+      description: Route preference passed to the routing provider.
+      schema:
+        type: string
+        enum: [fastest, shortest]
+        default: fastest
+    StopPenalty:
+      name: stop_penalty
+      in: query
+      required: false
+      description: >
+        Dollars added per stop when comparing plans. Used by cheapest-exact
+        only; ignored by other strategies.
+      schema:
+        type: number
+        minimum: 0
+        default: 0
+    StartFuel:
+      name: start_fuel_gallons
+      in: query
+      required: false
+      description: >
+        Fuel in the tank at the start. Defaults to 0: the truck leaves empty
+        and buys its first fuel at the cheapest station near the start.
+      schema:
+        type: number
+        minimum: 0
+        maximum: 50
+        default: 0
   responses:
     Problem:
       description: Error in RFC 9457 problem details format
@@ -233,7 +272,9 @@ components:
           type: number
     Meta:
       type: object
-      required: [cache, routing_calls, routing_provider, data_checksum, took_ms]
+      required:
+        [cache, routing_calls, routing_provider, strategy, route_preference, data_checksum,
+         took_ms]
       properties:
         cache:
           type: string
@@ -245,6 +286,12 @@ components:
         routing_provider:
           type: string
           examples: [openrouteservice]
+        strategy:
+          type: string
+          examples: [cheapest]
+        route_preference:
+          type: string
+          enum: [fastest, shortest]
         data_checksum:
           type: string
         took_ms:
@@ -289,6 +336,10 @@ components:
           type: number
         retry_after_seconds:
           type: integer
+        valid_strategies:
+          type: array
+          items:
+            type: string
   examples:
     ChicagoToDallas:
       summary: Shape only; numbers are placeholders, not real results
@@ -333,5 +384,7 @@ components:
           cache: miss
           routing_calls: 1
           routing_provider: openrouteservice
+          strategy: cheapest
+          route_preference: fastest
           data_checksum: 3f9a2c1e
           took_ms: 640
