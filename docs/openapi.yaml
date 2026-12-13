@@ -63,7 +63,13 @@ paths:
             text/html:
               schema:
                 type: string
+        '400':
+          $ref: '#/components/responses/Problem'
         '422':
+          $ref: '#/components/responses/Problem'
+        '429':
+          $ref: '#/components/responses/Problem'
+        '503':
           $ref: '#/components/responses/Problem'
   /healthz:
     get:
@@ -85,13 +91,15 @@ paths:
                     type: integer
                   data_checksum:
                     type: string
+        '503':
+          $ref: '#/components/responses/Problem'
 components:
   parameters:
     Start:
       name: start
       in: query
       required: true
-      description: '"City, ST", a US street address, or "lat,lng".'
+      description: '"City, ST", a 5-digit US ZIP code, a US street address, or "lat,lng".'
       schema:
         type: string
         minLength: 2
@@ -99,13 +107,15 @@ components:
       examples:
         city:
           value: Chicago, IL
+        zip:
+          value: '60601'
         coordinates:
           value: 41.8781,-87.6298
     Finish:
       name: finish
       in: query
       required: true
-      description: '"City, ST", a US street address, or "lat,lng".'
+      description: '"City, ST", a 5-digit US ZIP code, a US street address, or "lat,lng".'
       schema:
         type: string
         minLength: 2
@@ -129,8 +139,8 @@ components:
       description: Route preference passed to the routing provider.
       schema:
         type: string
-        enum: [fastest, shortest]
-        default: fastest
+        enum: [recommended, fastest, shortest]
+        default: recommended
     StopPenalty:
       name: stop_penalty
       in: query
@@ -198,6 +208,46 @@ components:
             maxItems: 2
             items:
               type: number
+    GeoJsonPoint:
+      type: object
+      required: [type, coordinates]
+      properties:
+        type:
+          type: string
+          const: Point
+        coordinates:
+          type: array
+          description: '[lng, lat]'
+          minItems: 2
+          maxItems: 2
+          items:
+            type: number
+    GeoJsonFeature:
+      type: object
+      required: [type, geometry, properties]
+      properties:
+        type:
+          type: string
+          const: Feature
+        geometry:
+          oneOf:
+            - $ref: '#/components/schemas/LineString'
+            - $ref: '#/components/schemas/GeoJsonPoint'
+        properties:
+          type: object
+          additionalProperties: true
+    FeatureCollection:
+      type: object
+      required: [type, features]
+      description: Complete route and stop overlay compatible with geojson.io and Leaflet
+      properties:
+        type:
+          type: string
+          const: FeatureCollection
+        features:
+          type: array
+          items:
+            $ref: '#/components/schemas/GeoJsonFeature'
     Route:
       type: object
       required: [distance_miles, duration_hours, geometry]
@@ -273,8 +323,8 @@ components:
     Meta:
       type: object
       required:
-        [cache, routing_calls, routing_provider, strategy, route_preference, data_checksum,
-         took_ms]
+        [cache, routing_calls, geocoding_calls, routing_provider, strategy, route_preference,
+         data_checksum, took_ms]
       properties:
         cache:
           type: string
@@ -282,7 +332,13 @@ components:
         routing_calls:
           type: integer
           minimum: 0
-          maximum: 3
+          maximum: 1
+          description: External routing API calls made for this request (0 on route or plan cache hit)
+        geocoding_calls:
+          type: integer
+          minimum: 0
+          maximum: 2
+          description: External geocoding API calls made for street-address fallback
         routing_provider:
           type: string
           examples: [openrouteservice]
@@ -291,14 +347,14 @@ components:
           examples: [cheapest]
         route_preference:
           type: string
-          enum: [fastest, shortest]
+          enum: [recommended, fastest, shortest]
         data_checksum:
           type: string
         took_ms:
           type: integer
     RoutePlan:
       type: object
-      required: [start, finish, route, fuel_stops, summary, map_url, meta]
+      required: [start, finish, route, geojson, fuel_stops, summary, map_url, meta]
       properties:
         start:
           $ref: '#/components/schemas/Place'
@@ -306,6 +362,8 @@ components:
           $ref: '#/components/schemas/Place'
         route:
           $ref: '#/components/schemas/Route'
+        geojson:
+          $ref: '#/components/schemas/FeatureCollection'
         fuel_stops:
           type: array
           items:
@@ -330,6 +388,9 @@ components:
           type: integer
         detail:
           type: string
+        reason:
+          type: string
+          enum: [range_gap, no_station_near_start]
         gap_start_mile:
           type: number
         gap_end_mile:
@@ -342,7 +403,7 @@ components:
             type: string
   examples:
     ChicagoToDallas:
-      summary: Shape only; numbers are placeholders, not real results
+      summary: Shape only; internally consistent placeholders, not live ORS results
       value:
         start:
           query: Chicago, IL
@@ -357,22 +418,74 @@ components:
           duration_hours: 14.6
           geometry:
             type: LineString
-            coordinates: [[-87.6298, 41.8781], [-96.797, 32.7767]]
+            coordinates: [[-87.6298, 41.8781], [-93.0, 37.0], [-96.797, 32.7767]]
+        geojson:
+          type: FeatureCollection
+          features:
+            - type: Feature
+              geometry:
+                type: LineString
+                coordinates: [[-87.6298, 41.8781], [-93.0, 37.0], [-96.797, 32.7767]]
+              properties: {kind: route, distance_miles: 967.4}
+            - type: Feature
+              geometry:
+                type: Point
+                coordinates: [-87.6298, 41.8781]
+              properties: {kind: start, label: Chicago, IL}
+            - type: Feature
+              geometry:
+                type: Point
+                coordinates: [-87.85, 41.72]
+              properties:
+                kind: fuel_stop
+                sequence: 1
+                name: START CORRIDOR TRAVEL CENTER
+                price_per_gallon: '3.159'
+                gallons: '48.050'
+                cost: '151.79'
+            - type: Feature
+              geometry:
+                type: Point
+                coordinates: [-93.0, 37.0]
+              properties:
+                kind: fuel_stop
+                sequence: 2
+                name: MIDWAY TRAVEL CENTER
+                price_per_gallon: '3.059'
+                gallons: '48.690'
+                cost: '148.94'
+            - type: Feature
+              geometry:
+                type: Point
+                coordinates: [-96.797, 32.7767]
+              properties: {kind: finish, label: Dallas, TX}
         fuel_stops:
           - sequence: 1
+            truck_stop_id: 10001
+            name: START CORRIDOR TRAVEL CENTER
+            address: I-55, EXIT 274
+            city: Bolingbrook
+            state: IL
+            point: {lat: 41.72, lng: -87.85}
+            mile_marker: 14.2
+            off_route_miles: 0.8
+            price_per_gallon: '3.159'
+            gallons: '48.050'
+            cost: '151.79'
+          - sequence: 2
             truck_stop_id: 12345
-            name: EXAMPLE TRAVEL CENTER
+            name: MIDWAY TRAVEL CENTER
             address: I-44, EXIT 100
-            city: Example
+            city: Marshfield
             state: MO
             point: {lat: 37.0, lng: -93.0}
             mile_marker: 480.5
             off_route_miles: 1.4
             price_per_gallon: '3.059'
-            gallons: '46.740'
-            cost: '142.98'
+            gallons: '48.690'
+            cost: '148.94'
         summary:
-          total_fuel_cost: '142.98'
+          total_fuel_cost: '300.73'
           gallons_bought: '96.740'
           gallons_used: '96.740'
           stops_count: 2
@@ -383,8 +496,9 @@ components:
         meta:
           cache: miss
           routing_calls: 1
+          geocoding_calls: 0
           routing_provider: openrouteservice
           strategy: cheapest
-          route_preference: fastest
+          route_preference: recommended
           data_checksum: 3f9a2c1e
           took_ms: 640
