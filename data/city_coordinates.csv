@@ -1,0 +1,3808 @@
+state,name_key,lat,lng,land_area_sqmi,source
+AL,abbeville,31.564706,-85.259121,15.543,gazetteer
+AL,alabaster,33.214355,-86.823080,26.255,gazetteer
+AL,altoona,34.040014,-86.305179,4.602,gazetteer
+AL,andalusia,31.309436,-86.478031,19.814,gazetteer
+AL,ashford,31.185284,-85.236236,6.202,gazetteer
+AL,atmore,31.124067,-87.457798,21.862,gazetteer
+AL,bessemer,33.370858,-86.971522,40.639,gazetteer
+AL,birmingham,33.527174,-86.797036,147.070,gazetteer
+AL,boaz,34.199020,-86.155151,14.553,gazetteer
+AL,brent,32.944893,-87.172088,8.801,gazetteer
+AL,brewton,31.109175,-87.076583,11.296,gazetteer
+AL,brundidge,31.717639,-85.817550,9.746,gazetteer
+AL,calera,33.122319,-86.745644,24.306,gazetteer
+AL,centre,34.153059,-85.671683,11.703,gazetteer
+AL,childersburg,33.292558,-86.340864,12.331,gazetteer
+AL,clanton,32.845572,-86.619494,23.155,gazetteer
+AL,cottondale,33.193047,-87.454861,3.444,gazetteer
+AL,courtland,34.669946,-87.327892,2.952,gazetteer
+AL,creola,30.874249,-88.009536,15.699,gazetteer
+AL,cullman,34.176870,-86.840656,22.827,gazetteer
+AL,cusseta,32.787637,-85.305769,2.625,gazetteer
+AL,daleville,31.291534,-85.711711,14.144,gazetteer
+AL,decatur,34.572995,-86.989901,54.596,gazetteer
+AL,demopolis,32.499744,-87.826678,17.744,gazetteer
+AL,dothan,31.233698,-85.406823,90.226,gazetteer
+AL,eastaboga,33.605937,-86.021359,,nominatim
+AL,enterprise,31.325529,-85.846071,31.363,gazetteer
+AL,eutaw,32.846247,-87.900332,11.933,gazetteer
+AL,evergreen,31.433216,-86.976081,19.747,gazetteer
+AL,fackler,34.792583,-85.909977,,nominatim
+AL,falkville,34.377019,-86.909547,4.263,gazetteer
+AL,foley,30.397068,-87.668460,35.252,gazetteer
+AL,fort payne,34.457329,-85.689447,56.406,gazetteer
+AL,gadsden,34.006597,-86.016078,37.443,gazetteer
+AL,gordon,31.143606,-85.092504,2.920,gazetteer
+AL,grand bay,30.472082,-88.344401,8.675,gazetteer
+AL,grove hill,31.698670,-87.772868,7.590,gazetteer
+AL,hamilton,34.138713,-87.970833,38.062,gazetteer
+AL,hanceville,34.064010,-86.764436,4.407,gazetteer
+AL,hartford,31.105348,-85.691225,6.236,gazetteer
+AL,headland,31.354974,-85.357031,30.331,gazetteer
+AL,heflin,33.647400,-85.569339,16.129,gazetteer
+AL,hope hull,32.198998,-86.344383,150.828,gazetteer
+AL,huntsville,34.697720,-86.676670,225.215,gazetteer
+AL,irvington,30.506862,-88.233892,,nominatim
+AL,jackson,31.532321,-87.891183,15.639,gazetteer
+AL,jasper,33.851110,-87.268348,29.401,gazetteer
+AL,jemison,32.970705,-86.733070,11.345,gazetteer
+AL,knoxville,33.591772,-85.897188,,nominatim
+AL,lincoln,33.580169,-86.127876,25.670,gazetteer
+AL,lineville,33.312832,-85.752278,9.668,gazetteer
+AL,livingston,32.595549,-88.186929,7.130,gazetteer
+AL,loxley,30.684588,-87.739213,31.874,gazetteer
+AL,lynn,34.057591,-87.548643,10.651,gazetteer
+AL,madison,34.710533,-86.762280,30.578,gazetteer
+AL,maplesville,32.784391,-86.879694,3.434,gazetteer
+AL,mc calla,33.303112,-87.026660,33.773,gazetteer
+AL,millbrook,32.501474,-86.373914,14.402,gazetteer
+AL,mobile,30.668246,-88.107853,150.840,gazetteer
+AL,monroeville,31.516223,-87.327714,13.349,gazetteer
+AL,montgomery,32.348503,-86.267307,159.854,gazetteer
+AL,moody,33.603429,-86.493786,24.522,gazetteer
+AL,moulton,34.488302,-87.282707,5.994,gazetteer
+AL,mount vernon,31.087727,-88.013166,5.481,gazetteer
+AL,northport,33.257565,-87.596396,18.014,gazetteer
+AL,opelika,32.660739,-85.378890,61.490,gazetteer
+AL,oxford,33.596410,-85.868219,31.909,gazetteer
+AL,ozark,31.451615,-85.645035,34.107,gazetteer
+AL,pelham,33.321830,-86.742197,38.781,gazetteer
+AL,pell,33.560312,-86.263634,25.001,gazetteer
+AL,pennington,32.200612,-88.037572,5.216,gazetteer
+AL,phenix,32.453709,-85.031019,28.063,gazetteer
+AL,prattville,32.449041,-86.449401,35.728,gazetteer
+AL,robertsdale,30.557139,-87.704723,6.915,gazetteer
+AL,samson,31.112417,-86.046735,4.046,gazetteer
+AL,saraland,30.854573,-88.109844,34.185,gazetteer
+AL,satsuma,30.857874,-88.063383,7.349,gazetteer
+AL,scottsboro,34.644620,-86.048155,50.646,gazetteer
+AL,selma,32.416983,-87.035702,13.809,gazetteer
+AL,shorter,32.411501,-85.972808,4.540,gazetteer
+AL,smiths station,32.522852,-85.099425,8.177,gazetteer
+AL,steele,33.941378,-86.192107,6.713,gazetteer
+AL,sylacauga,33.188670,-86.274799,20.250,gazetteer
+AL,theodore,30.538686,-88.187573,7.982,gazetteer
+AL,thomasville,31.915011,-87.737204,11.259,gazetteer
+AL,troy,31.801960,-85.967130,28.343,gazetteer
+AL,tuscaloosa,33.234404,-87.528300,62.536,gazetteer
+AL,tuscumbia,34.718502,-87.702586,9.215,gazetteer
+AL,tuskegee,32.418723,-85.682509,17.060,gazetteer
+AL,valley,32.801427,-85.204438,12.890,gazetteer
+AL,vance,33.173992,-87.226627,10.177,gazetteer
+AL,warrior,33.814858,-86.815650,9.777,gazetteer
+AL,wetumpka,32.540376,-86.206999,11.074,gazetteer
+AL,winfield,33.934717,-87.791310,17.782,gazetteer
+AR,alma,35.492375,-94.213947,5.731,gazetteer
+AR,arkadelphia,34.127380,-93.070851,7.730,gazetteer
+AR,ashdown,33.674529,-94.126627,7.137,gazetteer
+AR,atkins,35.240863,-92.949643,6.130,gazetteer
+AR,bald knob,35.312539,-91.571253,4.955,gazetteer
+AR,batesville,35.768572,-91.622652,11.596,gazetteer
+AR,beebe,35.072433,-91.901059,10.118,gazetteer
+AR,benton,34.577424,-92.572583,23.114,gazetteer
+AR,black rock,36.106237,-91.107480,3.286,gazetteer
+AR,blytheville,35.934066,-89.905133,20.738,gazetteer
+AR,boles,34.788119,-94.049397,2.348,gazetteer
+AR,brinkley,34.889781,-91.189819,5.686,gazetteer
+AR,bryant,34.615059,-92.491338,20.523,gazetteer
+AR,cabot,34.975106,-92.028288,20.751,gazetteer
+AR,carlisle,34.795425,-91.740494,4.845,gazetteer
+AR,cave,35.947801,-91.546977,2.448,gazetteer
+AR,clarksville,35.453918,-93.481558,18.216,gazetteer
+AR,clinton,35.578981,-92.455735,13.079,gazetteer
+AR,conway,35.074404,-92.467004,46.644,gazetteer
+AR,corning,36.413682,-90.583609,3.671,gazetteer
+AR,dumas,33.883372,-91.485632,2.906,gazetteer
+AR,earle,35.273379,-90.464304,3.247,gazetteer
+AR,el dorado,33.218982,-92.664071,16.201,gazetteer
+AR,fayetteville,36.071455,-94.166564,54.757,gazetteer
+AR,forrest,35.013599,-90.793207,20.245,gazetteer
+AR,fort smith,35.349276,-94.370883,64.189,gazetteer
+AR,gassville,36.284949,-92.486830,3.431,gazetteer
+AR,greenbrier,35.228811,-92.383563,7.947,gazetteer
+AR,gurdon,33.916032,-93.153910,2.425,gazetteer
+AR,hardy,36.319645,-91.481503,5.180,gazetteer
+AR,harrison,36.242592,-93.117650,11.154,gazetteer
+AR,hazen,34.781368,-91.558058,3.518,gazetteer
+AR,hensley,34.510410,-92.209517,1.023,gazetteer
+AR,hot springs national park,34.529071,-93.030140,,nominatim
+AR,huntsville,36.098656,-93.733244,5.402,gazetteer
+AR,jacksonville,34.880512,-92.130590,28.689,gazetteer
+AR,jonesboro,35.819755,-90.679033,80.172,gazetteer
+AR,lake,35.819370,-90.453905,3.153,gazetteer
+AR,little rock,34.725393,-92.358556,121.242,gazetteer
+AR,lonoke,34.790501,-91.907362,4.807,gazetteer
+AR,lowell,36.255855,-94.153356,9.763,gazetteer
+AR,magnolia,33.276698,-93.226247,13.231,gazetteer
+AR,malvern,34.373579,-92.821250,9.680,gazetteer
+AR,mansfield,35.063915,-94.234269,2.309,gazetteer
+AR,marion,35.204246,-90.206715,20.273,gazetteer
+AR,maumelle,34.852344,-92.399995,12.394,gazetteer
+AR,mc crory,35.257326,-91.197276,2.368,gazetteer
+AR,morrilton,35.155456,-92.738932,8.828,gazetteer
+AR,mulberry,35.508500,-94.074753,7.826,gazetteer
+AR,newport,35.623772,-91.231682,13.551,gazetteer
+AR,north little rock,34.781752,-92.235057,53.045,gazetteer
+AR,osceola,35.690217,-89.988295,11.454,gazetteer
+AR,ozark,35.501858,-93.848378,7.931,gazetteer
+AR,palestine,34.970307,-90.908225,3.405,gazetteer
+AR,pine bluff,34.211591,-92.017555,44.182,gazetteer
+AR,pocahontas,36.263366,-90.971224,7.695,gazetteer
+AR,portia,36.084865,-91.071044,1.292,gazetteer
+AR,prescott,33.804320,-93.391207,6.419,gazetteer
+AR,rogers,36.318085,-94.152287,38.897,gazetteer
+AR,russellville,35.276328,-93.138743,28.302,gazetteer
+AR,searcy,35.241134,-91.735223,18.317,gazetteer
+AR,sheridan,34.321575,-92.443067,12.358,gazetteer
+AR,springdale,36.191438,-94.155062,49.773,gazetteer
+AR,stuttgart,34.495233,-91.548638,7.413,gazetteer
+AR,texarkana,33.436339,-93.987118,42.001,gazetteer
+AR,trumann,35.676980,-90.526094,5.852,gazetteer
+AR,turrell,35.374609,-90.270384,5.346,gazetteer
+AR,warren,33.611829,-92.067718,7.035,gazetteer
+AR,west helena,34.544012,-90.642619,,nominatim
+AR,west memphis,35.149554,-90.199266,29.831,gazetteer
+AR,wheatley,34.921186,-91.106255,3.071,gazetteer
+AR,white hall,34.275179,-92.100649,7.064,gazetteer
+AR,widener,35.023498,-90.681934,0.545,gazetteer
+AZ,apache junction,33.382766,-111.540509,45.450,gazetteer
+AZ,ash fork,35.217187,-112.491300,2.307,gazetteer
+AZ,avondale,33.313236,-112.328928,47.845,gazetteer
+AZ,bellemont,35.242489,-111.813789,8.622,gazetteer
+AZ,benson,31.914497,-110.328552,41.638,gazetteer
+AZ,bowie,32.324880,-109.484456,1.706,gazetteer
+AZ,buckeye,33.431573,-112.641626,395.378,gazetteer
+AZ,chandler,33.282765,-111.851819,65.645,gazetteer
+AZ,claypool,33.406101,-110.841873,1.272,gazetteer
+AZ,dewey,34.529755,-112.242115,,nominatim
+AZ,ehrenberg,33.614208,-114.483007,11.923,gazetteer
+AZ,eloy,32.741255,-111.594015,114.692,gazetteer
+AZ,flagstaff,35.185212,-111.620698,66.016,gazetteer
+AZ,gila bend,32.966242,-112.715465,64.366,gazetteer
+AZ,glendale,33.533111,-112.189901,67.247,gazetteer
+AZ,globe,33.393642,-110.741106,18.201,gazetteer
+AZ,holbrook,34.904624,-110.167210,17.344,gazetteer
+AZ,joseph,34.963693,-110.329039,7.406,gazetteer
+AZ,kingman,35.216992,-114.010529,37.547,gazetteer
+AZ,lake havasu,34.499809,-114.310943,46.339,gazetteer
+AZ,litchfield park,33.501761,-112.359470,3.279,gazetteer
+AZ,littlefield,36.865925,-113.935976,11.796,gazetteer
+AZ,lupton,35.354743,-109.052817,0.348,gazetteer
+AZ,marana,32.465939,-111.135401,121.709,gazetteer
+AZ,mayer,34.423271,-112.240747,20.152,gazetteer
+AZ,mesa,33.400626,-111.716487,141.815,gazetteer
+AZ,nogales,31.361928,-110.934820,20.820,gazetteer
+AZ,page,36.941815,-111.513283,38.182,gazetteer
+AZ,payson,34.243841,-111.318964,19.348,gazetteer
+AZ,phoenix,33.572154,-112.090132,518.325,gazetteer
+AZ,prescott,34.592241,-112.446733,49.227,gazetteer
+AZ,quartzsite,33.667507,-114.217041,36.297,gazetteer
+AZ,rio rico,31.498168,-110.987798,63.086,gazetteer
+AZ,safford,32.833298,-109.697418,9.279,gazetteer
+AZ,salome,33.777771,-113.606047,33.325,gazetteer
+AZ,san simon,32.268169,-109.230200,0.764,gazetteer
+AZ,show low,34.265053,-110.038321,65.505,gazetteer
+AZ,sierra vista,31.565410,-110.314508,152.444,gazetteer
+AZ,springerville,34.171921,-109.306892,11.503,gazetteer
+AZ,surprise,33.670801,-112.452546,110.506,gazetteer
+AZ,tacna,32.700435,-113.961785,1.922,gazetteer
+AZ,tolleson,33.448370,-112.256012,5.733,gazetteer
+AZ,tonopah,33.487986,-112.930811,1.366,gazetteer
+AZ,tucson,32.153036,-110.870773,242.203,gazetteer
+AZ,wikieup,34.693034,-113.599504,4.438,gazetteer
+AZ,willcox,32.251804,-109.835698,6.624,gazetteer
+AZ,williams,35.246640,-112.183296,43.829,gazetteer
+AZ,willow beach,35.869780,-114.660065,,nominatim
+AZ,winslow,35.024236,-110.709331,12.988,gazetteer
+AZ,wittmann,33.774957,-112.525091,0.965,gazetteer
+AZ,yucca,34.862993,-114.146145,2.237,gazetteer
+AZ,yuma,32.516286,-114.521782,121.084,gazetteer
+CA,brawley,32.978454,-115.528569,8.089,gazetteer
+CA,calexico,32.684859,-115.494738,8.466,gazetteer
+CA,coachella,33.690380,-116.143128,29.917,gazetteer
+CA,el centro,32.786351,-115.560206,12.117,gazetteer
+CA,jacumba,32.636478,-116.190706,6.122,gazetteer
+CA,thermal,33.626195,-116.130834,9.385,gazetteer
+CA,westmorland,33.038996,-115.622441,0.609,gazetteer
+CO,alamosa,37.474528,-105.876956,7.965,gazetteer
+CO,atwood,40.550477,-103.274598,1.034,gazetteer
+CO,aurora,39.709537,-104.720509,164.059,gazetteer
+CO,bennett,39.741727,-104.428719,6.903,gazetteer
+CO,berthoud,40.284675,-104.965515,12.996,gazetteer
+CO,brighton,39.965699,-104.794170,21.724,gazetteer
+CO,brush,40.259263,-103.636334,2.831,gazetteer
+CO,burlington,39.304169,-102.271412,2.147,gazetteer
+CO,canon,38.442251,-105.234880,,nominatim
+CO,colorado,37.939379,-104.843082,15.008,gazetteer
+CO,colorado springs,38.867255,-104.760749,202.090,gazetteer
+CO,commerce,39.882792,-104.794908,36.552,gazetteer
+CO,cortez,37.349783,-108.576687,6.230,gazetteer
+CO,craig,40.517060,-107.555396,5.073,gazetteer
+CO,crook,40.858779,-102.801383,0.135,gazetteer
+CO,de beque,39.309989,-108.204999,2.777,gazetteer
+CO,denver,39.761850,-104.881105,153.074,gazetteer
+CO,dumont,39.764689,-105.600337,,nominatim
+CO,durango,37.264534,-107.874124,17.675,gazetteer
+CO,eads,38.481648,-102.779823,0.494,gazetteer
+CO,eaton,40.525685,-104.712987,3.160,gazetteer
+CO,erie,40.040287,-105.038310,21.374,gazetteer
+CO,evans,40.350165,-104.748355,10.646,gazetteer
+CO,fort collins,40.548216,-105.064833,57.240,gazetteer
+CO,fort morgan,40.253003,-103.788652,5.349,gazetteer
+CO,fountain,38.689020,-104.680559,22.342,gazetteer
+CO,fruita,39.155567,-108.729584,8.009,gazetteer
+CO,golden,39.742483,-105.210561,9.642,gazetteer
+CO,grand junction,39.089062,-108.567452,40.756,gazetteer
+CO,greeley,40.416576,-104.773280,50.141,gazetteer
+CO,hudson,40.091746,-104.593741,5.903,gazetteer
+CO,johnstown,40.307248,-104.911205,15.581,gazetteer
+CO,keenesburg,40.155173,-104.563420,9.353,gazetteer
+CO,kersey,40.395585,-104.578334,2.365,gazetteer
+CO,kremmling,40.056542,-106.378216,1.310,gazetteer
+CO,lamar,38.075971,-102.614723,5.217,gazetteer
+CO,limon,39.265074,-103.685911,3.162,gazetteer
+CO,longmont,40.168199,-105.100522,29.263,gazetteer
+CO,mead,40.227002,-104.988320,15.471,gazetteer
+CO,meeker,40.049953,-107.894584,3.589,gazetteer
+CO,montrose,38.468893,-107.858983,18.893,gazetteer
+CO,monument,39.074406,-104.844221,6.971,gazetteer
+CO,palisade,39.107931,-108.357330,1.188,gazetteer
+CO,parachute,39.446788,-108.052083,2.286,gazetteer
+CO,pueblo,38.269228,-104.610816,56.616,gazetteer
+CO,rifle,39.537565,-107.770344,7.007,gazetteer
+CO,seibert,39.297967,-102.869524,0.343,gazetteer
+CO,silt,39.547978,-107.652736,1.682,gazetteer
+CO,sterling,40.620487,-103.192582,7.619,gazetteer
+CO,towaoc,37.212599,-108.726461,3.585,gazetteer
+CO,trinidad,37.173157,-104.490326,9.385,gazetteer
+CO,walsenburg,37.630598,-104.781719,2.990,gazetteer
+CO,watkins,39.698399,-104.577223,24.747,gazetteer
+CO,wellington,40.700703,-105.005699,3.838,gazetteer
+CO,wheat ridge,39.772675,-105.104801,9.345,gazetteer
+CO,wiggins,40.228425,-104.072134,1.323,gazetteer
+CO,windsor,40.478273,-104.915053,26.302,gazetteer
+CO,wray,40.079920,-102.228597,3.458,gazetteer
+CO,yuma,40.122511,-102.715636,3.273,gazetteer
+CT,branford,41.279949,-72.785950,21.841,gazetteer
+CT,bridgeport,41.187393,-73.195757,16.064,gazetteer
+CT,danbury,41.398741,-73.478103,42.029,gazetteer
+CT,darien,41.052150,-73.479714,12.654,gazetteer
+CT,east granby,41.929719,-72.745378,17.546,gazetteer
+CT,east lyme,41.356068,-72.229841,34.017,gazetteer
+CT,east windsor,41.904009,-72.564473,26.251,gazetteer
+CT,hartford,41.765933,-72.681579,17.379,gazetteer
+CT,madison,41.344479,-72.624543,36.148,gazetteer
+CT,milford,41.223644,-73.064556,21.905,gazetteer
+CT,milldale,41.566137,-72.899967,,nominatim
+CT,new haven,41.310809,-72.924953,18.690,gazetteer
+CT,north haven,41.381465,-72.856371,20.801,gazetteer
+CT,north stonington,41.470969,-71.872525,54.248,gazetteer
+CT,plainfield,41.675183,-71.924707,1.706,gazetteer
+CT,south windsor,41.838090,-72.577836,28.057,gazetteer
+CT,waterbury,41.558500,-73.036685,28.557,gazetteer
+CT,west haven,41.272121,-72.967497,10.750,gazetteer
+CT,willington,41.897267,-72.251848,33.294,gazetteer
+DE,bridgeville,38.725150,-75.602811,4.838,gazetteer
+DE,felton,39.012645,-75.576588,0.788,gazetteer
+DE,greenwood,38.807163,-75.589996,0.794,gazetteer
+DE,laurel,38.571457,-75.571134,2.770,gazetteer
+DE,middletown,39.443394,-75.717504,13.499,gazetteer
+DE,new castle,39.670017,-75.566519,3.478,gazetteer
+DE,newark,39.677649,-75.757479,9.474,gazetteer
+DE,seaford,38.657254,-75.613378,5.082,gazetteer
+FL,baker,30.840277,-86.704096,251.868,gazetteer
+FL,bartow,27.886803,-81.821758,46.483,gazetteer
+FL,blountstown,30.442850,-85.045401,3.187,gazetteer
+FL,bonita springs,26.355011,-81.784234,38.426,gazetteer
+FL,boynton beach,26.528334,-80.080722,16.136,gazetteer
+FL,bradenton,27.489798,-82.576804,14.345,gazetteer
+FL,branford,29.962250,-82.924284,1.136,gazetteer
+FL,brooksville,28.516578,-82.404665,11.185,gazetteer
+FL,bushnell,28.686946,-82.114406,13.640,gazetteer
+FL,callahan,30.565441,-81.831911,1.807,gazetteer
+FL,chiefland,29.492246,-82.866334,6.755,gazetteer
+FL,clearwater,27.979419,-82.771256,26.180,gazetteer
+FL,cocoa,28.376643,-80.763306,13.706,gazetteer
+FL,cottondale,30.789730,-85.366039,3.269,gazetteer
+FL,dade,28.352630,-82.194158,7.586,gazetteer
+FL,davenport,28.161193,-81.610839,4.399,gazetteer
+FL,defuniak springs,30.706132,-86.118570,14.209,gazetteer
+FL,ellenton,27.526580,-82.526683,3.308,gazetteer
+FL,fort lauderdale,26.141227,-80.146731,34.582,gazetteer
+FL,fort myers,26.619820,-81.831673,40.050,gazetteer
+FL,fort pierce,27.426112,-80.342488,24.698,gazetteer
+FL,gainesville,29.679537,-82.346793,64.011,gazetteer
+FL,grand ridge,30.704110,-85.022609,4.349,gazetteer
+FL,haines,28.112817,-81.616537,23.834,gazetteer
+FL,hastings,29.714390,-81.499154,3.239,gazetteer
+FL,hawthorne,29.593677,-82.094467,7.405,gazetteer
+FL,hialeah,25.869941,-80.302865,21.592,gazetteer
+FL,homestead,25.466694,-80.444342,15.084,gazetteer
+FL,hosford,30.403387,-84.808087,4.972,gazetteer
+FL,hudson,28.359232,-82.689659,6.336,gazetteer
+FL,immokalee,26.424012,-81.421556,22.721,gazetteer
+FL,jacksonville,30.336864,-81.661603,747.266,gazetteer
+FL,jasper,30.455935,-82.934214,4.299,gazetteer
+FL,jennings,30.596821,-83.106994,2.660,gazetteer
+FL,jupiter,26.918551,-80.116940,21.628,gazetteer
+FL,kissimmee,28.302780,-81.417831,21.534,gazetteer
+FL,labelle,26.720952,-81.452477,14.487,gazetteer
+FL,lake,30.188638,-82.642246,14.305,gazetteer
+FL,lake butler,28.498283,-81.548243,11.413,gazetteer
+FL,lake panasoffkee,28.784289,-82.123072,4.300,gazetteer
+FL,lake placid,27.302605,-81.371476,4.687,gazetteer
+FL,lake wales,27.920697,-81.599505,20.297,gazetteer
+FL,lakeland,28.055496,-81.954772,66.581,gazetteer
+FL,lamont,30.379675,-83.813376,2.348,gazetteer
+FL,land o lakes,28.208307,-82.445842,18.960,gazetteer
+FL,lawtey,30.048440,-82.072478,1.513,gazetteer
+FL,lecanto,28.825092,-82.499791,26.931,gazetteer
+FL,lee,30.413101,-83.304142,2.436,gazetteer
+FL,leesburg,28.717206,-81.903089,39.343,gazetteer
+FL,live oak,30.295650,-82.985117,7.629,gazetteer
+FL,macclenny,30.281052,-82.125906,4.686,gazetteer
+FL,madison,30.471487,-83.413453,2.636,gazetteer
+FL,marathon,24.732338,-81.025122,8.446,gazetteer
+FL,marianna,30.761445,-85.256258,18.611,gazetteer
+FL,mascotte,28.604341,-81.905549,12.882,gazetteer
+FL,mc alpin,30.139632,-82.944064,,nominatim
+FL,miami,25.775163,-80.208615,35.996,gazetteer
+FL,middleburg,30.050226,-81.901075,19.616,gazetteer
+FL,midway,30.405055,-87.009612,12.015,gazetteer
+FL,milton,30.629636,-87.051407,5.732,gazetteer
+FL,mims,28.691319,-80.843999,17.070,gazetteer
+FL,moore haven,26.833752,-81.098451,1.065,gazetteer
+FL,nokomis,27.123799,-82.435785,1.949,gazetteer
+FL,north fort myers,26.717956,-81.845811,49.348,gazetteer
+FL,ocala,29.177510,-82.151025,48.002,gazetteer
+FL,okeechobee,27.241608,-80.829311,4.056,gazetteer
+FL,opa locka,25.899998,-80.255219,4.308,gazetteer
+FL,orlando,28.408650,-81.254805,111.114,gazetteer
+FL,ormond beach,29.293276,-81.101447,35.117,gazetteer
+FL,palatka,29.644871,-81.676737,9.853,gazetteer
+FL,palm bay,27.954802,-80.664962,86.672,gazetteer
+FL,palmetto,27.525050,-82.574964,5.365,gazetteer
+FL,panama,30.166271,-85.670191,35.471,gazetteer
+FL,pensacola,30.440989,-87.191242,22.773,gazetteer
+FL,perry,30.109053,-83.582275,9.351,gazetteer
+FL,pierson,29.241647,-81.456640,10.198,gazetteer
+FL,plant,28.015355,-82.117805,29.859,gazetteer
+FL,polk,28.180471,-81.830032,4.505,gazetteer
+FL,pompano beach,26.241622,-80.133851,24.066,gazetteer
+FL,punta gorda,26.897754,-82.065812,15.446,gazetteer
+FL,reddick,29.368698,-82.197561,1.260,gazetteer
+FL,saint augustine,29.896152,-81.311128,9.522,gazetteer
+FL,saint johns,29.903228,-81.414547,,nominatim
+FL,san antonio,28.339858,-82.278605,1.389,gazetteer
+FL,sebring,27.471396,-81.451568,11.634,gazetteer
+FL,seffner,28.001639,-82.274077,3.607,gazetteer
+FL,south bay,26.688379,-80.735526,2.862,gazetteer
+FL,summerfield,29.008592,-82.034809,,nominatim
+FL,tallahassee,30.453529,-84.252272,102.565,gazetteer
+FL,tampa,27.970086,-82.479673,114.487,gazetteer
+FL,vero beach,27.647220,-80.393136,11.582,gazetteer
+FL,waldo,29.792038,-82.166931,2.177,gazetteer
+FL,webster,28.612509,-82.050094,2.509,gazetteer
+FL,west palm beach,26.745114,-80.127038,53.872,gazetteer
+FL,wildwood,28.805813,-82.007324,58.305,gazetteer
+FL,winter garden,28.541217,-81.597043,16.391,gazetteer
+FL,youngstown,30.398681,-85.458991,167.437,gazetteer
+FL,yulee,30.635418,-81.569584,23.159,gazetteer
+FL,zellwood,28.721898,-81.573234,3.762,gazetteer
+GA,acworth,34.061991,-84.681121,9.147,gazetteer
+GA,adairsville,34.370846,-84.921192,9.357,gazetteer
+GA,adel,31.124800,-83.425485,8.867,gazetteer
+GA,albany,31.578117,-84.176224,55.064,gazetteer
+GA,alma,31.543326,-82.475577,6.095,gazetteer
+GA,alpharetta,34.070866,-84.272650,26.900,gazetteer
+GA,americus,32.074377,-84.222829,11.350,gazetteer
+GA,athens,33.949597,-83.370088,116.437,gazetteer
+GA,atlanta,33.762909,-84.422675,135.304,gazetteer
+GA,attapulgus,30.749490,-84.483886,0.796,gazetteer
+GA,augusta,33.365531,-82.073422,302.282,gazetteer
+GA,bainbridge,30.906213,-84.572652,20.495,gazetteer
+GA,baxley,31.764753,-82.349254,8.176,gazetteer
+GA,bethlehem,33.937948,-83.709982,2.578,gazetteer
+GA,blackshear,31.290828,-82.252927,5.061,gazetteer
+GA,bloomingdale,32.124998,-81.308387,13.998,gazetteer
+GA,blythe,33.303066,-82.207357,2.852,gazetteer
+GA,braselton,34.107616,-83.812908,13.290,gazetteer
+GA,bremen,33.710765,-85.151897,10.679,gazetteer
+GA,brunswick,31.136149,-81.466936,17.038,gazetteer
+GA,buena vista,32.318481,-84.517564,3.219,gazetteer
+GA,byron,32.649497,-83.747954,8.791,gazetteer
+GA,cairo,30.879229,-84.205505,9.823,gazetteer
+GA,calhoun,34.499792,-84.933058,16.725,gazetteer
+GA,camilla,31.234057,-84.209563,6.602,gazetteer
+GA,carnesville,34.376763,-83.234483,3.600,gazetteer
+GA,cartersville,34.164579,-84.801704,28.701,gazetteer
+GA,chatsworth,34.781091,-84.782472,5.129,gazetteer
+GA,clarkesville,34.609289,-83.527470,2.458,gazetteer
+GA,columbus,32.510191,-84.874946,216.500,gazetteer
+GA,commerce,34.214298,-83.475713,13.468,gazetteer
+GA,conley,33.642273,-84.334334,1.932,gazetteer
+GA,cordele,31.956090,-83.770077,10.433,gazetteer
+GA,crawfordville,33.554641,-82.896695,3.115,gazetteer
+GA,cusseta,32.347445,-84.788021,248.737,gazetteer
+GA,cuthbert,31.770686,-84.793575,3.046,gazetteer
+GA,dacula,33.981967,-83.901080,5.217,gazetteer
+GA,dalton,34.767898,-84.972812,21.308,gazetteer
+GA,darien,31.343489,-81.424103,21.165,gazetteer
+GA,dawson,31.771864,-84.443499,3.752,gazetteer
+GA,dawsonville,34.433651,-84.124449,9.613,gazetteer
+GA,donalsonville,31.039691,-84.878424,4.205,gazetteer
+GA,douglas,31.506114,-82.854335,14.444,gazetteer
+GA,dublin,32.535471,-82.928807,16.339,gazetteer
+GA,dudley,32.533480,-83.083619,3.408,gazetteer
+GA,east dublin,32.546925,-82.866967,4.218,gazetteer
+GA,eatonton,33.325821,-83.388862,20.509,gazetteer
+GA,elberton,34.104921,-82.872760,4.814,gazetteer
+GA,ellabell,32.123537,-81.485667,,nominatim
+GA,ellenwood,33.610110,-84.287978,,nominatim
+GA,emerson,34.131182,-84.745362,8.737,gazetteer
+GA,fairburn,33.547798,-84.587265,16.859,gazetteer
+GA,folkston,30.839068,-82.007342,4.188,gazetteer
+GA,forest park,33.620543,-84.358181,9.220,gazetteer
+GA,forsyth,33.039361,-83.934443,9.011,gazetteer
+GA,fort valley,32.551114,-83.879939,7.538,gazetteer
+GA,fortson,33.377891,-84.288812,,nominatim
+GA,gainesville,34.290100,-83.829106,33.814,gazetteer
+GA,gordon,32.886187,-83.333588,5.390,gazetteer
+GA,greensboro,33.563569,-83.189093,6.907,gazetteer
+GA,griffin,33.243188,-84.271861,14.045,gazetteer
+GA,grovetown,33.449769,-82.207966,5.272,gazetteer
+GA,guyton,32.332270,-81.390385,3.613,gazetteer
+GA,hahira,30.992155,-83.377258,3.060,gazetteer
+GA,hampton,33.377704,-84.298974,10.960,gazetteer
+GA,harlem,33.435349,-82.316065,6.588,gazetteer
+GA,hawkinsville,32.301182,-83.478856,5.375,gazetteer
+GA,hazlehurst,31.864128,-82.599276,4.733,gazetteer
+GA,hephzibah,33.292300,-82.095732,19.487,gazetteer
+GA,hogansville,33.166986,-84.902788,7.322,gazetteer
+GA,homerville,31.038226,-82.742081,3.493,gazetteer
+GA,jackson,33.292359,-83.967846,6.078,gazetteer
+GA,jasper,34.466199,-84.435863,8.594,gazetteer
+GA,jefferson,34.136239,-83.602157,23.003,gazetteer
+GA,jeffersonville,32.686289,-83.342676,3.655,gazetteer
+GA,jesup,31.594574,-81.895699,16.546,gazetteer
+GA,kingsland,30.846097,-81.790911,44.761,gazetteer
+GA,lagrange,33.026980,-85.038261,42.291,gazetteer
+GA,lake park,30.685560,-83.187704,1.619,gazetteer
+GA,leesburg,31.732058,-84.168546,4.912,gazetteer
+GA,lithia springs,33.782487,-84.648488,13.480,gazetteer
+GA,lithonia,33.712954,-84.106200,0.928,gazetteer
+GA,louisville,32.992865,-82.397188,3.611,gazetteer
+GA,lula,34.398088,-83.661905,4.583,gazetteer
+GA,lumber,31.933052,-82.683197,1.926,gazetteer
+GA,macon,32.808990,-83.694060,249.383,gazetteer
+GA,madison,33.579038,-83.475971,8.861,gazetteer
+GA,marietta,33.953561,-84.542463,23.789,gazetteer
+GA,mcdonough,33.442222,-84.150963,13.379,gazetteer
+GA,metter,32.394510,-82.062432,7.506,gazetteer
+GA,midland,32.574861,-84.827152,,nominatim
+GA,midway,31.801003,-81.416664,6.442,gazetteer
+GA,millen,32.806892,-81.942039,3.579,gazetteer
+GA,monroe,33.797481,-83.718728,15.669,gazetteer
+GA,moultrie,31.179430,-83.790786,16.661,gazetteer
+GA,newnan,33.375833,-84.777324,19.877,gazetteer
+GA,ocilla,31.598633,-83.249809,2.545,gazetteer
+GA,palmetto,33.536038,-84.673791,11.844,gazetteer
+GA,pelham,31.126639,-84.151459,4.078,gazetteer
+GA,perry,32.473708,-83.727809,28.537,gazetteer
+GA,pinehurst,32.196212,-83.759519,1.017,gazetteer
+GA,pooler,32.105635,-81.256032,27.707,gazetteer
+GA,port wentworth,32.192015,-81.205725,16.071,gazetteer
+GA,pulaski,32.390651,-81.953437,0.797,gazetteer
+GA,rabun gap,34.957214,-83.386454,,nominatim
+GA,register,32.364530,-81.880493,0.778,gazetteer
+GA,resaca,34.579365,-84.943824,2.772,gazetteer
+GA,richland,32.088762,-84.662001,3.200,gazetteer
+GA,richmond hill,31.900191,-81.310077,23.792,gazetteer
+GA,rincon,32.294690,-81.235348,9.746,gazetteer
+GA,ringgold,34.913661,-85.121510,5.012,gazetteer
+GA,rising fawn,34.760079,-85.531076,,nominatim
+GA,rockmart,34.008306,-85.044978,5.401,gazetteer
+GA,rome,34.266133,-85.186052,31.838,gazetteer
+GA,saint marys,30.756672,-81.578449,25.523,gazetteer
+GA,savannah,32.018043,-81.196492,109.443,gazetteer
+GA,soperton,32.378268,-82.594019,4.402,gazetteer
+GA,statesboro,32.437726,-81.775637,15.011,gazetteer
+GA,stone mountain,33.804187,-84.171420,1.651,gazetteer
+GA,surrency,31.721916,-82.197823,0.773,gazetteer
+GA,sycamore,31.671652,-83.635525,0.992,gazetteer
+GA,sylvania,32.747226,-81.640693,5.046,gazetteer
+GA,tallapoosa,33.736656,-85.287358,10.028,gazetteer
+GA,taylorsville,34.085129,-84.985629,1.492,gazetteer
+GA,temple,33.733245,-85.027295,6.809,gazetteer
+GA,tennille,32.936618,-82.812071,1.739,gazetteer
+GA,thomasville,30.839422,-83.978781,15.013,gazetteer
+GA,thomson,33.469270,-82.495116,4.796,gazetteer
+GA,tifton,31.462099,-83.520499,13.001,gazetteer
+GA,twin,32.582227,-82.159379,3.574,gazetteer
+GA,union point,33.618816,-83.075036,1.972,gazetteer
+GA,valdosta,30.850126,-83.278833,35.992,gazetteer
+GA,vidalia,32.212079,-82.402187,17.891,gazetteer
+GA,vienna,32.092747,-83.786839,5.549,gazetteer
+GA,villa rica,33.728365,-84.916662,14.645,gazetteer
+GA,waco,33.702600,-85.189244,1.835,gazetteer
+GA,wadley,32.864790,-82.402802,4.556,gazetteer
+GA,warrenton,33.407657,-82.665124,2.127,gazetteer
+GA,waycross,31.211006,-82.357658,11.878,gazetteer
+GA,waynesboro,33.091279,-82.014290,5.472,gazetteer
+GA,west point,32.898518,-85.141499,12.916,gazetteer
+GA,whitesburg,33.492068,-84.914300,2.769,gazetteer
+GA,wildwood,34.966937,-85.421501,3.230,gazetteer
+GA,willacoochee,31.335094,-83.044003,3.820,gazetteer
+GA,woodbine,30.959855,-81.718098,2.544,gazetteer
+GA,wrens,33.207434,-82.387583,3.134,gazetteer
+GA,wrightsville,32.726812,-82.719072,3.664,gazetteer
+GA,zebulon,33.090996,-84.339467,4.733,gazetteer
+IA,ainsworth,41.290050,-91.554266,0.369,gazetteer
+IA,algona,43.076345,-94.231746,4.636,gazetteer
+IA,altoona,41.650639,-93.480018,13.313,gazetteer
+IA,ames,42.026327,-93.621264,28.204,gazetteer
+IA,anamosa,42.108825,-91.275205,2.524,gazetteer
+IA,ankeny,41.730164,-93.601083,31.905,gazetteer
+IA,atalissa,41.571687,-91.166454,0.139,gazetteer
+IA,audubon,41.718019,-94.928372,1.934,gazetteer
+IA,avoca,41.482816,-95.337261,2.382,gazetteer
+IA,batavia,40.994954,-92.167346,0.616,gazetteer
+IA,bettendorf,41.566836,-90.476879,21.302,gazetteer
+IA,bevington,41.359945,-93.784239,0.451,gazetteer
+IA,bondurant,41.696987,-93.451486,11.130,gazetteer
+IA,brooklyn,41.732052,-92.444981,1.315,gazetteer
+IA,calmar,43.181104,-91.867965,1.123,gazetteer
+IA,carroll,42.070321,-94.864597,6.012,gazetteer
+IA,cedar falls,42.519070,-92.454009,29.450,gazetteer
+IA,cedar rapids,41.964190,-91.679170,74.633,gazetteer
+IA,center point,42.183811,-91.780478,2.727,gazetteer
+IA,centerville,40.729839,-92.872033,4.837,gazetteer
+IA,chariton,41.017447,-93.309629,3.768,gazetteer
+IA,charles,43.064760,-92.674457,6.124,gazetteer
+IA,clarence,41.885751,-91.057925,0.761,gazetteer
+IA,clear lake,43.135090,-93.373651,10.779,gazetteer
+IA,clinton,41.842365,-90.242816,35.600,gazetteer
+IA,clive,41.613243,-93.797871,7.654,gazetteer
+IA,colfax,41.679794,-93.236280,2.561,gazetteer
+IA,coralville,41.698795,-91.596800,12.668,gazetteer
+IA,correctionville,42.477592,-95.783158,0.601,gazetteer
+IA,council bluffs,41.235987,-95.853163,42.963,gazetteer
+IA,cresco,43.371746,-92.116287,3.340,gazetteer
+IA,creston,41.060314,-94.364727,5.189,gazetteer
+IA,davenport,41.556820,-90.603948,64.209,gazetteer
+IA,de soto,41.537777,-94.009953,1.884,gazetteer
+IA,de witt,41.822712,-90.544087,6.222,gazetteer
+IA,decorah,43.301618,-91.784750,7.243,gazetteer
+IA,delaware,42.472106,-91.338269,0.730,gazetteer
+IA,denison,42.015886,-95.352404,6.540,gazetteer
+IA,denver,42.668220,-92.333942,1.700,gazetteer
+IA,des moines,41.572590,-93.610243,88.160,gazetteer
+IA,dows,42.658364,-93.502041,0.769,gazetteer
+IA,dubuque,42.498901,-90.707258,31.273,gazetteer
+IA,duncombe,42.469788,-93.996792,1.963,gazetteer
+IA,early,42.461098,-95.152411,0.389,gazetteer
+IA,eddyville,41.159335,-92.630333,1.148,gazetteer
+IA,ellsworth,42.310239,-93.581877,0.883,gazetteer
+IA,emmetsburg,43.114798,-94.679579,3.792,gazetteer
+IA,estherville,43.399735,-94.834216,5.387,gazetteer
+IA,evansdale,42.465698,-92.269402,3.996,gazetteer
+IA,floyd,43.128185,-92.739944,0.552,gazetteer
+IA,forest,43.257083,-93.636556,4.588,gazetteer
+IA,fort dodge,42.509863,-94.175675,16.008,gazetteer
+IA,fort madison,40.621463,-91.346257,9.650,gazetteer
+IA,garner,43.099971,-93.603118,2.125,gazetteer
+IA,greene,42.896506,-92.803538,1.141,gazetteer
+IA,grinnell,41.735236,-92.724902,5.689,gazetteer
+IA,guttenberg,42.788556,-91.108775,2.194,gazetteer
+IA,hampton,42.741989,-93.204992,4.425,gazetteer
+IA,hinton,42.622790,-96.298150,0.892,gazetteer
+IA,holland,42.400127,-92.798835,0.252,gazetteer
+IA,holstein,42.487149,-95.542877,1.577,gazetteer
+IA,huxley,41.896045,-93.592499,3.409,gazetteer
+IA,independence,42.462193,-91.903152,6.028,gazetteer
+IA,iowa,41.655661,-91.530859,25.764,gazetteer
+IA,iowa falls,42.519169,-93.266050,5.388,gazetteer
+IA,janesville,42.645805,-92.462397,1.390,gazetteer
+IA,jefferson,42.017743,-94.379422,6.016,gazetteer
+IA,latimer,42.762921,-93.365518,2.404,gazetteer
+IA,le mars,42.781514,-96.173311,8.785,gazetteer
+IA,lime springs,43.449899,-92.284064,1.015,gazetteer
+IA,manchester,42.485339,-91.456086,4.928,gazetteer
+IA,manning,41.909630,-95.064442,2.476,gazetteer
+IA,manson,42.528638,-94.540064,3.242,gazetteer
+IA,maquoketa,42.060530,-90.663862,4.517,gazetteer
+IA,marcus,42.822401,-95.806842,1.529,gazetteer
+IA,marion,42.044596,-91.586160,18.001,gazetteer
+IA,marshalltown,42.034300,-92.906266,19.198,gazetteer
+IA,mason,43.147762,-93.200403,28.216,gazetteer
+IA,mediapolis,41.007867,-91.163720,1.200,gazetteer
+IA,milford,43.341717,-95.145709,2.151,gazetteer
+IA,minden,41.469409,-95.543198,0.567,gazetteer
+IA,missouri valley,41.559319,-95.902635,3.322,gazetteer
+IA,monona,43.049843,-91.391056,1.362,gazetteer
+IA,monroe,41.518945,-93.103739,1.698,gazetteer
+IA,monticello,42.230425,-91.185925,5.627,gazetteer
+IA,mount ayr,40.714071,-94.237225,2.700,gazetteer
+IA,mount pleasant,40.962205,-91.547162,8.628,gazetteer
+IA,muscatine,41.419058,-91.067946,18.196,gazetteer
+IA,neola,41.451904,-95.618914,0.799,gazetteer
+IA,nevada,42.017490,-93.469674,5.949,gazetteer
+IA,new hampton,43.056219,-92.314725,3.352,gazetteer
+IA,new virginia,41.181764,-93.731070,0.450,gazetteer
+IA,newton,41.696337,-93.040512,11.255,gazetteer
+IA,north liberty,41.743617,-91.611218,9.532,gazetteer
+IA,northwood,43.444091,-93.215969,3.986,gazetteer
+IA,odebolt,42.311842,-95.254378,1.036,gazetteer
+IA,oelwein,42.671581,-91.912787,4.814,gazetteer
+IA,onawa,42.026476,-96.090917,5.268,gazetteer
+IA,osceola,41.034955,-93.786603,7.967,gazetteer
+IA,ottumwa,41.022251,-92.423263,16.064,gazetteer
+IA,pacific junction,41.017975,-95.799453,0.757,gazetteer
+IA,parkersburg,42.573851,-92.778450,1.447,gazetteer
+IA,pella,41.404715,-92.917412,9.343,gazetteer
+IA,peosta,42.447214,-90.841426,2.831,gazetteer
+IA,percival,40.751269,-95.813266,0.440,gazetteer
+IA,perry,41.837907,-94.093255,5.794,gazetteer
+IA,polk,41.781886,-93.722758,5.556,gazetteer
+IA,postville,43.084388,-91.567795,2.144,gazetteer
+IA,red oak,41.014130,-95.224371,3.926,gazetteer
+IA,riverside,41.483235,-91.572195,1.846,gazetteer
+IA,rock rapids,43.426699,-96.166393,4.209,gazetteer
+IA,rockwell,42.398125,-94.628870,4.213,gazetteer
+IA,sheffield,42.888763,-93.207143,5.568,gazetteer
+IA,shelby,41.505574,-95.449363,2.065,gazetteer
+IA,sheldon,43.179654,-95.843353,4.803,gazetteer
+IA,sibley,43.401476,-95.743031,1.786,gazetteer
+IA,sigourney,41.333974,-92.204448,2.163,gazetteer
+IA,sioux,42.495380,-96.389495,59.153,gazetteer
+IA,sioux center,43.074846,-96.170651,6.396,gazetteer
+IA,sloan,42.233062,-96.224830,0.578,gazetteer
+IA,spencer,43.147025,-95.152691,10.948,gazetteer
+IA,spirit lake,43.416659,-95.113071,4.521,gazetteer
+IA,storm lake,42.642951,-95.196463,5.427,gazetteer
+IA,story,42.185743,-93.586885,2.970,gazetteer
+IA,stuart,41.500464,-94.318105,2.816,gazetteer
+IA,tama,41.965123,-92.573799,2.971,gazetteer
+IA,tiffin,41.705183,-91.653593,4.323,gazetteer
+IA,tipton,41.770121,-91.128281,2.023,gazetteer
+IA,toledo,41.990174,-92.580342,2.295,gazetteer
+IA,underwood,41.380243,-95.682510,1.089,gazetteer
+IA,urbana,42.229835,-91.885511,1.806,gazetteer
+IA,urbandale,41.636656,-93.779889,22.540,gazetteer
+IA,vinton,42.163106,-92.026206,4.885,gazetteer
+IA,walcott,41.587319,-90.780518,3.111,gazetteer
+IA,walnut,41.489453,-95.219669,2.198,gazetteer
+IA,wapello,41.177222,-91.188991,1.299,gazetteer
+IA,washington,41.297913,-91.693671,5.423,gazetteer
+IA,waterloo,42.492327,-92.351947,61.595,gazetteer
+IA,webster,42.462423,-93.818201,9.203,gazetteer
+IA,welton,41.905503,-90.595614,0.263,gazetteer
+IA,west burlington,40.821628,-91.175475,4.837,gazetteer
+IA,west liberty,41.572995,-91.262639,1.767,gazetteer
+IA,wever,40.705655,-91.228102,1.476,gazetteer
+IA,williams,42.489193,-93.541245,0.849,gazetteer
+IA,williamsburg,41.668884,-92.013249,3.370,gazetteer
+ID,american falls,42.782846,-112.854211,1.614,gazetteer
+ID,blackfoot,43.194595,-112.346811,6.148,gazetteer
+ID,bliss,42.924284,-114.947516,0.738,gazetteer
+ID,boise,43.599335,-116.229817,85.157,gazetteer
+ID,bonners ferry,48.693374,-116.318360,2.290,gazetteer
+ID,caldwell,43.645880,-116.659336,25.134,gazetteer
+ID,council,44.733195,-116.436837,1.055,gazetteer
+ID,downey,42.428917,-112.123320,0.960,gazetteer
+ID,dubois,44.171161,-112.228278,2.728,gazetteer
+ID,eden,42.605309,-114.209087,0.312,gazetteer
+ID,fort hall,43.014547,-112.457870,35.127,gazetteer
+ID,franklin,42.009503,-111.802183,1.302,gazetteer
+ID,fruitland,44.016796,-116.920703,2.711,gazetteer
+ID,grangeville,45.925826,-116.121916,1.506,gazetteer
+ID,heyburn,42.559982,-113.762067,2.612,gazetteer
+ID,idaho falls,43.489616,-112.035340,27.150,gazetteer
+ID,jerome,42.718095,-114.515791,5.659,gazetteer
+ID,lewiston,46.393130,-116.993472,17.547,gazetteer
+ID,malad,42.189909,-112.249688,1.689,gazetteer
+ID,marsing,43.546360,-116.810422,0.681,gazetteer
+ID,mccammon,42.648236,-112.189394,2.228,gazetteer
+ID,montpelier,42.325992,-111.298826,2.318,gazetteer
+ID,mountain home,43.131833,-115.696716,7.106,gazetteer
+ID,nampa,43.584972,-116.562935,35.917,gazetteer
+ID,pocatello,42.872748,-112.463836,33.974,gazetteer
+ID,post falls,47.725559,-116.944167,19.116,gazetteer
+ID,twin falls,42.563807,-114.460597,19.864,gazetteer
+ID,wilder,43.677492,-116.907579,0.755,gazetteer
+IL,addison,41.930782,-88.008987,9.829,gazetteer
+IL,alsip,41.670270,-87.737085,6.528,gazetteer
+IL,altamont,39.056115,-88.746922,1.537,gazetteer
+IL,annawan,41.396382,-89.890567,2.142,gazetteer
+IL,atkinson,41.413245,-90.005345,1.907,gazetteer
+IL,atlanta,40.263574,-89.230845,1.249,gazetteer
+IL,barry,39.698310,-91.039918,1.432,gazetteer
+IL,batavia,41.847692,-88.311047,10.949,gazetteer
+IL,bedford park,41.767773,-87.772556,5.934,gazetteer
+IL,bellwood,41.882901,-87.876170,2.398,gazetteer
+IL,belvidere,42.265448,-88.887758,12.660,gazetteer
+IL,bensenville,41.958011,-87.943825,5.532,gazetteer
+IL,benton,38.013187,-88.917281,5.490,gazetteer
+IL,berwyn,41.843333,-87.790926,3.904,gazetteer
+IL,bloomingdale,41.951525,-88.089118,6.766,gazetteer
+IL,bloomington,40.475777,-88.969912,27.112,gazetteer
+IL,bolingbrook,41.687466,-88.106215,24.977,gazetteer
+IL,bourbonnais,41.182994,-87.878473,9.313,gazetteer
+IL,bridgeview,41.740280,-87.806682,4.121,gazetteer
+IL,brighton,39.040863,-90.140041,1.921,gazetteer
+IL,burbank,41.744410,-87.768568,4.181,gazetteer
+IL,carol stream,41.920346,-88.133223,9.145,gazetteer
+IL,carrollton,39.294493,-90.406894,1.902,gazetteer
+IL,casey,39.305420,-87.985307,2.621,gazetteer
+IL,champaign,40.114099,-88.274619,23.026,gazetteer
+IL,channahon,41.422789,-88.262954,16.556,gazetteer
+IL,cherry valley,42.235178,-88.975113,8.405,gazetteer
+IL,chicago,41.837045,-87.684939,227.748,gazetteer
+IL,chicago heights,41.510684,-87.634069,10.367,gazetteer
+IL,cicero,41.844537,-87.759290,5.865,gazetteer
+IL,crest hill,41.574360,-88.113261,8.976,gazetteer
+IL,crete,41.440524,-87.624471,9.448,gazetteer
+IL,crystal lake,42.233209,-88.334360,18.985,gazetteer
+IL,decatur,39.855983,-88.933746,43.700,gazetteer
+IL,dekalb,41.928186,-88.747585,17.516,gazetteer
+IL,des plaines,42.034398,-87.901136,14.238,gazetteer
+IL,divernon,39.570431,-89.653638,0.763,gazetteer
+IL,dixon,41.843288,-89.477547,9.508,gazetteer
+IL,downs,40.398775,-88.889199,2.998,gazetteer
+IL,dundee,42.110435,-88.301351,34.887,gazetteer
+IL,dwight,41.098705,-88.422077,3.864,gazetteer
+IL,east saint louis,38.616361,-90.130528,13.925,gazetteer
+IL,edwards,40.745870,-89.744270,,nominatim
+IL,effingham,39.120662,-88.550859,10.790,gazetteer
+IL,el paso,40.740492,-89.018250,2.145,gazetteer
+IL,elgin,42.038963,-88.325671,38.173,gazetteer
+IL,elk grove,42.005778,-87.993034,11.717,gazetteer
+IL,elwood,41.418139,-88.117170,13.646,gazetteer
+IL,fairfield,38.380632,-88.372524,4.097,gazetteer
+IL,farina,38.829766,-88.780930,1.457,gazetteer
+IL,farmer,40.248118,-88.641811,2.395,gazetteer
+IL,farmersville,39.440651,-89.652508,0.707,gazetteer
+IL,flora,38.665617,-88.473844,4.690,gazetteer
+IL,frankfort,41.507025,-87.870966,15.615,gazetteer
+IL,franklin park,41.935983,-87.879197,4.777,gazetteer
+IL,galatia,37.841977,-88.616482,1.953,gazetteer
+IL,galesburg,40.950217,-90.376564,17.775,gazetteer
+IL,geneseo,41.451252,-90.154844,4.713,gazetteer
+IL,gilberts,42.109981,-88.371882,5.489,gazetteer
+IL,gilman,40.760378,-88.001196,2.433,gazetteer
+IL,goodfield,40.630589,-89.258084,1.684,gazetteer
+IL,granite,38.729283,-90.125472,19.015,gazetteer
+IL,grant park,41.242747,-87.635847,3.422,gazetteer
+IL,grayville,38.255135,-87.996927,2.127,gazetteer
+IL,greenup,39.247946,-88.160025,1.750,gazetteer
+IL,greenville,38.886602,-89.389425,6.309,gazetteer
+IL,gurnee,42.370085,-87.936805,13.514,gazetteer
+IL,hamel,38.892463,-89.838728,1.190,gazetteer
+IL,hampshire,42.115607,-88.505165,10.010,gazetteer
+IL,hanover park,41.982485,-88.142870,6.422,gazetteer
+IL,harrisburg,37.737717,-88.545818,6.612,gazetteer
+IL,hartford,38.813086,-90.092073,5.201,gazetteer
+IL,havana,40.295109,-90.057810,2.776,gazetteer
+IL,henry,41.117367,-89.357282,1.797,gazetteer
+IL,heyworth,40.314356,-88.992276,3.325,gazetteer
+IL,hickory hills,41.724778,-87.828005,2.844,gazetteer
+IL,hillsdale,41.606929,-90.172822,0.648,gazetteer
+IL,hinsdale,41.800683,-87.928172,4.623,gazetteer
+IL,homer glen,41.605179,-87.952373,22.211,gazetteer
+IL,hoopeston,40.460824,-87.663572,3.686,gazetteer
+IL,ina,38.149899,-88.904019,2.405,gazetteer
+IL,itasca,41.976616,-88.018775,5.034,gazetteer
+IL,jacksonville,39.729151,-90.232201,10.563,gazetteer
+IL,joliet,41.516866,-88.147963,66.286,gazetteer
+IL,kankakee,41.101654,-87.863690,15.145,gazetteer
+IL,knoxville,40.906931,-90.285697,2.350,gazetteer
+IL,la grange,41.807213,-87.874148,2.525,gazetteer
+IL,la salle,41.335176,-89.097245,13.501,gazetteer
+IL,lake zurich,42.195009,-88.087729,6.923,gazetteer
+IL,lansing,41.565004,-87.546004,7.463,gazetteer
+IL,le roy,40.339371,-88.761098,2.404,gazetteer
+IL,lemont,41.667328,-87.984411,8.823,gazetteer
+IL,lexington,40.646951,-88.784141,2.047,gazetteer
+IL,libertyville,42.284667,-87.966503,8.808,gazetteer
+IL,lincoln,40.150678,-89.370273,6.247,gazetteer
+IL,litchfield,39.175963,-89.665482,8.957,gazetteer
+IL,lockport,41.591001,-88.029697,11.745,gazetteer
+IL,lombard,41.873844,-88.015491,10.172,gazetteer
+IL,loves park,42.337843,-88.998649,16.325,gazetteer
+IL,macomb,40.470149,-90.683114,10.678,gazetteer
+IL,mahomet,40.190133,-88.389515,9.722,gazetteer
+IL,manteno,41.247850,-87.844308,5.351,gazetteer
+IL,marion,37.734445,-88.941164,14.403,gazetteer
+IL,marshall,39.399532,-87.691168,3.667,gazetteer
+IL,martinsville,39.338421,-87.880862,2.021,gazetteer
+IL,mascoutah,38.518115,-89.800041,9.640,gazetteer
+IL,mattoon,39.477833,-88.362225,10.314,gazetteer
+IL,mc lean,40.313579,-89.168606,1.177,gazetteer
+IL,mchenry,42.336204,-88.291651,14.829,gazetteer
+IL,melrose park,41.902995,-87.863648,4.353,gazetteer
+IL,mendota,41.556655,-89.100507,5.126,gazetteer
+IL,metropolis,37.149639,-88.687354,6.020,gazetteer
+IL,midlothian,41.625428,-87.724233,2.819,gazetteer
+IL,minonk,40.910368,-89.038153,2.400,gazetteer
+IL,minooka,41.447612,-88.284155,9.508,gazetteer
+IL,mokena,41.529863,-87.877710,8.730,gazetteer
+IL,monee,41.417833,-87.749894,4.623,gazetteer
+IL,monmouth,40.914233,-90.643075,4.243,gazetteer
+IL,monroe center,42.099934,-88.994399,1.212,gazetteer
+IL,montgomery,41.721025,-88.358110,10.008,gazetteer
+IL,morris,41.380229,-88.424332,12.392,gazetteer
+IL,morrisonville,39.421668,-89.459007,1.035,gazetteer
+IL,morton,40.613730,-89.466800,12.881,gazetteer
+IL,mount vernon,38.314205,-88.917470,14.659,gazetteer
+IL,mulberry grove,38.925265,-89.261950,1.016,gazetteer
+IL,naperville,41.749173,-88.162019,39.354,gazetteer
+IL,nashville,38.353618,-89.377987,3.081,gazetteer
+IL,new baden,38.536765,-89.707193,1.825,gazetteer
+IL,new berlin,39.726059,-89.914353,1.130,gazetteer
+IL,new lenox,41.510022,-87.970002,16.067,gazetteer
+IL,normal,40.520140,-88.992234,18.683,gazetteer
+IL,north chicago,42.316696,-87.859201,7.996,gazetteer
+IL,oakwood,40.110126,-87.776925,0.928,gazetteer
+IL,oglesby,41.293210,-89.071036,4.992,gazetteer
+IL,okawville,38.434417,-89.547978,2.025,gazetteer
+IL,olney,38.728108,-88.084219,6.931,gazetteer
+IL,oswego,41.683220,-88.338849,15.826,gazetteer
+IL,ottawa,41.354046,-88.823408,14.895,gazetteer
+IL,palatine,42.116467,-88.044361,14.118,gazetteer
+IL,pana,39.394604,-89.090809,3.856,gazetteer
+IL,pekin,40.568757,-89.625115,15.720,gazetteer
+IL,peoria,40.751641,-89.617198,48.130,gazetteer
+IL,peotone,41.330733,-87.796345,2.015,gazetteer
+IL,peru,41.357929,-89.139390,10.316,gazetteer
+IL,plainfield,41.630301,-88.245282,25.903,gazetteer
+IL,plano,41.680353,-88.536308,8.979,gazetteer
+IL,poplar grove,42.351097,-88.843783,7.877,gazetteer
+IL,posen,41.629067,-87.685842,1.169,gazetteer
+IL,princeton,41.380565,-89.464100,8.240,gazetteer
+IL,rantoul,40.302560,-88.154880,8.490,gazetteer
+IL,riverdale,41.642695,-87.635640,3.575,gazetteer
+IL,riverton,39.846145,-89.536367,3.218,gazetteer
+IL,rochelle,41.919149,-89.063661,13.759,gazetteer
+IL,rockford,42.259300,-89.063478,65.313,gazetteer
+IL,romeoville,41.627924,-88.101182,19.329,gazetteer
+IL,roscoe,42.425559,-89.009455,10.265,gazetteer
+IL,round lake,42.343181,-88.102099,5.560,gazetteer
+IL,salem,38.627537,-88.959448,6.991,gazetteer
+IL,schiller park,41.958626,-87.869317,2.770,gazetteer
+IL,shannon,42.152447,-89.740174,0.482,gazetteer
+IL,south beloit,42.484842,-89.027433,6.167,gazetteer
+IL,south elgin,41.990254,-88.314285,7.268,gazetteer
+IL,south holland,41.598372,-87.602736,7.236,gazetteer
+IL,south pekin,40.495497,-89.652382,0.515,gazetteer
+IL,springfield,39.791063,-89.644572,61.261,gazetteer
+IL,stockton,42.352519,-90.002019,1.877,gazetteer
+IL,sugar grove,41.768621,-88.448896,10.495,gazetteer
+IL,tilton,40.094978,-87.642148,3.802,gazetteer
+IL,tinley park,41.568579,-87.804217,16.183,gazetteer
+IL,tonica,41.215870,-89.069956,1.363,gazetteer
+IL,troy,38.726219,-89.893470,6.235,gazetteer
+IL,tuscola,39.795912,-88.275483,2.949,gazetteer
+IL,university park,41.446894,-87.712969,10.727,gazetteer
+IL,utica,41.345599,-88.986337,18.007,gazetteer
+IL,vandalia,38.974564,-89.110695,8.147,gazetteer
+IL,villa park,41.885612,-87.978235,4.722,gazetteer
+IL,virginia,39.952942,-90.210446,1.207,gazetteer
+IL,wadsworth,42.450687,-87.925147,9.844,gazetteer
+IL,warrenville,41.820977,-88.187454,5.425,gazetteer
+IL,waukegan,42.369447,-87.870898,24.259,gazetteer
+IL,wenona,41.048655,-89.052258,0.736,gazetteer
+IL,west chicago,41.894469,-88.221121,15.406,gazetteer
+IL,west frankfort,37.899495,-88.930814,4.984,gazetteer
+IL,williamsville,39.956112,-89.543628,1.548,gazetteer
+IL,willow springs,41.734137,-87.884010,4.149,gazetteer
+IL,wilmington,41.319383,-88.160248,14.040,gazetteer
+IL,winnebago,42.267088,-89.233970,1.934,gazetteer
+IL,wood dale,41.966306,-87.980851,4.789,gazetteer
+IL,woodhull,41.178433,-90.322179,0.878,gazetteer
+IL,yorkville,41.661736,-88.428596,20.144,gazetteer
+IN,angola,41.641090,-85.010973,6.730,gazetteer
+IN,ashley,41.521494,-85.061398,1.904,gazetteer
+IN,austin,38.740285,-85.810319,3.172,gazetteer
+IN,bloomfield,39.026134,-86.937364,1.409,gazetteer
+IN,bloomington,39.163700,-86.524264,23.250,gazetteer
+IN,bluffton,40.743479,-85.172111,8.528,gazetteer
+IN,bourbon,41.299394,-86.116852,1.151,gazetteer
+IN,brazil,39.522449,-87.124479,3.687,gazetteer
+IN,bristol,41.716587,-85.825139,5.307,gazetteer
+IN,butler,41.427148,-84.872266,2.030,gazetteer
+IN,cambridge,39.812084,-85.170820,1.008,gazetteer
+IN,carlisle,38.960778,-87.401424,0.518,gazetteer
+IN,chesterton,41.599822,-87.054996,9.407,gazetteer
+IN,cicero,40.121932,-86.034042,1.629,gazetteer
+IN,clayton,39.688392,-86.521856,0.650,gazetteer
+IN,cloverdale,39.521221,-86.798689,3.488,gazetteer
+IN,covington,40.141470,-87.390599,1.445,gazetteer
+IN,crawfordsville,40.041286,-86.897576,10.239,gazetteer
+IN,daleville,40.118872,-85.556247,2.128,gazetteer
+IN,danville,39.758812,-86.495282,10.063,gazetteer
+IN,decatur,40.828854,-84.927813,6.102,gazetteer
+IN,demotte,41.199271,-87.195453,3.586,gazetteer
+IN,dyer,41.497804,-87.509012,6.156,gazetteer
+IN,edinburgh,39.351870,-85.963755,3.311,gazetteer
+IN,elkhart,41.691543,-85.962248,28.117,gazetteer
+IN,evansville,37.987737,-87.534705,47.355,gazetteer
+IN,fort wayne,41.088193,-85.142791,111.760,gazetteer
+IN,fowler,40.617228,-87.317929,1.412,gazetteer
+IN,frankfort,40.281025,-86.521254,8.055,gazetteer
+IN,fremont,41.727622,-84.938855,3.108,gazetteer
+IN,gary,41.590740,-87.347113,49.932,gazetteer
+IN,gas,40.488650,-85.594335,5.027,gazetteer
+IN,gaston,40.314005,-85.501005,0.364,gazetteer
+IN,geneva,40.596721,-84.957252,1.104,gazetteer
+IN,georgetown,38.298796,-85.963055,2.176,gazetteer
+IN,goshen,41.573884,-85.829986,17.929,gazetteer
+IN,greenfield,39.793283,-85.772548,14.229,gazetteer
+IN,greensburg,39.351019,-85.501189,9.362,gazetteer
+IN,greenwood,39.603372,-86.105227,28.691,gazetteer
+IN,grovertown,41.375043,-86.504734,,nominatim
+IN,hammond,41.618736,-87.494949,22.740,gazetteer
+IN,hanna,41.412027,-86.779449,0.978,gazetteer
+IN,haubstadt,38.203242,-87.574735,0.713,gazetteer
+IN,hebron,41.325085,-87.201916,2.000,gazetteer
+IN,highland,41.546622,-87.457616,6.926,gazetteer
+IN,hobart,41.513530,-87.276399,26.196,gazetteer
+IN,howe,41.722822,-85.425486,1.788,gazetteer
+IN,huntington,40.880825,-85.505497,9.443,gazetteer
+IN,indianapolis,39.776664,-86.145935,361.015,gazetteer
+IN,jasper,38.393152,-86.940575,13.299,gazetteer
+IN,kendallville,41.443361,-85.258154,6.115,gazetteer
+IN,knightstown,39.795537,-85.530811,1.047,gazetteer
+IN,kokomo,40.464011,-86.127349,36.678,gazetteer
+IN,la porte,41.606072,-86.713679,12.652,gazetteer
+IN,lafayette,40.399410,-86.862806,30.374,gazetteer
+IN,lake,41.130830,-87.439024,3.944,gazetteer
+IN,lake station,41.576735,-87.252878,8.292,gazetteer
+IN,lawrenceburg,39.107385,-84.875770,5.286,gazetteer
+IN,leavenworth,38.200084,-86.350105,0.878,gazetteer
+IN,lebanon,40.033106,-86.448155,17.307,gazetteer
+IN,logansport,40.748067,-86.354722,10.494,gazetteer
+IN,madison,38.758829,-85.397135,8.640,gazetteer
+IN,marion,40.549986,-85.660420,15.703,gazetteer
+IN,martinsville,39.414711,-86.431699,9.157,gazetteer
+IN,medaryville,41.080356,-86.890549,0.459,gazetteer
+IN,memphis,38.494822,-85.767036,2.598,gazetteer
+IN,merrillville,41.472687,-87.318070,33.219,gazetteer
+IN,michigan,41.708776,-86.866875,20.633,gazetteer
+IN,middlebury,41.670559,-85.708679,4.584,gazetteer
+IN,mitchell,38.737092,-86.475220,3.594,gazetteer
+IN,monon,40.864228,-86.878624,0.885,gazetteer
+IN,mooresville,39.602494,-86.368715,6.709,gazetteer
+IN,muncie,40.198826,-85.395059,27.404,gazetteer
+IN,new haven,41.067905,-85.016282,12.852,gazetteer
+IN,new paris,41.501906,-85.825507,1.555,gazetteer
+IN,north vernon,39.014854,-85.630055,7.674,gazetteer
+IN,pendleton,40.008509,-85.760809,13.510,gazetteer
+IN,peru,40.758651,-86.070561,5.056,gazetteer
+IN,pierceton,41.199266,-85.703116,1.248,gazetteer
+IN,pittsboro,39.871141,-86.465499,4.279,gazetteer
+IN,plainfield,39.693193,-86.371985,26.929,gazetteer
+IN,plymouth,41.348770,-86.319336,7.571,gazetteer
+IN,portage,41.591612,-87.178939,25.634,gazetteer
+IN,remington,40.769405,-87.129724,3.814,gazetteer
+IN,rensselaer,40.950515,-87.153295,7.149,gazetteer
+IN,richmond,39.832086,-84.890917,24.261,gazetteer
+IN,rochester,41.060392,-86.198313,4.572,gazetteer
+IN,rockport,37.889918,-87.054244,1.658,gazetteer
+IN,rolling prairie,41.674467,-86.619898,1.056,gazetteer
+IN,saint croix,38.223953,-86.586339,,nominatim
+IN,saint paul,39.428152,-85.628713,0.293,gazetteer
+IN,seymour,38.946847,-85.889180,13.281,gazetteer
+IN,shelbyville,39.545277,-85.779499,13.694,gazetteer
+IN,south bend,41.676643,-86.268809,41.895,gazetteer
+IN,spiceland,39.843142,-85.426053,1.458,gazetteer
+IN,straughn,39.808384,-85.290842,0.141,gazetteer
+IN,taylorsville,39.296476,-85.950274,1.064,gazetteer
+IN,terre haute,39.464152,-87.376036,34.773,gazetteer
+IN,tipton,40.282484,-86.043208,2.738,gazetteer
+IN,valparaiso,41.479812,-87.052273,17.142,gazetteer
+IN,vincennes,38.676621,-87.509956,7.455,gazetteer
+IN,wanatah,41.430561,-86.892347,1.399,gazetteer
+IN,warren,40.687688,-85.424650,1.083,gazetteer
+IN,washington,38.658226,-87.160361,6.670,gazetteer
+IN,waterloo,41.437398,-85.051661,2.110,gazetteer
+IN,west lafayette,40.443707,-86.923616,13.559,gazetteer
+IN,westville,41.537547,-86.904942,3.251,gazetteer
+IN,whiteland,39.555138,-86.074352,5.479,gazetteer
+IN,whitestown,39.971672,-86.371739,15.852,gazetteer
+IN,winamac,41.053501,-86.603678,1.361,gazetteer
+IN,woodburn,41.128114,-84.850513,1.026,gazetteer
+IN,yorktown,40.181891,-85.508155,31.930,gazetteer
+KS,abilene,38.924503,-97.228004,4.830,gazetteer
+KS,alma,39.015681,-96.287096,0.585,gazetteer
+KS,atchison,39.562552,-95.136611,8.016,gazetteer
+KS,belle plaine,37.393428,-97.279548,0.830,gazetteer
+KS,belleville,39.824337,-97.633855,2.056,gazetteer
+KS,beloit,39.464698,-98.108340,3.920,gazetteer
+KS,bunker hill,38.875298,-98.698938,1.386,gazetteer
+KS,chanute,37.669661,-95.464162,7.101,gazetteer
+KS,cherryvale,37.269148,-95.553354,2.004,gazetteer
+KS,clay center,39.381182,-97.127372,3.191,gazetteer
+KS,coffeyville,37.032717,-95.651580,9.469,gazetteer
+KS,colby,39.384564,-101.044978,3.676,gazetteer
+KS,concordia,39.566865,-97.646767,4.504,gazetteer
+KS,cunningham,37.644623,-98.431130,0.458,gazetteer
+KS,dodge,37.760670,-100.017863,15.013,gazetteer
+KS,douglass,37.516944,-97.010425,1.064,gazetteer
+KS,edgerton,38.769314,-94.965141,8.653,gazetteer
+KS,el dorado,37.821624,-96.862203,9.563,gazetteer
+KS,ellis,38.934654,-99.556791,1.657,gazetteer
+KS,ellsworth,38.732638,-98.228568,2.393,gazetteer
+KS,emporia,38.401860,-96.191654,12.453,gazetteer
+KS,fairview,39.839579,-95.728101,0.343,gazetteer
+KS,florence,38.243075,-96.929155,0.766,gazetteer
+KS,fort scott,37.828000,-94.704141,5.583,gazetteer
+KS,fredonia,37.533095,-95.822348,2.439,gazetteer
+KS,garden,37.975876,-100.850884,11.205,gazetteer
+KS,gardner,38.808675,-94.922510,14.574,gazetteer
+KS,garnett,38.285873,-95.241231,3.082,gazetteer
+KS,goodland,39.348512,-101.713819,4.500,gazetteer
+KS,hanover,39.893170,-96.875067,0.599,gazetteer
+KS,hays,38.882156,-99.321975,8.742,gazetteer
+KS,hesston,38.140061,-97.427002,3.573,gazetteer
+KS,hiawatha,39.851660,-95.537789,2.612,gazetteer
+KS,holcomb,37.985983,-100.993619,1.237,gazetteer
+KS,hugoton,37.174510,-101.344544,2.095,gazetteer
+KS,iola,37.927427,-95.400669,4.465,gazetteer
+KS,johnson,37.570442,-101.744783,2.142,gazetteer
+KS,junction,39.027220,-96.852271,11.545,gazetteer
+KS,kansas,39.122539,-94.741781,124.737,gazetteer
+KS,lakin,37.940016,-101.258444,0.946,gazetteer
+KS,lawrence,38.959551,-95.265468,34.620,gazetteer
+KS,lebo,38.416179,-95.862482,0.957,gazetteer
+KS,lenexa,38.965268,-94.803937,34.075,gazetteer
+KS,leon,37.689746,-96.783772,0.723,gazetteer
+KS,liberal,37.046108,-100.927706,12.019,gazetteer
+KS,maple hill,39.085423,-96.028015,0.243,gazetteer
+KS,marysville,39.843690,-96.638878,4.562,gazetteer
+KS,matfield green,38.159651,-96.562014,0.142,gazetteer
+KS,mcpherson,38.369881,-97.664518,8.188,gazetteer
+KS,meade,37.283612,-100.343022,1.464,gazetteer
+KS,medicine lodge,37.285137,-98.581185,1.198,gazetteer
+KS,moran,37.916542,-95.171429,0.419,gazetteer
+KS,mullinville,37.588574,-99.475560,0.641,gazetteer
+KS,newton,38.037683,-97.345018,14.844,gazetteer
+KS,norton,39.836219,-99.891596,1.908,gazetteer
+KS,oakley,39.123486,-100.845153,1.937,gazetteer
+KS,oberlin,39.823040,-100.530737,1.910,gazetteer
+KS,olathe,38.882031,-94.820054,64.409,gazetteer
+KS,ottawa,38.600080,-95.262777,10.321,gazetteer
+KS,overbrook,38.779367,-95.556967,0.544,gazetteer
+KS,parsons,37.334013,-95.264998,10.631,gazetteer
+KS,phillipsburg,39.751215,-99.320973,1.702,gazetteer
+KS,pleasanton,38.177877,-94.705328,2.168,gazetteer
+KS,powhattan,39.761734,-95.634011,0.137,gazetteer
+KS,pratt,37.698576,-98.765936,7.723,gazetteer
+KS,prescott,38.063122,-94.692512,0.285,gazetteer
+KS,russell,38.887455,-98.851392,4.857,gazetteer
+KS,sabetha,39.910228,-95.792832,3.331,gazetteer
+KS,saint marys,39.194168,-96.064174,1.178,gazetteer
+KS,salina,38.813085,-97.614477,26.291,gazetteer
+KS,scott,38.478872,-100.903053,2.713,gazetteer
+KS,seneca,39.837998,-96.069608,1.788,gazetteer
+KS,severy,37.621955,-96.227525,0.490,gazetteer
+KS,smith center,39.773939,-98.783474,1.229,gazetteer
+KS,south haven,37.049495,-97.401264,0.999,gazetteer
+KS,south hutchinson,38.023082,-97.944845,2.843,gazetteer
+KS,spearville,37.848067,-99.754714,0.628,gazetteer
+KS,strong,38.395431,-96.536666,0.548,gazetteer
+KS,sublette,37.482179,-100.846563,1.058,gazetteer
+KS,tecumseh,39.034955,-95.579650,3.569,gazetteer
+KS,tonganoxie,39.107890,-95.079090,4.063,gazetteer
+KS,topeka,39.034673,-95.696191,61.897,gazetteer
+KS,tribune,38.472037,-101.754525,0.742,gazetteer
+KS,ulysses,37.577342,-101.354864,3.228,gazetteer
+KS,wakeeney,39.023449,-99.881455,1.783,gazetteer
+KS,washington,39.815798,-97.048422,0.972,gazetteer
+KS,wathena,39.761058,-94.927518,2.342,gazetteer
+KS,wellington,37.278109,-97.406672,7.618,gazetteer
+KS,wellsville,38.717662,-95.077862,1.719,gazetteer
+KS,wichita,37.690638,-97.345836,165.074,gazetteer
+KY,albany,36.690546,-85.135489,2.274,gazetteer
+KY,ashland,38.459492,-82.645081,10.735,gazetteer
+KY,bardstown,37.817665,-85.455345,12.107,gazetteer
+KY,beaver dam,37.403758,-86.873606,3.038,gazetteer
+KY,benton,36.848003,-88.361650,5.099,gazetteer
+KY,berea,37.589296,-84.294502,16.515,gazetteer
+KY,bowling green,36.976832,-86.433661,41.989,gazetteer
+KY,calvert,37.046422,-88.395537,17.869,gazetteer
+KY,campbellsville,37.343920,-85.352238,7.565,gazetteer
+KY,caneyville,37.422980,-86.499732,1.648,gazetteer
+KY,catlettsburg,38.417041,-82.603017,1.334,gazetteer
+KY,columbia,37.103437,-85.307537,4.872,gazetteer
+KY,corbin,36.931584,-84.100790,7.947,gazetteer
+KY,east bernstadt,37.192677,-84.129211,2.113,gazetteer
+KY,elizabethtown,37.704002,-85.878881,28.014,gazetteer
+KY,florence,38.993405,-84.648186,11.176,gazetteer
+KY,frankfort,38.194966,-84.865877,14.771,gazetteer
+KY,franklin,36.718029,-86.557576,15.083,gazetteer
+KY,georgetown,38.260181,-84.534921,17.693,gazetteer
+KY,glencoe,38.724990,-84.823276,1.761,gazetteer
+KY,glendale,37.601728,-85.905519,,nominatim
+KY,grayson,38.333895,-82.935811,2.775,gazetteer
+KY,greenup,38.566502,-82.823620,2.106,gazetteer
+KY,hanson,37.418006,-87.478957,2.171,gazetteer
+KY,henderson,37.838416,-87.580971,16.902,gazetteer
+KY,hopkinsville,36.839284,-87.473544,32.811,gazetteer
+KY,horse cave,37.169892,-85.917188,3.145,gazetteer
+KY,isom,37.187876,-82.898772,,nominatim
+KY,kuttawa,37.060467,-88.114389,2.188,gazetteer
+KY,lebanon junction,37.835239,-85.722355,5.642,gazetteer
+KY,lewisport,37.930668,-86.902816,0.953,gazetteer
+KY,lexington,38.040678,-84.458272,283.854,gazetteer
+KY,london,37.109952,-84.081679,12.667,gazetteer
+KY,louisville,38.165376,-85.647377,263.038,gazetteer
+KY,madisonville,37.341036,-87.503475,17.867,gazetteer
+KY,mayfield,36.737459,-88.644491,7.350,gazetteer
+KY,maysville,38.650015,-83.792961,18.974,gazetteer
+KY,middlesboro,36.607297,-83.714332,,nominatim
+KY,morehead,38.190026,-83.449072,9.675,gazetteer
+KY,morgantown,37.217410,-86.700155,3.327,gazetteer
+KY,mortons gap,37.242200,-87.467543,1.184,gazetteer
+KY,mount sterling,38.065465,-83.948822,4.495,gazetteer
+KY,mount vernon,37.357071,-84.332869,2.814,gazetteer
+KY,murray,36.614202,-88.322075,11.693,gazetteer
+KY,nicholasville,37.892260,-84.565647,15.209,gazetteer
+KY,oak grove,36.673774,-87.422506,10.709,gazetteer
+KY,owensboro,37.757172,-87.117398,21.298,gazetteer
+KY,paducah,37.070892,-88.644477,20.349,gazetteer
+KY,pendleton,38.462288,-85.303568,,nominatim
+KY,richmond,37.729145,-84.299364,21.960,gazetteer
+KY,russell springs,37.050696,-85.080481,4.716,gazetteer
+KY,russellville,36.839518,-86.895579,10.992,gazetteer
+KY,sadieville,38.387768,-84.551346,1.083,gazetteer
+KY,scottsville,36.749261,-86.207621,6.595,gazetteer
+KY,shepherdsville,37.981425,-85.702007,16.322,gazetteer
+KY,simpsonville,38.215248,-85.346854,2.969,gazetteer
+KY,smiths grove,37.050205,-86.208076,0.780,gazetteer
+KY,somerset,37.086473,-84.605350,14.761,gazetteer
+KY,sonora,37.525398,-85.898315,1.646,gazetteer
+KY,sparta,38.695435,-84.906136,6.248,gazetteer
+KY,tollesboro,38.599008,-83.545458,129.395,gazetteer
+KY,vanceburg,38.594531,-83.323614,1.449,gazetteer
+KY,waddy,38.137015,-85.074398,,nominatim
+KY,walton,38.862427,-84.615043,4.755,gazetteer
+KY,williamsburg,36.738714,-84.165651,4.169,gazetteer
+KY,willisburg,37.810316,-85.119581,0.686,gazetteer
+KY,winchester,38.002364,-84.190586,9.229,gazetteer
+LA,alexandria,31.293449,-92.470189,28.477,gazetteer
+LA,amite,30.732164,-90.515286,3.877,gazetteer
+LA,arcadia,32.550848,-92.921373,3.645,gazetteer
+LA,baton rouge,30.440443,-91.133166,86.943,gazetteer
+LA,belle chasse,29.858697,-90.003290,8.168,gazetteer
+LA,belle rose,30.042205,-91.049721,5.365,gazetteer
+LA,berwick,29.700548,-91.235184,5.901,gazetteer
+LA,bethany,32.373768,-94.037965,,nominatim
+LA,bossier,32.523674,-93.655426,44.390,gazetteer
+LA,boyce,31.389895,-92.670374,0.506,gazetteer
+LA,breaux bridge,30.283099,-91.905919,7.716,gazetteer
+LA,broussard,30.137444,-91.955830,18.168,gazetteer
+LA,bunkie,30.953661,-92.188111,3.022,gazetteer
+LA,calhoun,32.515309,-92.353926,2.362,gazetteer
+LA,chalmette,29.944015,-89.966005,7.174,gazetteer
+LA,convent,30.015211,-90.820234,3.887,gazetteer
+LA,coushatta,32.025834,-93.340597,3.340,gazetteer
+LA,crowley,30.217897,-92.374840,5.850,gazetteer
+LA,cut off,29.516283,-90.329714,14.640,gazetteer
+LA,delcambre,29.951114,-91.991710,1.172,gazetteer
+LA,delhi,32.452843,-91.489976,2.872,gazetteer
+LA,delta,32.322201,-90.958549,4.437,gazetteer
+LA,denham springs,30.474329,-90.959027,7.323,gazetteer
+LA,duson,30.238360,-92.189070,2.990,gazetteer
+LA,egan,30.245515,-92.511594,4.849,gazetteer
+LA,eunice,30.490429,-92.419064,5.138,gazetteer
+LA,farmerville,32.775105,-92.400519,5.780,gazetteer
+LA,franklin,29.784946,-91.509567,9.962,gazetteer
+LA,frierson,32.246949,-93.686859,0.552,gazetteer
+LA,galliano,29.445857,-90.307745,11.144,gazetteer
+LA,garyville,30.065727,-90.634729,14.286,gazetteer
+LA,gonzales,30.212739,-90.922402,9.163,gazetteer
+LA,gramercy,30.061913,-90.693634,2.013,gazetteer
+LA,grand coteau,30.420237,-92.043790,2.423,gazetteer
+LA,gray,29.678003,-90.783138,11.480,gazetteer
+LA,greensburg,30.829640,-90.669859,2.519,gazetteer
+LA,greenwood,32.431470,-93.959889,8.994,gazetteer
+LA,grosse tete,30.415418,-91.439400,1.467,gazetteer
+LA,hammond,30.505650,-90.456493,14.251,gazetteer
+LA,haughton,32.527609,-93.504172,5.722,gazetteer
+LA,hosston,32.886080,-93.882689,2.663,gazetteer
+LA,houma,29.578681,-90.708023,14.467,gazetteer
+LA,ida,32.998902,-93.896379,1.420,gazetteer
+LA,iowa,30.241367,-93.013028,3.396,gazetteer
+LA,jennings,30.223978,-92.658295,10.560,gazetteer
+LA,jonesville,31.622318,-91.834430,1.915,gazetteer
+LA,kenner,30.010227,-90.254820,14.889,gazetteer
+LA,kentwood,30.933755,-90.515162,7.110,gazetteer
+LA,la place,30.072157,-90.477008,20.895,gazetteer
+LA,lafayette,30.205600,-92.028058,56.188,gazetteer
+LA,lake charles,30.199020,-93.210835,47.469,gazetteer
+LA,larose,29.565196,-90.376167,10.868,gazetteer
+LA,leesville,31.141120,-93.284230,8.912,gazetteer
+LA,livingston,30.495289,-90.746698,3.223,gazetteer
+LA,mansfield,32.035341,-93.699665,3.652,gazetteer
+LA,mansura,31.067324,-92.052825,2.854,gazetteer
+LA,marrero,29.885726,-90.113221,7.200,gazetteer
+LA,mathews,29.682154,-90.555900,3.981,gazetteer
+LA,minden,32.619146,-93.272754,15.037,gazetteer
+LA,monroe,32.518986,-92.077180,29.732,gazetteer
+LA,morgan,29.710332,-91.191542,5.984,gazetteer
+LA,natchitoches,31.734775,-93.100942,23.162,gazetteer
+LA,new iberia,30.005493,-91.820307,11.141,gazetteer
+LA,new orleans,30.053420,-89.934502,169.500,gazetteer
+LA,oakdale,30.816418,-92.655855,5.192,gazetteer
+LA,opelousas,30.524897,-92.081654,9.672,gazetteer
+LA,pearl river,30.371353,-89.750359,3.733,gazetteer
+LA,plaquemine,30.283156,-91.243812,2.923,gazetteer
+LA,port allen,30.443835,-91.207410,2.835,gazetteer
+LA,port barre,30.555523,-91.955962,1.078,gazetteer
+LA,raceland,29.723489,-90.629751,21.568,gazetteer
+LA,rayne,30.240513,-92.267335,3.824,gazetteer
+LA,rayville,32.470982,-91.757449,2.310,gazetteer
+LA,reserve,30.072962,-90.555022,14.559,gazetteer
+LA,roanoke,30.235526,-92.748141,0.428,gazetteer
+LA,ruston,32.532986,-92.635327,21.188,gazetteer
+LA,saint francisville,30.784234,-91.376417,1.825,gazetteer
+LA,saint gabriel,30.255202,-91.100363,29.657,gazetteer
+LA,saint james,30.018643,-90.850881,8.388,gazetteer
+LA,saint martinville,30.127002,-91.831118,3.170,gazetteer
+LA,saint rose,29.963475,-90.307893,6.606,gazetteer
+LA,schriever,29.728672,-90.835398,14.254,gazetteer
+LA,shreveport,32.466879,-93.792193,108.165,gazetteer
+LA,slidell,30.288913,-89.782926,15.214,gazetteer
+LA,sorrento,30.183623,-90.866567,3.633,gazetteer
+LA,springhill,33.001934,-93.461511,6.213,gazetteer
+LA,starks,30.310462,-93.666698,3.429,gazetteer
+LA,sulphur,30.229792,-93.356343,11.235,gazetteer
+LA,tallulah,32.406696,-91.191700,2.783,gazetteer
+LA,thibodaux,29.794874,-90.814578,6.792,gazetteer
+LA,vidalia,31.566751,-91.440444,2.594,gazetteer
+LA,ville platte,30.689858,-92.274165,4.017,gazetteer
+LA,vinton,30.195435,-93.582246,5.097,gazetteer
+LA,vivian,32.871072,-93.986249,5.517,gazetteer
+LA,west monroe,32.512340,-92.151070,8.026,gazetteer
+LA,westwego,29.905363,-90.143545,3.116,gazetteer
+LA,winnfield,31.923969,-92.642475,3.642,gazetteer
+MA,adams,42.629085,-73.118747,2.450,gazetteer
+MA,ayer,42.562221,-71.584844,1.326,gazetteer
+MA,berlin,42.384929,-71.633889,12.972,gazetteer
+MA,blandford,42.175006,-72.923862,1.150,gazetteer
+MA,boylston,42.355049,-71.716157,16.057,gazetteer
+MA,bridgewater,41.972376,-70.978773,27.241,gazetteer
+MA,charlton,42.133935,-71.968025,42.180,gazetteer
+MA,chicopee,42.177586,-72.570189,22.906,gazetteer
+MA,fall river,41.725351,-71.094162,33.123,gazetteer
+MA,framingham,42.307905,-71.436196,25.044,gazetteer
+MA,lancaster,42.483569,-71.675585,27.469,gazetteer
+MA,lee,42.306836,-73.250736,1.325,gazetteer
+MA,leominster,42.520876,-71.770611,28.823,gazetteer
+MA,lexington,42.445222,-71.230015,16.433,gazetteer
+MA,ludlow,42.183577,-72.457812,27.196,gazetteer
+MA,methuen,42.742641,-71.178651,22.212,gazetteer
+MA,millbury,42.192246,-71.777649,15.715,gazetteer
+MA,natick,42.284822,-71.348811,14.959,gazetteer
+MA,newton lower falls,42.325800,-71.256341,,nominatim
+MA,north billerica,42.585262,-71.287764,,nominatim
+MA,north oxford,42.150095,-71.868405,,nominatim
+MA,norwood,42.187364,-71.195971,10.379,gazetteer
+MA,orange,42.605437,-72.292074,5.992,gazetteer
+MA,peabody,42.534310,-70.969443,16.237,gazetteer
+MA,plymouth,41.958343,-70.663800,2.238,gazetteer
+MA,salisbury,42.831098,-70.847109,5.881,gazetteer
+MA,seekonk,41.839798,-71.318047,18.395,gazetteer
+MA,shrewsbury,42.284767,-71.714228,20.743,gazetteer
+MA,springfield,42.115454,-72.539978,31.870,gazetteer
+MA,sturbridge,42.097106,-72.054995,5.330,gazetteer
+MA,sutton,42.132051,-71.750318,32.414,gazetteer
+MA,uxbridge,42.061166,-71.643628,29.588,gazetteer
+MA,westborough,42.267441,-71.617492,1.888,gazetteer
+MA,westminster,42.554600,-71.905440,35.441,gazetteer
+MA,whately,42.430995,-72.642437,20.155,gazetteer
+MA,wrentham,42.052671,-71.356858,21.706,gazetteer
+MD,aberdeen,39.516403,-76.174518,6.962,gazetteer
+MD,accident,39.625688,-79.319958,0.494,gazetteer
+MD,baltimore,39.300032,-76.610476,80.946,gazetteer
+MD,beltsville,39.039903,-76.920443,7.206,gazetteer
+MD,big pool,39.625094,-78.016168,0.108,gazetteer
+MD,bladensburg,38.942368,-76.925910,0.990,gazetteer
+MD,brandywine,38.682077,-76.885314,21.040,gazetteer
+MD,capitol heights,38.876687,-76.907569,0.779,gazetteer
+MD,centreville,39.042265,-76.062538,2.737,gazetteer
+MD,clinton,38.750917,-76.902669,25.017,gazetteer
+MD,cumberland,39.651310,-78.757959,10.131,gazetteer
+MD,curtis bay,39.225219,-76.590031,,nominatim
+MD,denton,38.879421,-75.824452,5.267,gazetteer
+MD,dundalk,39.266824,-76.496531,13.088,gazetteer
+MD,edgewood,39.420290,-76.296846,17.102,gazetteer
+MD,elkridge,39.195483,-76.741082,8.360,gazetteer
+MD,elkton,39.605776,-75.821686,9.043,gazetteer
+MD,emmitsburg,39.705192,-77.321301,1.617,gazetteer
+MD,frederick,39.434089,-77.414539,23.961,gazetteer
+MD,gaithersburg,39.148601,-77.195131,10.338,gazetteer
+MD,glen burnie,39.156271,-76.606996,17.313,gazetteer
+MD,grantsville,39.696916,-79.152849,1.037,gazetteer
+MD,hagerstown,39.640182,-77.722691,12.921,gazetteer
+MD,hancock,39.704578,-78.163270,2.978,gazetteer
+MD,hunt valley,39.492261,-76.658953,,nominatim
+MD,hurlock,38.625712,-75.867186,2.668,gazetteer
+MD,hyattsville,38.961205,-76.954935,2.705,gazetteer
+MD,jessup,39.149094,-76.776388,6.048,gazetteer
+MD,mardela springs,38.457629,-75.755482,0.394,gazetteer
+MD,middle river,39.339519,-76.428702,12.758,gazetteer
+MD,millersville,39.059554,-76.648022,,nominatim
+MD,newburg,38.377348,-76.953305,,nominatim
+MD,north east,39.608037,-75.941655,2.041,gazetteer
+MD,nottingham,39.363996,-76.452184,,nominatim
+MD,perryville,39.572968,-76.064923,3.192,gazetteer
+MD,rockville,39.083666,-77.155585,13.567,gazetteer
+MD,salisbury,38.375328,-75.585925,13.812,gazetteer
+MD,thurmont,39.619976,-77.407695,3.116,gazetteer
+MD,upper marlboro,38.816495,-76.753670,1.473,gazetteer
+MD,waldorf,38.609172,-76.919776,36.236,gazetteer
+MD,walkersville,39.474323,-77.363352,4.763,gazetteer
+MD,westover,38.124011,-75.706317,,nominatim
+MD,white marsh,39.381546,-76.458420,5.310,gazetteer
+MD,williamsport,39.597345,-77.817972,0.983,gazetteer
+ME,auburn,44.084537,-70.249649,59.339,gazetteer
+ME,augusta,44.334904,-69.734199,55.142,gazetteer
+ME,baileyville,45.182325,-67.441681,37.254,gazetteer
+ME,bangor,44.829625,-68.788767,34.259,gazetteer
+ME,biddeford,43.438733,-70.392943,30.085,gazetteer
+ME,brownville,45.356518,-69.017524,43.804,gazetteer
+ME,canaan,44.782176,-69.546316,41.156,gazetteer
+ME,corinna,44.922741,-69.265852,2.129,gazetteer
+ME,corinth,44.980473,-69.010748,40.270,gazetteer
+ME,dover foxcroft,45.205071,-69.223215,8.381,gazetteer
+ME,fairfield,44.590339,-69.605215,1.837,gazetteer
+ME,farmington,44.668373,-70.144039,4.035,gazetteer
+ME,greenville,45.466113,-69.577856,4.114,gazetteer
+ME,holden,44.761837,-68.675967,31.322,gazetteer
+ME,houlton,46.121447,-67.832210,5.256,gazetteer
+ME,kittery,43.089985,-70.738321,2.799,gazetteer
+ME,liberty,44.369093,-69.336000,26.001,gazetteer
+ME,lincoln,45.362677,-68.501730,7.426,gazetteer
+ME,medway,45.642403,-68.478671,41.003,gazetteer
+ME,newport,44.836429,-69.254846,3.516,gazetteer
+ME,portland,43.633157,-70.185305,21.540,gazetteer
+ME,princeton,45.144593,-67.526972,36.623,gazetteer
+ME,richmond,44.099038,-69.809567,7.128,gazetteer
+ME,scarborough,43.571203,-70.334170,47.748,gazetteer
+ME,sherman,45.890013,-68.359345,40.037,gazetteer
+ME,skowhegan,44.778149,-69.712196,13.365,gazetteer
+ME,turner,44.257811,-70.257865,1.456,gazetteer
+ME,warren,44.128010,-69.243885,46.472,gazetteer
+ME,west paris,44.319278,-70.522647,24.246,gazetteer
+MI,adrian,41.898780,-84.044829,8.007,gazetteer
+MI,albion,42.247855,-84.759191,4.410,gazetteer
+MI,alma,43.380336,-84.654445,5.978,gazetteer
+MI,battle creek,42.299176,-85.229267,42.614,gazetteer
+MI,bay,43.590062,-83.888421,10.166,gazetteer
+MI,belleville,42.201917,-83.482812,1.132,gazetteer
+MI,benton harbor,42.113495,-86.447250,4.388,gazetteer
+MI,bessemer,46.477579,-90.049836,5.499,gazetteer
+MI,big rapids,43.699671,-85.481250,4.445,gazetteer
+MI,bridgeport,43.370815,-83.881964,8.401,gazetteer
+MI,bridgman,41.935169,-86.567110,2.893,gazetteer
+MI,burton,43.000745,-83.618151,23.357,gazetteer
+MI,byron center,42.809460,-85.726365,5.084,gazetteer
+MI,cadillac,44.245940,-85.431125,8.319,gazetteer
+MI,caledonia,42.794743,-85.517100,1.341,gazetteer
+MI,canton,42.307541,-83.485775,36.130,gazetteer
+MI,capac,43.003889,-82.922280,1.858,gazetteer
+MI,caro,43.489303,-83.401744,2.944,gazetteer
+MI,casco,42.459559,-86.198229,38.871,gazetteer
+MI,cedar springs,43.220424,-85.554367,1.984,gazetteer
+MI,champion,46.633833,-87.839560,120.889,gazetteer
+MI,clare,43.826006,-84.761755,3.734,gazetteer
+MI,coopersville,43.065467,-85.933752,4.810,gazetteer
+MI,dearborn,42.313057,-83.211488,24.247,gazetteer
+MI,detroit,42.383037,-83.102237,138.735,gazetteer
+MI,dewitt,42.838828,-84.583837,2.837,gazetteer
+MI,dexter,42.332256,-83.881027,1.943,gazetteer
+MI,dundee,41.966485,-83.669417,5.259,gazetteer
+MI,eagle,42.809794,-84.790890,0.125,gazetteer
+MI,escanaba,45.746289,-87.083605,12.745,gazetteer
+MI,fenton,42.800606,-83.717708,6.651,gazetteer
+MI,flint,43.024420,-83.691971,33.440,gazetteer
+MI,fowlerville,42.659380,-84.073743,2.310,gazetteer
+MI,gaylord,45.018978,-84.680907,5.205,gazetteer
+MI,grand blanc,42.932537,-83.620491,3.612,gazetteer
+MI,grand haven,43.054969,-86.219349,5.724,gazetteer
+MI,grand ledge,42.752927,-84.744901,3.873,gazetteer
+MI,grand rapids,42.961156,-85.655570,44.776,gazetteer
+MI,grayling,44.657960,-84.711067,2.050,gazetteer
+MI,gwinn,46.285373,-87.441915,2.812,gazetteer
+MI,hart,43.696618,-86.367269,1.789,gazetteer
+MI,holland,42.767049,-86.098572,16.926,gazetteer
+MI,holly,42.798799,-83.622967,2.831,gazetteer
+MI,houghton lake,44.301067,-84.749865,10.750,gazetteer
+MI,howard,43.393266,-85.466107,2.415,gazetteer
+MI,hudsonville,42.863370,-85.862205,4.119,gazetteer
+MI,imlay,43.017052,-83.077098,2.451,gazetteer
+MI,ionia,42.976821,-85.074633,5.411,gazetteer
+MI,iron mountain,45.826888,-88.059435,7.542,gazetteer
+MI,ironwood,46.452209,-90.150432,6.578,gazetteer
+MI,ithaca,43.291094,-84.595673,5.724,gazetteer
+MI,jackson,42.243441,-84.404858,10.772,gazetteer
+MI,kalamazoo,42.275163,-85.588501,24.637,gazetteer
+MI,lake odessa,42.782920,-85.137538,0.890,gazetteer
+MI,lansing,42.714341,-84.560889,39.367,gazetteer
+MI,lapeer,43.045127,-83.326746,7.345,gazetteer
+MI,lennon,42.985440,-83.932530,0.913,gazetteer
+MI,lincoln park,42.243291,-83.181258,5.836,gazetteer
+MI,livonia,42.397183,-83.372319,35.695,gazetteer
+MI,lowell,42.934600,-85.346219,2.880,gazetteer
+MI,luna pier,41.803255,-83.442482,1.492,gazetteer
+MI,manistique,45.959744,-86.250953,3.209,gazetteer
+MI,marlette,43.326439,-83.080519,1.615,gazetteer
+MI,marquette,46.550698,-87.395833,11.253,gazetteer
+MI,marshall,42.262679,-84.967453,7.781,gazetteer
+MI,mattawan,42.215635,-85.795760,3.813,gazetteer
+MI,memphis,42.895234,-82.768258,1.122,gazetteer
+MI,middleton,43.183366,-84.708889,,nominatim
+MI,milan,42.081347,-83.684793,3.478,gazetteer
+MI,monroe,41.916586,-83.384324,9.046,gazetteer
+MI,mount morris,43.117664,-83.698729,1.148,gazetteer
+MI,mount pleasant,43.596710,-84.775972,7.722,gazetteer
+MI,muskegon,43.226540,-86.257247,14.143,gazetteer
+MI,new baltimore,42.685306,-82.737649,4.601,gazetteer
+MI,new boston,42.162541,-83.402989,,nominatim
+MI,newberry,46.353821,-85.509804,0.981,gazetteer
+MI,newport,42.002267,-83.308542,,nominatim
+MI,niles,41.834539,-86.247851,5.794,gazetteer
+MI,ottawa lake,41.764152,-83.749387,,nominatim
+MI,parma,42.265443,-84.548989,1.050,gazetteer
+MI,paw paw,42.214235,-85.892177,2.665,gazetteer
+MI,perry,42.832030,-84.220112,2.599,gazetteer
+MI,pinconning,43.857225,-83.964629,0.861,gazetteer
+MI,port huron,42.993766,-82.433743,8.102,gazetteer
+MI,portland,42.869794,-84.898930,2.629,gazetteer
+MI,rapid river,45.926394,-86.974284,1.262,gazetteer
+MI,redford,42.394788,-83.294018,11.246,gazetteer
+MI,reed,43.872754,-85.507006,2.102,gazetteer
+MI,riverview,42.173456,-83.198380,4.574,gazetteer
+MI,rockford,43.136975,-85.554519,3.224,gazetteer
+MI,romulus,42.223649,-83.366036,35.608,gazetteer
+MI,roseville,42.507586,-82.936582,9.836,gazetteer
+MI,saginaw,43.419945,-83.950172,17.096,gazetteer
+MI,saint clair,42.826530,-82.492433,2.940,gazetteer
+MI,saint ignace,45.887164,-84.731707,2.638,gazetteer
+MI,sault sainte marie,46.476169,-84.370544,14.757,gazetteer
+MI,sawyer,41.885321,-86.589467,,nominatim
+MI,scottville,43.951101,-86.279816,1.490,gazetteer
+MI,smiths creek,42.913919,-82.603808,,nominatim
+MI,stephenson,45.413734,-87.609107,1.085,gazetteer
+MI,taylor,42.225283,-83.267691,23.616,gazetteer
+MI,tekonsha,42.097365,-84.991924,0.993,gazetteer
+MI,three rivers,41.945386,-85.629548,5.591,gazetteer
+MI,traverse,44.754309,-85.603011,8.276,gazetteer
+MI,trenton,42.140058,-83.192914,7.244,gazetteer
+MI,wakefield,46.476904,-89.933430,7.872,gazetteer
+MI,warren,42.492904,-83.025001,34.377,gazetteer
+MI,wayland,42.673081,-85.641727,2.962,gazetteer
+MI,wellston,44.222689,-85.968132,0.974,gazetteer
+MI,west branch,44.273789,-84.236589,1.539,gazetteer
+MI,white pigeon,41.795234,-85.650406,1.409,gazetteer
+MI,whitmore lake,42.420281,-83.752134,4.795,gazetteer
+MI,wixom,42.522781,-83.530188,9.138,gazetteer
+MI,wyoming,42.890317,-85.706733,24.741,gazetteer
+MN,adrian,43.633560,-95.932804,1.169,gazetteer
+MN,albert lea,43.654293,-93.364148,13.285,gazetteer
+MN,alden,43.667463,-93.569887,0.965,gazetteer
+MN,alexandria,45.877178,-95.376965,17.204,gazetteer
+MN,andover,45.252420,-93.337402,33.872,gazetteer
+MN,anoka,45.214398,-93.391638,6.668,gazetteer
+MN,appleton,45.199475,-96.022226,1.889,gazetteer
+MN,austin,43.672098,-92.977863,13.468,gazetteer
+MN,belle plaine,44.619780,-93.764595,5.972,gazetteer
+MN,bemidji,47.487034,-94.882690,17.440,gazetteer
+MN,blue earth,43.640994,-94.100339,3.318,gazetteer
+MN,brainerd,46.355269,-94.198372,12.130,gazetteer
+MN,buffalo,45.179510,-93.863995,7.761,gazetteer
+MN,byron,44.038107,-92.641072,3.115,gazetteer
+MN,caledonia,43.634127,-91.500399,2.824,gazetteer
+MN,cambridge,45.560772,-93.227702,7.480,gazetteer
+MN,carlton,46.655769,-92.430397,3.805,gazetteer
+MN,chatfield,43.844464,-92.182851,2.589,gazetteer
+MN,chisago,45.372274,-92.916665,17.822,gazetteer
+MN,circle pines,45.143748,-93.147517,1.748,gazetteer
+MN,clara,44.957438,-95.367668,1.880,gazetteer
+MN,clearwater,45.409879,-94.044560,1.787,gazetteer
+MN,cloquet,46.725070,-92.501330,35.217,gazetteer
+MN,cohasset,47.242447,-93.664230,27.664,gazetteer
+MN,cokato,45.076721,-94.187548,1.555,gazetteer
+MN,dakota,43.911548,-91.361362,0.554,gazetteer
+MN,delano,45.038266,-93.793012,4.945,gazetteer
+MN,detroit lakes,46.807582,-95.846612,11.841,gazetteer
+MN,duluth,46.774458,-92.134135,71.658,gazetteer
+MN,dundas,44.427691,-93.203788,1.847,gazetteer
+MN,elk river,45.332212,-93.566528,42.326,gazetteer
+MN,ellendale,43.872721,-93.299331,0.834,gazetteer
+MN,erskine,47.663163,-96.016683,0.645,gazetteer
+MN,eyota,43.988310,-92.232124,1.688,gazetteer
+MN,fairmont,43.644789,-94.464015,14.999,gazetteer
+MN,faribault,44.299709,-93.278946,15.709,gazetteer
+MN,fergus falls,46.285017,-96.076110,14.388,gazetteer
+MN,forest lake,45.250831,-92.966920,30.545,gazetteer
+MN,gaylord,44.555770,-94.213222,1.887,gazetteer
+MN,glencoe,44.769566,-94.151027,3.168,gazetteer
+MN,glyndon,46.870987,-96.578411,1.582,gazetteer
+MN,hastings,44.731780,-92.854512,10.353,gazetteer
+MN,heron lake,43.798059,-95.319778,1.242,gazetteer
+MN,hinckley,46.013033,-92.912722,3.786,gazetteer
+MN,hugo,45.164225,-92.960105,33.461,gazetteer
+MN,hutchinson,44.885358,-94.376876,8.483,gazetteer
+MN,international falls,48.586353,-93.407743,6.798,gazetteer
+MN,inver grove heights,44.829015,-93.060072,27.855,gazetteer
+MN,isanti,45.491545,-93.242818,5.092,gazetteer
+MN,ivanhoe,44.464282,-96.251729,0.649,gazetteer
+MN,jackson,43.625680,-94.988585,5.191,gazetteer
+MN,janesville,44.119846,-93.709698,1.537,gazetteer
+MN,kasson,44.033174,-92.748578,3.503,gazetteer
+MN,kimball,45.314330,-94.300807,1.512,gazetteer
+MN,lake,44.445705,-92.280925,4.488,gazetteer
+MN,lake park,46.883733,-96.097958,0.978,gazetteer
+MN,lakeville,44.676134,-93.251743,36.915,gazetteer
+MN,little falls,45.985557,-94.359676,8.044,gazetteer
+MN,luverne,43.653542,-96.214185,3.666,gazetteer
+MN,mankato,44.171122,-93.976380,19.879,gazetteer
+MN,melrose,45.677008,-94.814774,3.174,gazetteer
+MN,milaca,45.758035,-93.651565,3.419,gazetteer
+MN,minneapolis,44.963324,-93.268320,54.000,gazetteer
+MN,minnesota,44.092296,-91.749995,0.248,gazetteer
+MN,moose lake,46.450299,-92.760955,3.280,gazetteer
+MN,mora,45.876981,-93.290284,5.164,gazetteer
+MN,motley,46.334754,-94.642772,1.388,gazetteer
+MN,mountain lake,43.940133,-94.927696,1.631,gazetteer
+MN,new prague,44.545738,-93.575595,3.935,gazetteer
+MN,new ulm,44.312067,-94.468896,10.166,gazetteer
+MN,new york mills,46.519630,-95.372780,1.484,gazetteer
+MN,north branch,45.509885,-92.955655,37.318,gazetteer
+MN,northfield,44.455645,-93.170311,8.542,gazetteer
+MN,norwood young america,44.772107,-93.917287,2.464,gazetteer
+MN,ogilvie,45.829828,-93.423042,0.890,gazetteer
+MN,oronoco,44.158446,-92.539194,2.932,gazetteer
+MN,ortonville,45.302445,-96.442223,4.193,gazetteer
+MN,owatonna,44.091904,-93.231715,15.166,gazetteer
+MN,park rapids,46.916394,-95.057932,7.389,gazetteer
+MN,paynesville,45.378519,-94.721592,2.290,gazetteer
+MN,perham,46.599611,-95.577104,3.577,gazetteer
+MN,pillager,46.330621,-94.477351,0.849,gazetteer
+MN,pine,45.840980,-92.966492,4.388,gazetteer
+MN,pipestone,43.995916,-96.311080,4.146,gazetteer
+MN,plainview,44.164687,-92.169190,2.144,gazetteer
+MN,princeton,45.568215,-93.590254,4.932,gazetteer
+MN,randall,46.088667,-94.500718,1.999,gazetteer
+MN,red wing,44.581265,-92.605011,34.831,gazetteer
+MN,redwood falls,44.547125,-95.102637,5.281,gazetteer
+MN,rochester,44.014299,-92.478592,56.666,gazetteer
+MN,rogers,45.183850,-93.571669,25.409,gazetteer
+MN,roseau,48.844462,-95.762434,2.686,gazetteer
+MN,rothsay,46.473091,-96.284242,0.858,gazetteer
+MN,rush,45.687442,-92.965303,4.250,gazetteer
+MN,rushford,43.804587,-91.785578,33.506,gazetteer
+MN,saint charles,43.968747,-92.059295,3.808,gazetteer
+MN,saint cloud,45.526658,-94.171007,40.216,gazetteer
+MN,saint james,43.983362,-94.625392,2.445,gazetteer
+MN,saint joseph,45.565070,-94.302070,9.292,gazetteer
+MN,saint michael,45.199238,-93.689526,32.671,gazetteer
+MN,saint paul,44.948901,-93.104063,51.980,gazetteer
+MN,saint peter,44.329282,-93.967656,6.065,gazetteer
+MN,sauk centre,45.736472,-94.952729,4.102,gazetteer
+MN,sauk rapids,45.594724,-94.152747,6.288,gazetteer
+MN,savage,44.759057,-93.364213,15.603,gazetteer
+MN,shakopee,44.771906,-93.475699,29.502,gazetteer
+MN,sherburn,43.654900,-94.727489,0.919,gazetteer
+MN,slayton,43.990229,-95.758371,2.059,gazetteer
+MN,sleepy eye,44.298945,-94.723594,1.871,gazetteer
+MN,south saint paul,44.888027,-93.040497,5.625,gazetteer
+MN,stacy,45.423044,-92.970320,28.509,gazetteer
+MN,stewart,44.723772,-94.486595,0.809,gazetteer
+MN,stewartville,43.860790,-92.489986,3.360,gazetteer
+MN,stillwater,45.058606,-92.830408,8.049,gazetteer
+MN,thief river falls,48.111241,-96.177562,6.003,gazetteer
+MN,truman,43.827872,-94.436569,1.099,gazetteer
+MN,two harbors,47.029954,-91.675744,3.273,gazetteer
+MN,waconia,44.841530,-93.790092,5.612,gazetteer
+MN,waite park,45.520868,-94.242982,12.628,gazetteer
+MN,wanamingo,44.302775,-92.787281,1.417,gazetteer
+MN,willmar,45.121029,-95.058734,14.230,gazetteer
+MN,windom,43.873552,-95.119136,4.095,gazetteer
+MN,worthington,43.628733,-95.599702,7.952,gazetteer
+MN,zumbrota,44.295165,-92.672870,2.858,gazetteer
+MO,alexandria,40.359890,-91.459391,0.377,gazetteer
+MO,aurora,36.967436,-93.718596,6.305,gazetteer
+MO,barnhart,38.336604,-90.403095,4.956,gazetteer
+MO,bates,39.003936,-94.063391,1.083,gazetteer
+MO,bethany,40.268164,-94.029822,4.441,gazetteer
+MO,bevier,39.751433,-92.563880,1.038,gazetteer
+MO,bloomsdale,38.014442,-90.220352,1.627,gazetteer
+MO,bois d arc,37.256438,-93.507696,,nominatim
+MO,bolivar,37.606697,-93.416709,8.228,gazetteer
+MO,boonville,38.961439,-92.746203,8.276,gazetteer
+MO,bowling green,39.344774,-91.202488,2.689,gazetteer
+MO,bridgeton,38.773317,-90.416997,14.553,gazetteer
+MO,brookfield,39.785329,-93.077967,4.349,gazetteer
+MO,cabool,37.126482,-92.103217,3.971,gazetteer
+MO,california,38.630306,-92.567079,3.865,gazetteer
+MO,cameron,39.744499,-94.232324,6.863,gazetteer
+MO,canton,40.129859,-91.525843,2.285,gazetteer
+MO,cardwell,36.047480,-90.290905,0.630,gazetteer
+MO,carthage,37.150605,-94.327868,12.100,gazetteer
+MO,center,39.509438,-91.529335,0.408,gazetteer
+MO,charleston,36.916934,-89.333912,4.796,gazetteer
+MO,chillicothe,39.796079,-93.549957,7.133,gazetteer
+MO,clinton,38.371172,-93.768142,9.114,gazetteer
+MO,collins,37.889607,-93.621824,0.247,gazetteer
+MO,columbia,38.947290,-92.326387,67.556,gazetteer
+MO,concordia,38.987513,-93.569227,1.832,gazetteer
+MO,cuba,38.067096,-91.405733,3.193,gazetteer
+MO,dearborn,39.525142,-94.771972,0.818,gazetteer
+MO,deerfield,37.838652,-94.507702,0.102,gazetteer
+MO,dexter,36.792821,-89.962969,7.208,gazetteer
+MO,eagleville,40.468725,-93.985963,1.010,gazetteer
+MO,eldon,38.351151,-92.576678,3.555,gazetteer
+MO,ellsinore,36.932839,-90.747672,0.506,gazetteer
+MO,eolia,39.237890,-91.013166,1.219,gazetteer
+MO,fair grove,37.383321,-93.152154,3.187,gazetteer
+MO,faucett,39.600244,-94.797470,0.987,gazetteer
+MO,fenton,38.528547,-90.450674,6.271,gazetteer
+MO,forest,39.982950,-95.188310,0.979,gazetteer
+MO,foristell,38.814393,-90.958962,6.081,gazetteer
+MO,fredericktown,37.562953,-90.303512,4.325,gazetteer
+MO,fulton,38.855146,-91.950802,12.333,gazetteer
+MO,gallatin,39.910352,-93.964011,2.748,gazetteer
+MO,glasgow,39.228504,-92.837742,1.347,gazetteer
+MO,grain valley,39.014988,-94.216371,6.162,gazetteer
+MO,grandview,38.881359,-94.522744,14.728,gazetteer
+MO,hamilton,39.743535,-94.002400,1.469,gazetteer
+MO,hannibal,39.710208,-91.394044,16.011,gazetteer
+MO,harrisonville,38.650159,-94.350483,11.182,gazetteer
+MO,hayti,36.232528,-89.747362,2.296,gazetteer
+MO,hazelwood,38.794706,-90.396002,16.038,gazetteer
+MO,herculaneum,38.257558,-90.393130,4.158,gazetteer
+MO,higginsville,39.065719,-93.726814,3.768,gazetteer
+MO,holt,39.454209,-94.338511,0.519,gazetteer
+MO,jackson,37.379922,-89.654073,10.749,gazetteer
+MO,jamestown,38.769237,-92.483904,0.999,gazetteer
+MO,jasper,37.335665,-94.302795,1.108,gazetteer
+MO,jefferson,38.567461,-92.175254,36.062,gazetteer
+MO,jonesburg,38.856376,-91.303157,2.007,gazetteer
+MO,joplin,37.075218,-94.501259,38.081,gazetteer
+MO,kansas,39.125155,-94.550313,314.515,gazetteer
+MO,kearney,39.355111,-94.358580,13.334,gazetteer
+MO,king,40.050567,-94.525167,1.382,gazetteer
+MO,kingdom,38.947306,-91.935419,1.940,gazetteer
+MO,koshkonong,36.597444,-91.645953,0.179,gazetteer
+MO,la plata,40.023952,-92.490779,1.588,gazetteer
+MO,laddonia,39.242798,-91.642566,0.705,gazetteer
+MO,lamar,37.493918,-94.278428,5.214,gazetteer
+MO,lancaster,40.526323,-92.531732,1.486,gazetteer
+MO,lathrop,39.561848,-94.319853,4.193,gazetteer
+MO,lebanon,37.672131,-92.659670,14.643,gazetteer
+MO,liberty,39.241270,-94.419445,29.665,gazetteer
+MO,louisiana,39.441456,-91.062033,3.134,gazetteer
+MO,lowry,38.140018,-93.726769,1.026,gazetteer
+MO,macon,39.742230,-92.470551,6.062,gazetteer
+MO,malta bend,39.193986,-93.363500,0.253,gazetteer
+MO,mansfield,37.109843,-92.580955,1.880,gazetteer
+MO,marston,36.517177,-89.605831,1.105,gazetteer
+MO,maryville,40.342515,-94.870048,6.499,gazetteer
+MO,matthews,36.756800,-89.567477,1.957,gazetteer
+MO,mexico,39.162169,-91.872770,12.171,gazetteer
+MO,milan,40.203239,-93.124004,1.773,gazetteer
+MO,mineral point,37.945577,-90.724632,0.240,gazetteer
+MO,moberly,39.418112,-92.436544,13.177,gazetteer
+MO,monett,36.921470,-93.927108,8.787,gazetteer
+MO,mound,40.136503,-95.233739,1.246,gazetteer
+MO,mount vernon,37.104812,-93.818669,4.136,gazetteer
+MO,mountain view,36.993719,-91.701863,3.783,gazetteer
+MO,neelyville,36.556292,-90.513676,1.150,gazetteer
+MO,nelson,38.994503,-93.030816,0.332,gazetteer
+MO,neosho,36.845458,-94.376438,15.598,gazetteer
+MO,nevada,37.844908,-94.350321,9.077,gazetteer
+MO,new florence,38.908466,-91.454789,3.007,gazetteer
+MO,new london,39.584202,-91.398899,0.694,gazetteer
+MO,new madrid,36.586409,-89.551222,4.501,gazetteer
+MO,newburg,37.915584,-91.900374,0.645,gazetteer
+MO,norwood,37.107192,-92.418931,1.601,gazetteer
+MO,oak grove,39.007033,-94.128441,6.411,gazetteer
+MO,owensville,38.348438,-91.497361,2.597,gazetteer
+MO,ozark,37.033600,-93.218044,12.148,gazetteer
+MO,pacific,38.479724,-90.749453,6.881,gazetteer
+MO,palmyra,39.797780,-91.526515,3.103,gazetteer
+MO,park hills,37.816979,-90.499893,20.335,gazetteer
+MO,peculiar,38.730826,-94.468597,9.065,gazetteer
+MO,perryville,37.726330,-89.876493,8.160,gazetteer
+MO,pevely,38.288089,-90.400038,5.058,gazetteer
+MO,platte,39.359733,-94.756317,3.965,gazetteer
+MO,poplar bluff,36.763259,-90.413953,13.503,gazetteer
+MO,purdy,36.818772,-93.920574,0.645,gazetteer
+MO,queen,40.411775,-92.566678,1.029,gazetteer
+MO,qulin,36.595255,-90.246295,0.451,gazetteer
+MO,republic,37.168552,-93.413061,16.087,gazetteer
+MO,rich hill,38.095871,-94.363462,1.366,gazetteer
+MO,richland,37.861142,-92.399744,2.267,gazetteer
+MO,ridgedale,36.503954,-93.223792,,nominatim
+MO,rock port,40.410911,-95.533087,2.771,gazetteer
+MO,rogersville,37.114847,-93.074782,3.794,gazetteer
+MO,rolla,37.945940,-91.761202,12.123,gazetteer
+MO,saint charles,38.795702,-90.515364,25.211,gazetteer
+MO,saint james,38.002356,-91.613372,4.245,gazetteer
+MO,saint joseph,39.759460,-94.821143,44.036,gazetteer
+MO,saint louis,38.635699,-90.244582,61.720,gazetteer
+MO,saint peters,38.783520,-90.605075,22.508,gazetteer
+MO,saint robert,37.825332,-92.151981,8.422,gazetteer
+MO,sainte genevieve,37.975019,-90.049982,3.902,gazetteer
+MO,salem,37.639568,-91.534860,3.479,gazetteer
+MO,sarcoxie,37.068571,-94.126920,1.457,gazetteer
+MO,savannah,39.938789,-94.828049,3.253,gazetteer
+MO,scott,37.224530,-89.537647,4.874,gazetteer
+MO,sedalia,38.705239,-93.235819,15.033,gazetteer
+MO,seymour,37.147424,-92.768837,3.484,gazetteer
+MO,shelbina,39.693022,-92.039652,2.337,gazetteer
+MO,sikeston,36.883729,-89.587199,17.904,gazetteer
+MO,slater,39.223279,-93.065347,1.446,gazetteer
+MO,springfield,37.194157,-93.292642,83.297,gazetteer
+MO,steele,36.094790,-89.862102,2.162,gazetteer
+MO,strafford,37.268882,-93.118041,3.342,gazetteer
+MO,sullivan,38.212787,-91.163645,8.154,gazetteer
+MO,tarkio,40.442988,-95.383516,1.387,gazetteer
+MO,taylor,39.903783,-92.205892,53.083,gazetteer
+MO,trenton,40.081255,-93.602387,6.447,gazetteer
+MO,unionville,40.475708,-93.004416,1.996,gazetteer
+MO,villa ridge,38.465699,-90.882348,4.914,gazetteer
+MO,warrensburg,38.762381,-93.725337,9.407,gazetteer
+MO,warrenton,38.819056,-91.137933,9.048,gazetteer
+MO,wayland,40.396301,-91.575443,0.673,gazetteer
+MO,waynesville,37.819430,-92.219262,7.153,gazetteer
+MO,west plains,36.737430,-91.867957,13.306,gazetteer
+MO,willow springs,36.986752,-91.961551,3.614,gazetteer
+MO,windsor,38.532265,-93.522945,2.419,gazetteer
+MO,winston,39.869946,-94.141744,0.308,gazetteer
+MS,batesville,34.320982,-89.924878,19.951,gazetteer
+MS,beaumont,31.167543,-88.928356,3.447,gazetteer
+MS,belden,34.310383,-88.788389,,nominatim
+MS,biloxi,30.426663,-88.935762,42.936,gazetteer
+MS,brookhaven,31.580567,-90.443386,21.642,gazetteer
+MS,buckatunna,31.553199,-88.534283,6.184,gazetteer
+MS,byhalia,34.869188,-89.689993,7.106,gazetteer
+MS,byram,32.192137,-90.286965,20.400,gazetteer
+MS,canton,32.598419,-90.032191,21.276,gazetteer
+MS,carthage,32.744227,-89.533452,9.293,gazetteer
+MS,cleveland,33.744008,-90.728476,7.577,gazetteer
+MS,coldwater,34.690376,-89.975517,2.375,gazetteer
+MS,collins,31.648272,-89.567581,7.961,gazetteer
+MS,columbia,31.258593,-89.818669,11.169,gazetteer
+MS,columbus,33.508208,-88.407128,25.072,gazetteer
+MS,como,34.513561,-89.939947,1.889,gazetteer
+MS,corinth,34.948353,-88.513618,30.161,gazetteer
+MS,ecru,34.347992,-89.025632,6.664,gazetteer
+MS,ellisville,31.597277,-89.210269,10.440,gazetteer
+MS,florence,32.155615,-90.122454,8.093,gazetteer
+MS,flowood,32.336101,-90.072874,28.798,gazetteer
+MS,forest,32.359838,-89.475908,13.079,gazetteer
+MS,greenville,33.383461,-91.052314,26.901,gazetteer
+MS,greenwood,33.512460,-90.198963,12.335,gazetteer
+MS,grenada,33.781445,-89.811547,30.007,gazetteer
+MS,gulfport,30.419487,-89.069022,55.624,gazetteer
+MS,guntown,34.444829,-88.666279,6.360,gazetteer
+MS,hattiesburg,31.307305,-89.317434,53.441,gazetteer
+MS,heidelberg,31.890513,-88.990218,5.113,gazetteer
+MS,holly springs,34.778017,-89.445819,12.777,gazetteer
+MS,houston,33.896187,-89.003490,7.377,gazetteer
+MS,indianola,33.448896,-90.643752,8.571,gazetteer
+MS,jackson,32.315834,-90.212850,111.685,gazetteer
+MS,kosciusko,33.058169,-89.589364,7.541,gazetteer
+MS,lake,32.329992,-89.314350,5.056,gazetteer
+MS,lauderdale,32.510394,-88.526366,2.860,gazetteer
+MS,laurel,31.691221,-89.148290,18.451,gazetteer
+MS,lawrence,32.325144,-89.232839,,nominatim
+MS,leland,33.404834,-90.890925,3.583,gazetteer
+MS,louisville,33.122934,-89.054879,15.098,gazetteer
+MS,lucedale,30.931213,-88.595896,6.391,gazetteer
+MS,lyon,34.216925,-90.543195,0.482,gazetteer
+MS,madison,32.473884,-90.130865,25.249,gazetteer
+MS,magee,31.873006,-89.734001,5.259,gazetteer
+MS,mathiston,33.538877,-89.125890,2.503,gazetteer
+MS,mccomb,31.244474,-90.471593,11.780,gazetteer
+MS,meridian,32.384170,-88.689448,53.742,gazetteer
+MS,morton,32.345528,-89.659145,8.887,gazetteer
+MS,moss point,30.425914,-88.532733,24.113,gazetteer
+MS,mount pleasant,34.953977,-89.525599,2.395,gazetteer
+MS,natchez,31.542438,-91.385649,15.815,gazetteer
+MS,new albany,34.492286,-89.021720,18.233,gazetteer
+MS,new augusta,31.203377,-89.029338,5.144,gazetteer
+MS,newton,32.330112,-89.147528,7.153,gazetteer
+MS,oakland,34.057581,-89.913225,1.529,gazetteer
+MS,ocean springs,30.402704,-88.788647,11.550,gazetteer
+MS,okolona,34.005061,-88.747692,7.177,gazetteer
+MS,olive branch,34.955752,-89.841153,55.817,gazetteer
+MS,oxford,34.351262,-89.536981,26.617,gazetteer
+MS,pearl,32.272456,-90.091827,25.486,gazetteer
+MS,pelahatchie,32.320903,-89.807951,5.941,gazetteer
+MS,picayune,30.530820,-89.670628,18.038,gazetteer
+MS,pickens,32.891320,-89.968775,1.277,gazetteer
+MS,poplarville,30.839699,-89.530092,5.408,gazetteer
+MS,purvis,31.146366,-89.406281,4.188,gazetteer
+MS,red banks,34.834689,-89.563407,2.660,gazetteer
+MS,richland,32.230413,-90.159622,12.525,gazetteer
+MS,saltillo,34.380293,-88.696217,9.536,gazetteer
+MS,sandersville,31.784016,-89.039758,4.951,gazetteer
+MS,scooba,32.830179,-88.477118,2.479,gazetteer
+MS,senatobia,34.608650,-89.980994,15.558,gazetteer
+MS,shannon,34.114416,-88.693131,4.050,gazetteer
+MS,shelby,33.950528,-90.765091,2.731,gazetteer
+MS,sherman,34.361170,-88.838744,1.741,gazetteer
+MS,terry,32.106057,-90.292595,3.813,gazetteer
+MS,tillatoba,33.985086,-89.896060,1.014,gazetteer
+MS,tishomingo,34.638284,-88.229144,0.853,gazetteer
+MS,toomsuba,32.430282,-88.507088,4.689,gazetteer
+MS,tunica,34.688137,-90.380937,0.664,gazetteer
+MS,tupelo,34.270604,-88.732455,64.383,gazetteer
+MS,vicksburg,32.322004,-90.881557,33.017,gazetteer
+MS,walnut,34.949671,-88.924455,5.428,gazetteer
+MS,water valley,34.161990,-89.630120,7.009,gazetteer
+MS,west point,33.606236,-88.657568,20.890,gazetteer
+MS,wiggins,30.856048,-89.138981,10.750,gazetteer
+MS,winona,33.490256,-89.729287,13.516,gazetteer
+MT,belgrade,45.778661,-111.177147,4.865,gazetteer
+MT,big timber,45.834782,-109.948266,0.977,gazetteer
+MT,billings,45.788538,-108.552475,46.059,gazetteer
+MT,boulder,46.235840,-112.119749,1.124,gazetteer
+MT,butte,45.962550,-112.533520,167.208,gazetteer
+MT,chinook,48.590128,-109.231820,0.523,gazetteer
+MT,columbia falls,48.371476,-114.191834,2.282,gazetteer
+MT,columbus,45.635966,-109.248784,1.373,gazetteer
+MT,conrad,48.174083,-111.946593,1.272,gazetteer
+MT,deer lodge,46.398342,-112.733265,1.552,gazetteer
+MT,dillon,45.217876,-112.634580,1.898,gazetteer
+MT,glendive,47.106473,-104.710856,3.474,gazetteer
+MT,great falls,47.502518,-111.299970,23.132,gazetteer
+MT,hardin,45.742231,-107.608237,2.973,gazetteer
+MT,helena,46.596556,-112.021765,17.168,gazetteer
+MT,laurel,45.674007,-108.776789,2.605,gazetteer
+MT,lewistown,47.051380,-109.452399,5.722,gazetteer
+MT,livingston,45.665629,-110.555706,5.998,gazetteer
+MT,lolo,46.771857,-114.108453,9.463,gazetteer
+MT,miles,46.405823,-105.838944,3.362,gazetteer
+MT,milltown,46.871295,-113.881719,,nominatim
+MT,missoula,46.874359,-114.026136,35.027,gazetteer
+MT,moore,46.974956,-109.695113,0.292,gazetteer
+MT,park,45.630946,-108.925311,1.574,gazetteer
+MT,plentywood,48.776020,-104.557296,1.357,gazetteer
+MT,shelby,48.502129,-111.862036,5.782,gazetteer
+MT,sidney,47.715456,-104.167161,3.287,gazetteer
+MT,superior,47.195120,-114.901363,0.955,gazetteer
+MT,three forks,45.889568,-111.552748,1.439,gazetteer
+MT,whitehall,45.870987,-112.097584,0.705,gazetteer
+NC,ahoskie,36.284126,-76.990105,4.401,gazetteer
+NC,apex,35.725577,-78.879919,26.914,gazetteer
+NC,asheboro,35.713768,-79.813253,19.526,gazetteer
+NC,belhaven,35.542961,-76.623111,1.590,gazetteer
+NC,bethel,35.807223,-77.376250,1.052,gazetteer
+NC,bladenboro,34.540870,-78.794660,2.215,gazetteer
+NC,burgaw,34.551466,-77.923012,4.739,gazetteer
+NC,candler,35.544436,-82.683803,,nominatim
+NC,candor,35.296389,-79.732521,2.025,gazetteer
+NC,charlotte,35.209045,-80.830990,311.605,gazetteer
+NC,chocowinity,35.514640,-77.101470,0.997,gazetteer
+NC,clinton,35.000430,-78.331540,7.693,gazetteer
+NC,colfax,35.351028,-81.754419,52.582,gazetteer
+NC,columbia,35.923406,-76.240480,1.228,gazetteer
+NC,conover,35.715216,-81.216825,11.458,gazetteer
+NC,creedmoor,36.125026,-78.677955,5.441,gazetteer
+NC,delco,34.318818,-78.226661,1.508,gazetteer
+NC,denver,35.545552,-81.044706,5.927,gazetteer
+NC,dunn,35.311635,-78.612962,7.080,gazetteer
+NC,durham,35.977928,-78.898109,118.835,gazetteer
+NC,edenton,36.058565,-76.598979,5.375,gazetteer
+NC,elizabeth,36.294216,-76.238162,11.794,gazetteer
+NC,elkin,36.263365,-80.847106,6.809,gazetteer
+NC,evergreen,34.414860,-78.911375,3.836,gazetteer
+NC,farmville,35.595026,-77.590618,3.203,gazetteer
+NC,fayetteville,35.082766,-78.973515,148.266,gazetteer
+NC,flat rock,35.266841,-82.451618,8.095,gazetteer
+NC,garner,35.689477,-78.614599,19.733,gazetteer
+NC,gastonia,35.248796,-81.186436,53.742,gazetteer
+NC,goldsboro,35.378226,-77.971869,28.590,gazetteer
+NC,graham,36.056356,-79.389436,11.048,gazetteer
+NC,grantsboro,35.144868,-76.844682,3.854,gazetteer
+NC,greensboro,36.094850,-79.823624,134.290,gazetteer
+NC,greenville,35.596431,-77.375256,38.337,gazetteer
+NC,hamptonville,36.098468,-80.760345,,nominatim
+NC,harrisburg,35.307549,-80.645617,12.569,gazetteer
+NC,haw river,36.091898,-79.358943,3.097,gazetteer
+NC,hendersonville,35.323353,-82.455840,7.891,gazetteer
+NC,hertford,36.176849,-76.466552,2.861,gazetteer
+NC,hickory,35.739671,-81.320237,32.294,gazetteer
+NC,high point,35.990803,-79.992713,57.447,gazetteer
+NC,hope mills,34.969195,-78.959887,9.039,gazetteer
+NC,jacksonville,34.729730,-77.393661,48.802,gazetteer
+NC,jonesville,36.235280,-80.833680,2.885,gazetteer
+NC,kannapolis,35.479281,-80.638032,34.943,gazetteer
+NC,kenly,35.600767,-78.127935,1.879,gazetteer
+NC,kernersville,36.106171,-80.081895,19.142,gazetteer
+NC,kinston,35.275099,-77.593368,18.276,gazetteer
+NC,leland,34.213736,-78.043181,28.409,gazetteer
+NC,lewiston woodville,36.114886,-77.179554,1.956,gazetteer
+NC,lexington,35.797180,-80.274285,19.220,gazetteer
+NC,lillington,35.413080,-78.811703,7.675,gazetteer
+NC,linwood,35.750694,-80.317831,,nominatim
+NC,lumberton,34.630608,-79.018601,18.214,gazetteer
+NC,marion,35.676113,-82.001114,6.792,gazetteer
+NC,maxton,34.736500,-79.352731,2.698,gazetteer
+NC,mc leansville,36.097555,-79.654748,6.133,gazetteer
+NC,mebane,36.081679,-79.276742,12.228,gazetteer
+NC,midland,35.249167,-80.530075,13.342,gazetteer
+NC,mocksville,35.899716,-80.561095,7.899,gazetteer
+NC,monroe,35.001591,-80.561277,32.187,gazetteer
+NC,morehead,34.727891,-76.739088,7.412,gazetteer
+NC,mount airy,36.508487,-80.614538,11.714,gazetteer
+NC,new bern,35.096688,-77.072641,28.687,gazetteer
+NC,newport,34.770703,-76.879076,7.862,gazetteer
+NC,newton,35.662162,-81.232269,13.796,gazetteer
+NC,oak,35.962519,-77.305093,1.003,gazetteer
+NC,pilot mountain,36.383939,-80.474220,2.036,gazetteer
+NC,pinetops,35.791136,-77.637775,1.026,gazetteer
+NC,pleasant hill,36.254037,-80.894621,2.585,gazetteer
+NC,plymouth,35.858537,-76.748202,4.029,gazetteer
+NC,princeton,35.466721,-78.161601,1.165,gazetteer
+NC,raeford,34.981303,-79.229567,4.284,gazetteer
+NC,raleigh,35.831868,-78.641042,150.935,gazetteer
+NC,reidsville,36.341304,-79.673826,14.811,gazetteer
+NC,rich square,36.273942,-77.283906,3.086,gazetteer
+NC,richlands,34.900157,-77.542825,1.651,gazetteer
+NC,riegelwood,34.340103,-78.220362,3.081,gazetteer
+NC,rocky mount,35.968514,-77.808294,45.245,gazetteer
+NC,rocky point,34.444048,-77.890907,6.897,gazetteer
+NC,rural hall,36.224504,-80.296908,2.852,gazetteer
+NC,saint pauls,34.809197,-78.976559,1.628,gazetteer
+NC,salisbury,35.666161,-80.492629,23.099,gazetteer
+NC,saluda,35.237523,-82.346908,1.557,gazetteer
+NC,sanford,35.493776,-79.176464,33.182,gazetteer
+NC,seaboard,36.490690,-77.441966,0.963,gazetteer
+NC,selma,35.539726,-78.291735,5.408,gazetteer
+NC,shelby,35.290405,-81.545645,22.357,gazetteer
+NC,siler,35.727067,-79.463662,6.745,gazetteer
+NC,spring hope,35.944126,-78.108966,1.513,gazetteer
+NC,spring lake,35.184590,-78.994722,23.620,gazetteer
+NC,statesville,35.785493,-80.872962,28.059,gazetteer
+NC,stedman,35.013483,-78.700121,1.693,gazetteer
+NC,stokesdale,36.228073,-79.977413,19.037,gazetteer
+NC,supply,34.017672,-78.267499,,nominatim
+NC,swansboro,34.693583,-77.134274,2.235,gazetteer
+NC,tar heel,34.733896,-78.790896,0.232,gazetteer
+NC,troutman,35.696962,-80.884971,8.518,gazetteer
+NC,union grove,36.008677,-80.854370,30.923,gazetteer
+NC,vanceboro,35.303057,-77.156700,1.714,gazetteer
+NC,wade,35.163402,-78.739673,1.746,gazetteer
+NC,wadesboro,34.963829,-80.074694,6.596,gazetteer
+NC,wake forest,35.964409,-78.513320,19.876,gazetteer
+NC,warsaw,34.999578,-78.092726,3.216,gazetteer
+NC,waynesville,35.485663,-82.999206,8.965,gazetteer
+NC,whitakers,36.105704,-77.712972,0.831,gazetteer
+NC,whiteville,34.330456,-78.701435,5.559,gazetteer
+NC,whitsett,36.079180,-79.572345,2.583,gazetteer
+NC,wilkesboro,36.142425,-81.176895,6.588,gazetteer
+NC,williamston,35.846539,-77.066078,4.511,gazetteer
+NC,wilmington,34.209225,-77.885767,51.366,gazetteer
+NC,wilson,35.731488,-77.930750,31.569,gazetteer
+NC,windsor,35.993046,-76.939899,2.811,gazetteer
+NC,winnabow,34.149337,-78.093605,,nominatim
+NC,winston salem,36.102863,-80.260829,133.690,gazetteer
+NC,winton,36.389448,-76.934729,0.841,gazetteer
+NC,youngsville,36.035072,-78.481652,2.539,gazetteer
+ND,alexander,47.838058,-103.643203,1.242,gazetteer
+ND,beach,46.918747,-104.005446,2.552,gazetteer
+ND,belfield,46.886789,-103.195481,1.676,gazetteer
+ND,bismarck,46.814583,-100.770089,34.685,gazetteer
+ND,bowman,46.184324,-103.402946,1.864,gazetteer
+ND,carpio,48.443445,-101.716317,0.633,gazetteer
+ND,carrington,47.452851,-99.131033,2.371,gazetteer
+ND,casselton,46.896365,-97.212604,2.162,gazetteer
+ND,devils lake,48.112578,-98.874762,6.959,gazetteer
+ND,dickinson,46.892780,-102.795960,13.200,gazetteer
+ND,drayton,48.562060,-97.179496,0.658,gazetteer
+ND,dunseith,48.813033,-100.062233,1.002,gazetteer
+ND,fargo,46.864700,-96.829080,51.486,gazetteer
+ND,fessenden,47.649308,-99.627008,0.441,gazetteer
+ND,grand forks,47.919595,-97.087328,29.120,gazetteer
+ND,grassy butte,47.392514,-103.247966,,nominatim
+ND,hankinson,46.073987,-96.891008,1.858,gazetteer
+ND,harwood,46.977008,-96.881035,1.304,gazetteer
+ND,jamestown,46.905851,-98.693579,13.296,gazetteer
+ND,kenmare,48.672812,-102.072030,1.341,gazetteer
+ND,killdeer,47.368751,-102.746201,1.849,gazetteer
+ND,leeds,48.287207,-99.434292,0.633,gazetteer
+ND,mandan,46.829484,-100.887060,13.517,gazetteer
+ND,minot,48.236125,-101.277533,27.701,gazetteer
+ND,new,47.989075,-102.488305,2.888,gazetteer
+ND,new salem,46.843050,-101.417941,1.385,gazetteer
+ND,oakes,46.139704,-98.087123,1.564,gazetteer
+ND,pembina,48.967087,-97.246861,0.807,gazetteer
+ND,richardton,46.881347,-102.333179,2.215,gazetteer
+ND,rugby,48.365422,-99.990223,2.285,gazetteer
+ND,stanley,48.313784,-102.397321,4.507,gazetteer
+ND,steele,46.856801,-99.918125,0.555,gazetteer
+ND,sterling,46.851260,-100.267087,35.929,gazetteer
+ND,tioga,48.394617,-102.943490,3.380,gazetteer
+ND,tower,46.926308,-97.676035,2.049,gazetteer
+ND,valley,46.922573,-98.004137,4.296,gazetteer
+ND,wahpeton,46.272083,-96.612203,5.355,gazetteer
+ND,watford,47.801492,-103.266731,8.915,gazetteer
+ND,west fargo,46.856380,-96.904809,16.175,gazetteer
+ND,williston,48.189496,-103.649117,25.734,gazetteer
+ND,wilton,47.157997,-100.783985,0.556,gazetteer
+NE,alda,40.866567,-98.468050,0.561,gazetteer
+NE,alliance,42.102567,-102.876188,4.894,gazetteer
+NE,alma,40.103565,-99.365693,1.150,gazetteer
+NE,aurora,40.864656,-98.008069,3.278,gazetteer
+NE,beatrice,40.273281,-96.745954,9.461,gazetteer
+NE,bennet,40.681727,-96.503932,0.518,gazetteer
+NE,big springs,41.060902,-102.074466,0.443,gazetteer
+NE,broken bow,41.405188,-99.640758,2.020,gazetteer
+NE,burwell,41.780044,-99.134214,1.049,gazetteer
+NE,cairo,41.004776,-98.600552,0.920,gazetteer
+NE,cambridge,40.284302,-100.165800,1.331,gazetteer
+NE,central,41.113043,-98.000335,2.435,gazetteer
+NE,chadron,42.825975,-103.002478,3.902,gazetteer
+NE,columbus,41.437066,-97.357351,10.625,gazetteer
+NE,cozad,40.861301,-99.986366,2.616,gazetteer
+NE,crete,40.624769,-96.952498,4.007,gazetteer
+NE,doniphan,40.774306,-98.371263,0.499,gazetteer
+NE,eagle,40.815943,-96.432585,0.425,gazetteer
+NE,elgin,41.983115,-98.082773,0.728,gazetteer
+NE,elm creek,40.720084,-99.375590,0.695,gazetteer
+NE,fairmont,40.633554,-97.584954,1.151,gazetteer
+NE,falls,40.062208,-95.599013,3.330,gazetteer
+NE,fremont,41.439842,-96.487000,11.048,gazetteer
+NE,geneva,40.530692,-97.597135,2.349,gazetteer
+NE,genoa,41.445874,-97.733273,0.794,gazetteer
+NE,gibbon,40.745932,-98.845848,0.875,gazetteer
+NE,gordon,42.806378,-102.204002,0.932,gazetteer
+NE,gothenburg,40.924676,-100.153929,3.631,gazetteer
+NE,grand island,40.921352,-98.358559,30.117,gazetteer
+NE,greenwood,40.961687,-96.443043,0.411,gazetteer
+NE,gretna,41.127917,-96.196863,6.951,gazetteer
+NE,hastings,40.596264,-98.390320,14.911,gazetteer
+NE,hebron,40.168769,-97.585984,1.522,gazetteer
+NE,henderson,40.780250,-97.812209,0.659,gazetteer
+NE,hershey,41.160187,-100.998528,0.763,gazetteer
+NE,holdrege,40.439441,-99.377037,4.231,gazetteer
+NE,jackson,42.448167,-96.571302,0.450,gazetteer
+NE,laurel,42.428614,-97.096363,1.325,gazetteer
+NE,lexington,40.777453,-99.746755,5.076,gazetteer
+NE,lincoln,40.810284,-96.674856,101.100,gazetteer
+NE,milford,40.772568,-97.054119,0.794,gazetteer
+NE,norfolk,42.028216,-97.427807,18.143,gazetteer
+NE,north platte,41.124960,-100.750359,17.147,gazetteer
+NE,ogallala,41.129595,-101.720677,4.957,gazetteer
+NE,omaha,41.262705,-96.053475,142.920,gazetteer
+NE,oneill,42.461533,-98.646955,2.339,gazetteer
+NE,ord,41.602781,-98.919257,2.156,gazetteer
+NE,overton,40.740570,-99.537410,0.540,gazetteer
+NE,palmyra,40.705701,-96.392119,0.340,gazetteer
+NE,plainview,42.353346,-97.787145,1.082,gazetteer
+NE,roca,40.658469,-96.661397,0.139,gazetteer
+NE,saint paul,41.213669,-98.459446,1.255,gazetteer
+NE,schuyler,41.450134,-97.061591,2.735,gazetteer
+NE,scottsbluff,41.868088,-103.662035,6.631,gazetteer
+NE,seward,40.909211,-97.096095,4.396,gazetteer
+NE,shelby,41.194247,-97.426267,0.539,gazetteer
+NE,sidney,41.133633,-102.969540,7.485,gazetteer
+NE,south sioux,42.462124,-96.412965,6.723,gazetteer
+NE,superior,40.021734,-98.061836,2.201,gazetteer
+NE,syracuse,40.663504,-96.182733,1.277,gazetteer
+NE,tecumseh,40.371817,-96.188706,1.511,gazetteer
+NE,trenton,40.174733,-101.013573,0.582,gazetteer
+NE,valentine,42.875511,-100.547067,2.635,gazetteer
+NE,valley,41.317001,-96.362256,5.313,gazetteer
+NE,waco,40.897000,-97.461747,0.252,gazetteer
+NE,wahoo,41.217120,-96.617844,2.930,gazetteer
+NE,wayne,42.237481,-97.008862,2.906,gazetteer
+NE,west point,41.837741,-96.705918,2.875,gazetteer
+NE,wisner,41.989686,-96.914926,1.229,gazetteer
+NE,wood river,40.819572,-98.604176,1.131,gazetteer
+NE,york,40.869389,-97.592739,6.566,gazetteer
+NH,auburn,42.997059,-71.365806,25.350,gazetteer
+NH,barrington,43.215566,-71.038980,46.657,gazetteer
+NH,bow,43.133177,-71.537242,28.171,gazetteer
+NH,candia,43.056895,-71.340635,30.343,gazetteer
+NH,concord,43.232493,-71.561252,63.963,gazetteer
+NH,enfield,43.643800,-72.146872,2.578,gazetteer
+NH,epping,43.034896,-71.098414,4.301,gazetteer
+NH,gorham,44.393447,-71.198500,1.683,gazetteer
+NH,greenland,43.039732,-70.845622,10.484,gazetteer
+NH,hudson,42.763811,-71.432010,3.075,gazetteer
+NH,lebanon,43.635428,-72.253837,40.305,gazetteer
+NH,londonderry,42.853398,-71.362425,12.219,gazetteer
+NH,merrimack,42.852034,-71.519876,32.592,gazetteer
+NH,new hampton,43.610629,-71.652754,1.272,gazetteer
+NH,northwood,43.211856,-71.223393,28.156,gazetteer
+NH,portsmouth,43.060594,-70.780349,15.661,gazetteer
+NH,raymond,43.035577,-71.175454,6.482,gazetteer
+NH,walpole,43.078344,-72.424804,1.217,gazetteer
+NH,warner,43.284261,-71.824059,0.800,gazetteer
+NH,west chesterfield,42.904248,-72.515645,,nominatim
+NJ,avenel,40.584334,-74.271626,3.402,gazetteer
+NJ,bloomsbury,40.656886,-75.076225,0.932,gazetteer
+NJ,bordentown,40.149693,-74.707679,0.935,gazetteer
+NJ,bound brook,40.567749,-74.537250,1.661,gazetteer
+NJ,budd lake,40.873494,-74.736828,5.444,gazetteer
+NJ,burlington,40.078824,-74.852483,3.035,gazetteer
+NJ,carlstadt,40.826431,-74.062335,3.947,gazetteer
+NJ,carteret,40.583790,-74.227457,4.391,gazetteer
+NJ,cherry hill,39.904611,-74.997000,24.072,gazetteer
+NJ,clementon,39.802681,-74.983763,1.893,gazetteer
+NJ,clinton,40.636794,-74.915205,1.346,gazetteer
+NJ,columbia,40.925868,-75.094062,0.100,gazetteer
+NJ,cranbury,40.313450,-74.520233,1.224,gazetteer
+NJ,delaware,40.892819,-75.069436,0.519,gazetteer
+NJ,east brunswick,40.426249,-74.418244,21.784,gazetteer
+NJ,east rutherford,40.817097,-74.085024,3.712,gazetteer
+NJ,edison,40.504396,-74.348843,30.082,gazetteer
+NJ,elizabeth,40.666367,-74.193503,12.319,gazetteer
+NJ,elizabethport,40.650103,-74.187089,,nominatim
+NJ,fairfield,39.372316,-75.238721,41.129,gazetteer
+NJ,flemington,40.508641,-74.859869,1.077,gazetteer
+NJ,franklinville,39.618004,-75.072981,3.444,gazetteer
+NJ,hampton,40.704570,-74.971525,1.505,gazetteer
+NJ,hillsborough,40.508074,-74.652880,8.002,gazetteer
+NJ,jersey,40.711417,-74.064760,14.748,gazetteer
+NJ,kearny,40.752332,-74.123093,8.844,gazetteer
+NJ,ledgewood,40.883268,-74.668029,5.535,gazetteer
+NJ,linden,40.627337,-74.236310,10.688,gazetteer
+NJ,mahwah,41.082067,-74.183061,25.392,gazetteer
+NJ,monmouth junction,40.376068,-74.557923,4.381,gazetteer
+NJ,monroe,39.660224,-74.969195,46.421,gazetteer
+NJ,montague,41.280958,-74.730511,45.234,gazetteer
+NJ,mount holly,39.995336,-74.786473,2.824,gazetteer
+NJ,mount laurel,39.948992,-74.900247,21.724,gazetteer
+NJ,newark,40.724220,-74.172574,24.144,gazetteer
+NJ,newfield,39.551041,-75.010217,1.738,gazetteer
+NJ,north bergen,40.793644,-74.025027,5.131,gazetteer
+NJ,north brunswick,40.450392,-74.479416,12.032,gazetteer
+NJ,palisades park,40.847017,-73.997061,1.239,gazetteer
+NJ,palmyra,40.003099,-75.035889,1.849,gazetteer
+NJ,paulsboro,39.839975,-75.239960,1.924,gazetteer
+NJ,penns grove,39.727704,-75.469035,0.893,gazetteer
+NJ,pennsauken,39.968368,-75.057851,10.485,gazetteer
+NJ,perth amboy,40.520160,-74.271331,4.662,gazetteer
+NJ,phillipsburg,40.691974,-75.179006,3.191,gazetteer
+NJ,richwood,39.716021,-75.172451,8.858,gazetteer
+NJ,ridgefield,40.832677,-74.014088,2.543,gazetteer
+NJ,ringoes,40.430883,-74.871795,1.707,gazetteer
+NJ,riverton,40.011135,-75.014128,0.662,gazetteer
+NJ,roebling,40.117217,-74.777844,0.991,gazetteer
+NJ,rosenhayn,39.478674,-75.137962,2.647,gazetteer
+NJ,secaucus,40.781958,-74.067649,5.826,gazetteer
+NJ,south amboy,40.486391,-74.278762,1.538,gazetteer
+NJ,south plainfield,40.574413,-74.414800,8.296,gazetteer
+NJ,thorofare,39.854728,-75.198685,3.353,gazetteer
+NJ,trenton,40.223841,-74.763624,7.606,gazetteer
+NJ,vineland,39.465007,-74.997115,68.403,gazetteer
+NJ,woodbridge,40.552857,-74.286939,4.605,gazetteer
+NM,alamogordo,32.883619,-105.963607,21.572,gazetteer
+NM,albuquerque,35.104780,-106.646809,187.264,gazetteer
+NM,algodones,35.370711,-106.488878,7.307,gazetteer
+NM,artesia,32.852173,-104.424570,11.383,gazetteer
+NM,aztec,36.815898,-107.970312,17.062,gazetteer
+NM,belen,34.766572,-106.808512,19.028,gazetteer
+NM,bernalillo,35.312363,-106.554104,5.221,gazetteer
+NM,carlsbad,32.400790,-104.241012,31.656,gazetteer
+NM,carrizozo,33.643341,-105.841132,8.361,gazetteer
+NM,casa blanca,35.046318,-107.471394,,nominatim
+NM,clayton,36.446033,-103.148863,7.808,gazetteer
+NM,clines corners,35.009498,-105.669180,,nominatim
+NM,clovis,34.438569,-103.194194,23.625,gazetteer
+NM,deming,32.263076,-107.752490,16.715,gazetteer
+NM,eunice,32.436147,-103.149043,4.086,gazetteer
+NM,farmington,36.753833,-108.180530,34.461,gazetteer
+NM,flora vista,36.803059,-108.090194,4.952,gazetteer
+NM,gallup,35.513753,-108.743733,20.190,gazetteer
+NM,hatch,32.673119,-107.161993,3.005,gazetteer
+NM,hobbs,32.729089,-103.160588,26.420,gazetteer
+NM,jal,32.114838,-103.189996,4.823,gazetteer
+NM,jamestown,35.469295,-108.439555,2.729,gazetteer
+NM,las cruces,32.326444,-106.789695,76.933,gazetteer
+NM,las vegas,35.604818,-105.217023,8.622,gazetteer
+NM,lemitar,34.155034,-106.912241,1.371,gazetteer
+NM,logan,35.355482,-103.453020,10.596,gazetteer
+NM,lordsburg,32.343777,-108.702120,8.425,gazetteer
+NM,los lunas,34.800870,-106.788691,20.361,gazetteer
+NM,loving,32.286235,-104.097756,1.206,gazetteer
+NM,lovington,32.944466,-103.349225,11.196,gazetteer
+NM,melrose,34.429478,-103.629365,1.690,gazetteer
+NM,milan,35.196782,-107.892371,4.410,gazetteer
+NM,moriarty,35.003368,-106.044427,6.935,gazetteer
+NM,portales,34.177289,-103.355084,8.028,gazetteer
+NM,pueblo of acoma,34.896060,-107.581975,,nominatim
+NM,raton,36.884966,-104.439572,7.961,gazetteer
+NM,roswell,33.373442,-104.529393,29.716,gazetteer
+NM,san jon,35.111299,-103.336299,2.928,gazetteer
+NM,santa rosa,34.936051,-104.675021,4.999,gazetteer
+NM,santa teresa,31.871360,-106.673424,8.850,gazetteer
+NM,springer,36.365411,-104.600218,2.204,gazetteer
+NM,tatum,33.255394,-103.310822,1.585,gazetteer
+NM,texico,34.389212,-103.050682,0.827,gazetteer
+NM,tinnie,33.370556,-105.226367,,nominatim
+NM,tucumcari,35.170291,-103.705046,9.507,gazetteer
+NM,tularosa,33.075001,-106.017299,2.819,gazetteer
+NM,vado,32.127881,-106.657073,2.978,gazetteer
+NM,vaughn,34.607206,-105.212594,5.599,gazetteer
+NV,battle mountain,40.628371,-116.948553,6.113,gazetteer
+NV,carlin,40.719013,-116.108045,10.442,gazetteer
+NV,carson,39.153060,-119.747368,144.534,gazetteer
+NV,elko,40.838111,-115.767809,17.846,gazetteer
+NV,ely,39.264928,-114.870868,7.626,gazetteer
+NV,fallon,39.473663,-118.777865,3.712,gazetteer
+NV,fernley,39.564770,-119.189433,122.723,gazetteer
+NV,gardnerville,38.939000,-119.736879,4.800,gazetteer
+NV,hawthorne,38.525267,-118.626031,1.759,gazetteer
+NV,henderson,36.008958,-115.026800,120.993,gazetteer
+NV,imlay,40.658106,-118.144098,1.201,gazetteer
+NV,indian springs,36.571844,-115.720313,18.040,gazetteer
+NV,jackpot,41.979455,-114.664598,3.895,gazetteer
+NV,jean,35.778857,-115.324382,,nominatim
+NV,las vegas,36.233499,-115.264037,141.865,gazetteer
+NV,lovelock,40.178738,-118.477442,0.861,gazetteer
+NV,mc dermitt,41.990328,-117.720796,1.567,gazetteer
+NV,mesquite,36.811120,-114.125652,31.764,gazetteer
+NV,minden,38.964576,-119.766621,3.701,gazetteer
+NV,moapa,36.692535,-114.635647,17.853,gazetteer
+NV,north las vegas,36.289865,-115.089181,105.351,gazetteer
+NV,reno,39.549097,-119.849907,108.989,gazetteer
+NV,searchlight,35.455431,-114.920426,3.874,gazetteer
+NV,sparks,39.574341,-119.715154,36.496,gazetteer
+NV,tonopah,38.082160,-117.224586,9.259,gazetteer
+NV,wells,41.113155,-114.953537,6.904,gazetteer
+NV,west wendover,40.740253,-114.078633,7.478,gazetteer
+NV,winnemucca,40.964432,-117.724582,9.774,gazetteer
+NV,yerington,38.955475,-119.110115,29.496,gazetteer
+NY,albany,42.665745,-73.798353,21.404,gazetteer
+NY,apalachin,42.063844,-76.156757,2.876,gazetteer
+NY,avon,42.912842,-77.746490,3.146,gazetteer
+NY,bath,42.336093,-77.316860,3.172,gazetteer
+NY,belmont,42.220105,-78.030794,0.996,gazetteer
+NY,bergen,43.082601,-77.942458,0.737,gazetteer
+NY,binghamton,42.101331,-75.909369,10.479,gazetteer
+NY,brewerton,43.232432,-76.144820,3.166,gazetteer
+NY,bronx,40.848711,-73.852939,42.176,gazetteer
+NY,buffalo,42.892492,-78.859686,40.379,gazetteer
+NY,campbell,42.235043,-77.193694,1.761,gazetteer
+NY,canaan,42.403004,-73.456777,36.653,gazetteer
+NY,canajoharie,42.899080,-74.567869,1.331,gazetteer
+NY,canastota,43.084149,-75.755495,3.340,gazetteer
+NY,castle creek,42.227575,-75.918253,,nominatim
+NY,castleton on hudson,42.536568,-73.747924,0.714,gazetteer
+NY,cayuta,42.271993,-76.684886,20.319,gazetteer
+NY,central square,43.285986,-76.141879,1.906,gazetteer
+NY,champlain,44.988281,-73.432429,1.457,gazetteer
+NY,clifton park,42.858993,-73.822974,48.202,gazetteer
+NY,copiague,40.670358,-73.392761,3.092,gazetteer
+NY,corfu,42.961163,-78.402610,0.995,gazetteer
+NY,dansville,42.562482,-77.696927,2.608,gazetteer
+NY,east syracuse,43.063823,-76.069789,1.560,gazetteer
+NY,elmira,42.093388,-76.809610,7.252,gazetteer
+NY,fort ann,43.415731,-73.490513,0.286,gazetteer
+NY,fort edward,43.268618,-73.582617,1.762,gazetteer
+NY,fultonville,42.946229,-74.369778,0.477,gazetteer
+NY,gansevoort,43.196205,-73.651397,,nominatim
+NY,glenmont,42.604802,-73.769566,,nominatim
+NY,harpursville,42.178412,-75.624630,,nominatim
+NY,henrietta,43.054316,-77.640078,35.323,gazetteer
+NY,hogansburg,44.973936,-74.663242,,nominatim
+NY,horseheads,42.168632,-76.829658,3.893,gazetteer
+NY,irving,42.567559,-79.112817,,nominatim
+NY,islandia,40.806862,-73.171084,2.214,gazetteer
+NY,jamestown,42.097603,-79.236135,8.900,gazetteer
+NY,jordan,43.067069,-76.472920,1.164,gazetteer
+NY,la fayette,42.907651,-76.103328,39.274,gazetteer
+NY,lancaster,42.900600,-78.668775,2.718,gazetteer
+NY,lewis,44.318369,-73.581246,84.790,gazetteer
+NY,limestone,42.017267,-78.631327,1.687,gazetteer
+NY,liverpool,43.105566,-76.209664,0.751,gazetteer
+NY,livingston,42.138944,-73.797118,38.163,gazetteer
+NY,mc graw,42.593765,-76.097502,0.987,gazetteer
+NY,medford,40.821979,-72.985918,10.799,gazetteer
+NY,montezuma,43.013147,-76.698035,18.242,gazetteer
+NY,montgomery,41.521266,-74.238661,1.406,gazetteer
+NY,new hampton,41.409866,-74.411744,,nominatim
+NY,newburgh,41.503249,-74.019640,3.806,gazetteer
+NY,niagara falls,43.092841,-79.014743,14.082,gazetteer
+NY,nichols,42.020017,-76.370402,0.518,gazetteer
+NY,oneonta,42.454818,-75.066884,4.361,gazetteer
+NY,otego,42.392799,-75.180071,1.159,gazetteer
+NY,painted post,42.163762,-77.092384,1.274,gazetteer
+NY,parish,43.405802,-76.126370,1.574,gazetteer
+NY,peru,44.579326,-73.533292,1.924,gazetteer
+NY,phelps,42.958057,-77.062121,1.157,gazetteer
+NY,plattsburgh,44.692025,-73.458276,5.369,gazetteer
+NY,pulaski,43.565504,-76.126035,3.536,gazetteer
+NY,queensbury,43.368207,-73.673872,62.352,gazetteer
+NY,randolph,42.162290,-78.979690,3.251,gazetteer
+NY,red creek,43.247903,-76.722852,0.909,gazetteer
+NY,ripley,42.265686,-79.712302,1.372,gazetteer
+NY,rochester,43.169927,-77.616891,35.761,gazetteer
+NY,rome,43.226002,-75.489523,74.854,gazetteer
+NY,salamanca,42.164734,-78.741263,5.994,gazetteer
+NY,sanborn,43.145054,-78.877748,2.633,gazetteer
+NY,sangerfield,42.891607,-75.380220,30.802,gazetteer
+NY,schenectady,42.802641,-73.927200,10.808,gazetteer
+NY,seneca falls,42.911607,-76.797058,4.688,gazetteer
+NY,syracuse,43.040998,-76.143554,25.059,gazetteer
+NY,ticonderoga,43.842344,-73.423035,4.272,gazetteer
+NY,tully,42.798186,-76.110237,0.731,gazetteer
+NY,utica,43.096382,-75.225983,16.722,gazetteer
+NY,waterloo,42.904586,-76.859023,2.157,gazetteer
+NY,watertown,43.973292,-75.910039,9.032,gazetteer
+NY,weedsport,43.048124,-76.563607,0.976,gazetteer
+NY,west coxsackie,42.360640,-73.816792,,nominatim
+NY,wolcott,43.222785,-76.812133,1.948,gazetteer
+NY,yorkshire,42.523364,-78.475525,1.846,gazetteer
+OH,akron,41.080456,-81.521429,61.933,gazetteer
+OH,alvada,41.050332,-83.401869,,nominatim
+OH,amherst,41.405329,-82.231725,7.084,gazetteer
+OH,anna,40.395364,-84.175659,1.108,gazetteer
+OH,ashland,40.867068,-82.315152,11.422,gazetteer
+OH,ashville,39.724340,-82.957472,2.385,gazetteer
+OH,austinburg,41.769168,-80.855605,3.283,gazetteer
+OH,avon,41.445100,-82.005109,20.788,gazetteer
+OH,barberton,41.006903,-81.604390,9.017,gazetteer
+OH,beaverdam,40.832487,-83.973383,0.630,gazetteer
+OH,bedford,41.392123,-81.534680,5.342,gazetteer
+OH,bellefontaine,40.362702,-83.762989,10.127,gazetteer
+OH,bellville,40.617729,-82.513147,2.851,gazetteer
+OH,belmont,40.027979,-81.040933,0.266,gazetteer
+OH,berea,41.370548,-81.861757,5.680,gazetteer
+OH,bidwell,38.920936,-82.285388,1.521,gazetteer
+OH,bradner,41.323884,-83.436366,0.616,gazetteer
+OH,broadview heights,41.318156,-81.679262,13.034,gazetteer
+OH,brookpark,41.404309,-81.820342,7.515,gazetteer
+OH,brookville,39.839007,-84.416278,4.098,gazetteer
+OH,bucyrus,40.805119,-82.971632,7.391,gazetteer
+OH,burbank,40.986232,-81.994840,0.356,gazetteer
+OH,caldwell,39.746354,-81.512976,0.889,gazetteer
+OH,cambridge,40.020933,-81.585468,6.367,gazetteer
+OH,canton,40.807650,-81.367228,26.519,gazetteer
+OH,carey,40.945814,-83.386095,2.159,gazetteer
+OH,carroll,39.802585,-82.706178,0.629,gazetteer
+OH,carrollton,40.578747,-81.090820,2.752,gazetteer
+OH,chillicothe,39.340502,-82.996102,10.500,gazetteer
+OH,cincinnati,39.140183,-84.505829,77.914,gazetteer
+OH,circleville,39.601152,-82.932515,7.212,gazetteer
+OH,cleveland,41.478462,-81.679435,77.735,gazetteer
+OH,clyde,41.303585,-82.979425,5.249,gazetteer
+OH,columbus,39.983938,-82.984882,221.533,gazetteer
+OH,conneaut,41.927299,-80.568382,26.307,gazetteer
+OH,coolville,39.216237,-81.799648,0.980,gazetteer
+OH,coshocton,40.261752,-81.847292,8.004,gazetteer
+OH,dalton,40.799562,-81.703719,1.672,gazetteer
+OH,dayton,39.784743,-84.199632,55.812,gazetteer
+OH,delaware,40.286476,-83.074864,20.240,gazetteer
+OH,delphos,40.846581,-84.336474,3.322,gazetteer
+OH,delta,41.579283,-84.020862,3.998,gazetteer
+OH,diamond,41.098946,-81.022871,,nominatim
+OH,dover,40.530048,-81.481028,5.794,gazetteer
+OH,eaton,39.750107,-84.634469,6.427,gazetteer
+OH,edon,41.556168,-84.769373,1.097,gazetteer
+OH,elyria,41.372778,-82.108009,20.558,gazetteer
+OH,etna,39.955172,-82.686083,0.615,gazetteer
+OH,fairborn,39.799578,-84.008482,14.570,gazetteer
+OH,findlay,41.047364,-83.638093,19.661,gazetteer
+OH,franklin,39.554951,-84.295728,9.425,gazetteer
+OH,fremont,41.353019,-83.115590,8.522,gazetteer
+OH,galion,40.738216,-82.781327,7.426,gazetteer
+OH,gallipolis,38.820082,-82.190972,3.597,gazetteer
+OH,geneva,41.800749,-80.946251,4.000,gazetteer
+OH,genoa,41.518631,-83.364531,1.957,gazetteer
+OH,girard,41.165648,-80.696089,5.641,gazetteer
+OH,grafton,41.284140,-82.029968,4.931,gazetteer
+OH,greenville,40.104708,-84.621450,6.652,gazetteer
+OH,groveport,39.857337,-82.891442,8.707,gazetteer
+OH,hannibal,39.671769,-80.874105,1.115,gazetteer
+OH,harrison,39.256580,-84.786202,5.341,gazetteer
+OH,hebron,39.965248,-82.486506,2.961,gazetteer
+OH,holland,41.619253,-83.708216,0.988,gazetteer
+OH,hubbard,41.158121,-80.564651,4.029,gazetteer
+OH,ironton,38.532596,-82.678090,4.469,gazetteer
+OH,jackson,39.044460,-82.644658,9.052,gazetteer
+OH,jeffersonville,39.653439,-83.551562,1.701,gazetteer
+OH,kent,41.147561,-81.361965,9.489,gazetteer
+OH,kingsville,41.882032,-80.674965,2.755,gazetteer
+OH,lancaster,39.725228,-82.605246,19.044,gazetteer
+OH,lebanon,39.424229,-84.217998,13.463,gazetteer
+OH,lima,40.740679,-84.112091,13.619,gazetteer
+OH,lockbourne,39.808900,-82.987294,0.785,gazetteer
+OH,london,39.892845,-83.438875,8.397,gazetteer
+OH,lore,39.983203,-81.460077,0.328,gazetteer
+OH,lowellville,41.037167,-80.542180,1.361,gazetteer
+OH,madison,41.772258,-81.052983,5.087,gazetteer
+OH,malvern,40.689494,-81.180409,0.728,gazetteer
+OH,mansfield,40.766720,-82.530820,30.876,gazetteer
+OH,mantua,41.281952,-81.222399,1.421,gazetteer
+OH,marengo,40.400820,-82.810994,0.168,gazetteer
+OH,marietta,39.423166,-81.446426,8.429,gazetteer
+OH,marion,40.596746,-83.123185,12.964,gazetteer
+OH,mason,39.360722,-84.295867,19.483,gazetteer
+OH,massillon,40.784483,-81.525216,18.969,gazetteer
+OH,maumee,41.571125,-83.666250,10.045,gazetteer
+OH,mendon,40.672717,-84.517854,0.545,gazetteer
+OH,middletown,39.502952,-84.364893,26.181,gazetteer
+OH,millbury,41.564731,-83.425516,0.996,gazetteer
+OH,millersport,39.896382,-82.541954,0.930,gazetteer
+OH,monroe,39.445990,-84.365772,15.781,gazetteer
+OH,monroeville,41.243843,-82.702575,1.400,gazetteer
+OH,montpelier,41.584246,-84.591569,2.874,gazetteer
+OH,mount eaton,40.694805,-81.702164,0.170,gazetteer
+OH,mount gilead,40.554047,-82.827904,3.387,gazetteer
+OH,napoleon,41.397969,-84.124984,6.214,gazetteer
+OH,new carlisle,39.944443,-84.027667,2.682,gazetteer
+OH,new concord,39.993659,-81.738064,1.808,gazetteer
+OH,new paris,39.856678,-84.791916,0.735,gazetteer
+OH,new philadelphia,40.486484,-81.440151,8.153,gazetteer
+OH,new springfield,40.917919,-80.600673,1.580,gazetteer
+OH,newcomerstown,40.275264,-81.596034,2.863,gazetteer
+OH,newton falls,41.192553,-80.967979,2.955,gazetteer
+OH,north baltimore,41.179755,-83.668259,2.520,gazetteer
+OH,north canton,40.874146,-81.397134,6.399,gazetteer
+OH,north jackson,41.100127,-80.857174,,nominatim
+OH,north lima,40.947372,-80.664007,6.857,gazetteer
+OH,norwalk,41.244573,-82.608950,8.865,gazetteer
+OH,oregon,41.655956,-83.438325,28.522,gazetteer
+OH,orrville,40.848267,-81.776894,5.609,gazetteer
+OH,parkman,41.372206,-81.055012,0.714,gazetteer
+OH,paulding,41.142663,-84.582657,2.397,gazetteer
+OH,perrysburg,41.538986,-83.644132,12.098,gazetteer
+OH,port clinton,41.509718,-82.938339,2.131,gazetteer
+OH,quaker,39.969656,-81.297357,0.526,gazetteer
+OH,ravenna,41.161567,-81.242058,5.633,gazetteer
+OH,richfield,41.233132,-81.643941,9.251,gazetteer
+OH,rittman,40.973373,-81.784583,6.298,gazetteer
+OH,rockbridge,39.586228,-82.526229,0.378,gazetteer
+OH,rossford,41.577572,-83.572178,5.174,gazetteer
+OH,sandusky,41.455885,-82.714436,9.635,gazetteer
+OH,sardinia,39.007113,-83.802101,1.754,gazetteer
+OH,seville,41.020726,-81.867136,2.610,gazetteer
+OH,shelby,40.885138,-82.658308,6.328,gazetteer
+OH,sidney,40.289527,-84.166729,11.970,gazetteer
+OH,south vienna,39.929321,-83.613934,0.651,gazetteer
+OH,springfield,39.928908,-83.794241,26.641,gazetteer
+OH,steubenville,40.366310,-80.657061,10.537,gazetteer
+OH,strasburg,40.600595,-81.529351,1.441,gazetteer
+OH,sunbury,40.249405,-82.880199,4.814,gazetteer
+OH,tiffin,41.114910,-83.180468,7.234,gazetteer
+OH,tipp,39.964474,-84.186380,8.156,gazetteer
+OH,toledo,41.664071,-83.581861,80.488,gazetteer
+OH,troy,40.041012,-84.222355,12.635,gazetteer
+OH,twinsburg,41.322594,-81.443123,13.759,gazetteer
+OH,upper sandusky,40.830669,-83.270709,6.751,gazetteer
+OH,vandalia,39.878977,-84.192224,12.341,gazetteer
+OH,wadsworth,41.027436,-81.732205,11.461,gazetteer
+OH,wapakoneta,40.565229,-84.190695,6.700,gazetteer
+OH,warren,41.239564,-80.816015,15.956,gazetteer
+OH,waterville,41.501971,-83.736852,5.163,gazetteer
+OH,wauseon,41.553441,-84.140136,5.320,gazetteer
+OH,waverly,39.125970,-82.983687,4.164,gazetteer
+OH,west unity,41.588977,-84.430295,1.539,gazetteer
+OH,willard,41.051941,-82.723533,3.580,gazetteer
+OH,willoughby,41.645285,-81.414353,10.237,gazetteer
+OH,wilmington,39.429125,-83.816172,12.942,gazetteer
+OH,wooster,40.819060,-81.931557,17.456,gazetteer
+OH,youngstown,41.099095,-80.645902,33.929,gazetteer
+OH,zanesville,39.955993,-82.013469,11.772,gazetteer
+OK,ada,34.767914,-96.669114,19.385,gazetteer
+OK,afton,36.696535,-94.957463,2.081,gazetteer
+OK,allen,34.877628,-96.412889,0.940,gazetteer
+OK,altus,34.657061,-99.309046,18.218,gazetteer
+OK,alva,36.789566,-98.664877,6.305,gazetteer
+OK,anadarko,35.065296,-98.244469,7.105,gazetteer
+OK,ardmore,34.196507,-97.131848,49.829,gazetteer
+OK,arnett,36.134487,-99.772706,0.516,gazetteer
+OK,atoka,34.386353,-96.131101,8.226,gazetteer
+OK,bartlesville,36.737668,-95.948454,22.551,gazetteer
+OK,big cabin,36.537602,-95.229368,2.282,gazetteer
+OK,billings,36.537595,-97.441749,0.673,gazetteer
+OK,blackwell,36.801341,-97.300871,5.582,gazetteer
+OK,boise,36.731336,-102.509522,1.476,gazetteer
+OK,braman,36.923644,-97.335815,0.196,gazetteer
+OK,broken arrow,36.036529,-95.780996,62.954,gazetteer
+OK,broken bow,34.028862,-94.741357,6.124,gazetteer
+OK,calera,33.930829,-96.429060,5.298,gazetteer
+OK,calumet,35.601385,-98.124786,1.264,gazetteer
+OK,chandler,35.712784,-96.836198,9.595,gazetteer
+OK,checotah,35.482436,-95.522818,8.965,gazetteer
+OK,cherokee,36.750694,-98.357667,2.042,gazetteer
+OK,chickasha,35.040543,-97.947173,22.435,gazetteer
+OK,choctaw,35.484983,-97.269942,27.217,gazetteer
+OK,chouteau,36.189507,-95.338902,3.361,gazetteer
+OK,clinton,35.507101,-98.970503,9.947,gazetteer
+OK,copan,36.900473,-95.925291,1.053,gazetteer
+OK,davis,34.429427,-97.174438,9.277,gazetteer
+OK,dewey,36.790402,-95.933712,2.695,gazetteer
+OK,drumright,35.989923,-96.597424,7.389,gazetteer
+OK,duncan,34.481607,-97.960537,42.940,gazetteer
+OK,durant,33.995153,-96.392540,27.757,gazetteer
+OK,edmond,35.673807,-97.413076,84.413,gazetteer
+OK,el reno,35.541833,-97.961268,79.584,gazetteer
+OK,elk,35.389612,-99.428749,16.057,gazetteer
+OK,enid,36.406702,-97.869861,73.936,gazetteer
+OK,erick,35.215604,-99.868683,0.944,gazetteer
+OK,eufaula,35.292114,-95.586425,6.592,gazetteer
+OK,geary,35.637076,-98.316976,4.141,gazetteer
+OK,grant,33.936486,-95.517868,1.878,gazetteer
+OK,guthrie,35.876512,-97.408657,17.984,gazetteer
+OK,guymon,36.690101,-101.477046,7.735,gazetteer
+OK,heavener,34.891965,-94.607790,4.912,gazetteer
+OK,hennessey,36.105811,-97.898615,3.707,gazetteer
+OK,henryetta,35.441655,-95.986416,6.848,gazetteer
+OK,hinton,35.493227,-98.354723,4.740,gazetteer
+OK,hooker,36.861360,-101.216256,1.112,gazetteer
+OK,hugo,34.011584,-95.512179,6.309,gazetteer
+OK,idabel,33.907406,-94.822174,16.648,gazetteer
+OK,kingfisher,35.844726,-97.939308,4.463,gazetteer
+OK,kiowa,34.723294,-95.902895,1.242,gazetteer
+OK,lawton,34.617172,-98.421400,81.685,gazetteer
+OK,lindsay,34.840485,-97.609851,2.316,gazetteer
+OK,madill,34.087080,-96.774665,4.417,gazetteer
+OK,marietta,33.936172,-97.124716,2.595,gazetteer
+OK,marlow,34.631114,-97.956659,7.054,gazetteer
+OK,mcalester,34.926128,-95.773619,17.801,gazetteer
+OK,muldrow,35.403420,-94.597523,4.239,gazetteer
+OK,muskogee,35.743797,-95.356405,42.960,gazetteer
+OK,newcastle,35.242395,-97.595336,60.058,gazetteer
+OK,newkirk,36.881797,-97.055292,1.355,gazetteer
+OK,ninnekah,34.964011,-97.944707,10.179,gazetteer
+OK,norman,35.240569,-97.345299,178.653,gazetteer
+OK,nowata,36.699265,-95.637465,3.405,gazetteer
+OK,okemah,35.429269,-96.300309,3.102,gazetteer
+OK,oklahoma,35.467079,-97.513657,606.500,gazetteer
+OK,okmulgee,35.625162,-95.954032,17.217,gazetteer
+OK,oologah,36.443778,-95.708911,1.662,gazetteer
+OK,pauls valley,34.710206,-97.224027,8.324,gazetteer
+OK,pawnee,36.351480,-96.800504,3.139,gazetteer
+OK,perkins,35.979763,-97.031290,2.919,gazetteer
+OK,perry,36.280149,-97.308190,6.817,gazetteer
+OK,poteau,35.066650,-94.610269,26.604,gazetteer
+OK,pryor,36.308428,-95.316914,,nominatim
+OK,randlett,34.177347,-98.463921,0.627,gazetteer
+OK,red rock,36.460071,-97.179608,0.248,gazetteer
+OK,roland,35.413179,-94.508525,3.507,gazetteer
+OK,sapulpa,36.004206,-96.123275,23.535,gazetteer
+OK,sayre,35.295653,-99.628239,5.392,gazetteer
+OK,seiling,36.144651,-98.925437,1.186,gazetteer
+OK,seminole,35.234772,-96.649329,14.160,gazetteer
+OK,shattuck,36.264970,-99.877431,2.196,gazetteer
+OK,shawnee,35.369413,-96.956408,38.520,gazetteer
+OK,south coffeyville,36.992089,-95.621838,0.738,gazetteer
+OK,springer,34.295620,-97.117450,14.920,gazetteer
+OK,stillwater,36.131496,-97.074464,29.790,gazetteer
+OK,stringtown,34.469600,-96.055521,5.386,gazetteer
+OK,stroud,35.768875,-96.650070,11.798,gazetteer
+OK,texhoma,36.505405,-101.787387,0.641,gazetteer
+OK,thackerville,33.787525,-97.139180,2.240,gazetteer
+OK,thomas,35.744773,-98.739686,1.422,gazetteer
+OK,tonkawa,36.670589,-97.315028,4.128,gazetteer
+OK,tulsa,36.127949,-95.902316,197.737,gazetteer
+OK,tupelo,34.602685,-96.420791,0.415,gazetteer
+OK,union,35.399523,-97.906705,56.119,gazetteer
+OK,valliant,34.007542,-95.084904,1.929,gazetteer
+OK,vinita,36.644152,-95.062183,12.322,gazetteer
+OK,walters,34.358433,-98.356883,8.067,gazetteer
+OK,warner,35.491693,-95.308945,1.850,gazetteer
+OK,watonga,35.847503,-98.402734,3.769,gazetteer
+OK,watts,36.106512,-94.573885,0.532,gazetteer
+OK,waurika,34.183747,-98.026293,11.920,gazetteer
+OK,weatherford,35.537395,-98.684345,7.666,gazetteer
+OK,webbers falls,35.517003,-95.164221,4.190,gazetteer
+OK,welch,36.874408,-95.094399,0.513,gazetteer
+OK,woodward,36.424832,-99.404726,13.122,gazetteer
+OK,wynnewood,34.642789,-97.162467,1.554,gazetteer
+OK,yukon,35.518409,-97.766172,26.533,gazetteer
+OR,albany,44.626928,-123.096741,17.852,gazetteer
+OR,aurora,45.228317,-122.757227,0.484,gazetteer
+OR,baker,44.774972,-117.831808,7.214,gazetteer
+OR,boardman,45.836507,-119.692793,4.029,gazetteer
+OR,halsey,44.382845,-123.109487,0.565,gazetteer
+OR,hermiston,45.832948,-119.285212,8.458,gazetteer
+OR,huntington,44.350086,-117.266763,0.740,gazetteer
+OR,la grande,45.324471,-118.086891,4.598,gazetteer
+OR,madras,44.663897,-121.160438,8.161,gazetteer
+OR,ontario,44.025336,-116.977368,5.985,gazetteer
+OR,pendleton,45.675545,-118.819498,11.575,gazetteer
+OR,portland,45.536951,-122.649971,133.492,gazetteer
+OR,salem,44.923900,-123.023007,48.944,gazetteer
+OR,stanfield,45.782187,-119.216064,1.733,gazetteer
+OR,troutdale,45.539220,-122.392673,5.946,gazetteer
+OR,umatilla,45.917612,-119.331979,5.074,gazetteer
+OR,wasco,45.591657,-120.697464,1.008,gazetteer
+PA,alexandria,40.558438,-78.099883,0.114,gazetteer
+PA,allentown,40.593648,-75.478393,17.564,gazetteer
+PA,altoona,40.508052,-78.401114,9.791,gazetteer
+PA,annville,40.332505,-76.507684,1.622,gazetteer
+PA,ashland,40.781106,-76.345046,1.658,gazetteer
+PA,avis,41.185691,-77.316486,0.495,gazetteer
+PA,baden,40.639695,-80.222537,2.261,gazetteer
+PA,bedford,40.015115,-78.503017,1.085,gazetteer
+PA,bellefonte,40.914213,-77.768197,1.844,gazetteer
+PA,bensalem,40.106196,-74.943689,19.911,gazetteer
+PA,bentleyville,40.117846,-80.004420,3.695,gazetteer
+PA,bethel,40.476483,-76.287970,1.005,gazetteer
+PA,blairsville,40.432490,-79.259881,1.414,gazetteer
+PA,blakeslee,41.092513,-75.592668,,nominatim
+PA,bloomsburg,41.002717,-76.456580,4.348,gazetteer
+PA,blossburg,41.679525,-77.068951,4.646,gazetteer
+PA,bowmansville,40.201730,-76.021030,2.134,gazetteer
+PA,breezewood,39.999012,-78.240422,,nominatim
+PA,brogue,39.872355,-76.484639,,nominatim
+PA,brookville,41.161676,-79.082652,3.146,gazetteer
+PA,carlisle,40.199994,-77.204149,5.533,gazetteer
+PA,chambersburg,39.931433,-77.655642,6.925,gazetteer
+PA,clairton,40.296656,-79.889026,2.769,gazetteer
+PA,claysburg,40.291448,-78.451419,1.338,gazetteer
+PA,clearfield,41.021498,-78.439398,1.803,gazetteer
+PA,cochranton,41.519097,-80.046991,1.201,gazetteer
+PA,coopersburg,40.510368,-75.391920,0.933,gazetteer
+PA,coudersport,41.775844,-78.016038,5.634,gazetteer
+PA,crescent,40.555653,-80.228561,2.092,gazetteer
+PA,croydon,40.090348,-74.896679,2.478,gazetteer
+PA,dalton,41.537610,-75.738270,3.019,gazetteer
+PA,donegal,40.112020,-79.380772,0.227,gazetteer
+PA,douglassville,40.259899,-75.724228,0.645,gazetteer
+PA,drums,41.018139,-75.994925,,nominatim
+PA,du bois,41.122269,-78.756154,3.219,gazetteer
+PA,duncannon,40.395178,-77.027730,0.407,gazetteer
+PA,duncansville,40.426307,-78.430260,0.532,gazetteer
+PA,east berlin,39.936829,-76.979459,0.703,gazetteer
+PA,east earl,40.110171,-76.025953,0.940,gazetteer
+PA,east freedom,40.355235,-78.430471,0.495,gazetteer
+PA,ebensburg,40.488120,-78.726541,1.677,gazetteer
+PA,eighty four,40.177698,-80.130298,6.601,gazetteer
+PA,elverson,40.153719,-75.830826,0.997,gazetteer
+PA,emlenton,41.180245,-79.708550,0.582,gazetteer
+PA,erie,42.116594,-80.073503,19.132,gazetteer
+PA,etters,40.224591,-76.898081,,nominatim
+PA,everett,40.010867,-78.355903,0.980,gazetteer
+PA,fairless hills,40.177667,-74.850960,1.944,gazetteer
+PA,falls creek,41.141959,-78.806947,0.932,gazetteer
+PA,fayetteville,39.911433,-77.565100,3.264,gazetteer
+PA,feasterville trevose,40.148406,-74.993473,,nominatim
+PA,fleetwood,40.456503,-75.821579,1.044,gazetteer
+PA,gap,39.989889,-76.021247,3.076,gazetteer
+PA,gettysburg,39.830597,-77.234147,1.661,gazetteer
+PA,gouldsboro,41.245668,-75.441703,2.572,gazetteer
+PA,greencastle,39.790670,-77.726674,1.588,gazetteer
+PA,greentown,41.321755,-75.305459,,nominatim
+PA,hamburg,40.556225,-75.982357,1.887,gazetteer
+PA,harford,41.781996,-75.706221,1.055,gazetteer
+PA,harrisburg,40.275891,-76.885020,8.119,gazetteer
+PA,harrisville,41.136407,-80.010746,0.804,gazetteer
+PA,hazleton,40.950470,-75.972509,5.972,gazetteer
+PA,hermitage,41.229552,-80.440704,29.460,gazetteer
+PA,hershey,40.280010,-76.644328,14.298,gazetteer
+PA,jim thorpe,40.857215,-75.776338,14.598,gazetteer
+PA,jonestown,40.412972,-76.480726,0.634,gazetteer
+PA,kane,41.663008,-78.809016,1.565,gazetteer
+PA,king of prussia,40.096029,-75.379074,8.495,gazetteer
+PA,kutztown,40.521313,-75.777288,1.599,gazetteer
+PA,lake ariel,41.453975,-75.382681,,nominatim
+PA,lamar,41.010035,-77.523444,1.371,gazetteer
+PA,lancaster,40.042061,-76.300990,7.227,gazetteer
+PA,lawrenceville,41.996136,-77.130392,0.615,gazetteer
+PA,lebanon,40.341193,-76.422735,4.167,gazetteer
+PA,leesport,40.444433,-75.967191,0.725,gazetteer
+PA,leola,40.092953,-76.188963,6.008,gazetteer
+PA,levittown,40.152343,-74.852340,10.300,gazetteer
+PA,liberty,40.321700,-79.863158,1.430,gazetteer
+PA,lock haven,41.137115,-77.453239,2.496,gazetteer
+PA,loganton,41.034229,-77.302333,1.053,gazetteer
+PA,loretto,40.508398,-78.635148,0.944,gazetteer
+PA,manheim,40.163273,-76.395973,1.382,gazetteer
+PA,marietta,40.057043,-76.551723,0.747,gazetteer
+PA,mc kees rocks,40.469019,-80.063328,1.056,gazetteer
+PA,mechanicsburg,40.211404,-77.005930,2.411,gazetteer
+PA,mercersburg,39.831886,-77.902890,0.902,gazetteer
+PA,middlebury center,41.843684,-77.274420,,nominatim
+PA,middletown,40.644006,-75.324584,2.614,gazetteer
+PA,mifflintown,40.571174,-77.395140,0.140,gazetteer
+PA,mifflinville,41.030711,-76.302779,1.602,gazetteer
+PA,milesburg,40.942383,-77.791686,0.437,gazetteer
+PA,mill hall,41.105235,-77.488485,0.921,gazetteer
+PA,milroy,40.719360,-77.589990,1.009,gazetteer
+PA,milton,41.002297,-76.851007,3.469,gazetteer
+PA,monaca,40.683423,-80.273427,2.027,gazetteer
+PA,monroeton,41.712575,-76.474665,,nominatim
+PA,monroeville,40.426324,-79.761379,19.716,gazetteer
+PA,morrisville,40.207644,-74.780269,1.747,gazetteer
+PA,mount morris,39.733250,-80.081989,2.660,gazetteer
+PA,mountain top,41.135302,-75.904430,15.021,gazetteer
+PA,mountville,40.040745,-76.434924,0.861,gazetteer
+PA,muncy,41.202161,-76.785507,0.844,gazetteer
+PA,myerstown,40.372139,-76.305579,0.856,gazetteer
+PA,nanty glo,40.470561,-78.834011,1.891,gazetteer
+PA,natrona heights,40.623705,-79.726152,2.156,gazetteer
+PA,new alexandria,40.394456,-79.417524,0.847,gazetteer
+PA,new cumberland,40.228765,-76.878291,1.675,gazetteer
+PA,new milford,41.876143,-75.726561,1.016,gazetteer
+PA,new stanton,40.222332,-79.608800,4.006,gazetteer
+PA,newburg,40.839436,-78.684958,1.844,gazetteer
+PA,north east,42.213367,-79.833351,1.303,gazetteer
+PA,orwigsburg,40.654167,-76.103989,2.170,gazetteer
+PA,perryopolis,40.086831,-79.752596,1.465,gazetteer
+PA,philadelphia,40.009376,-75.133346,134.325,gazetteer
+PA,pine grove,40.553414,-76.386016,1.065,gazetteer
+PA,pittsburgh,40.439936,-79.975676,55.373,gazetteer
+PA,pittston,41.327920,-75.785684,1.530,gazetteer
+PA,plainfield,40.201172,-77.283279,0.646,gazetteer
+PA,portersville,40.924332,-80.146883,0.795,gazetteer
+PA,reedsville,40.664911,-77.593006,0.663,gazetteer
+PA,ronks,40.028441,-76.176080,0.674,gazetteer
+PA,saint thomas,39.925436,-77.805123,51.867,gazetteer
+PA,sayre,41.985722,-76.520848,2.021,gazetteer
+PA,sharon hill,39.907433,-75.267787,0.772,gazetteer
+PA,shippensburg,40.048733,-77.523193,2.028,gazetteer
+PA,shippenville,41.250993,-79.462626,0.388,gazetteer
+PA,shoemakersville,40.499901,-75.969774,0.538,gazetteer
+PA,slippery rock,41.069487,-80.057929,1.645,gazetteer
+PA,smithton,40.153808,-79.741667,0.102,gazetteer
+PA,snow shoe,41.027650,-77.949720,0.594,gazetteer
+PA,somerset,40.005030,-79.077855,2.729,gazetteer
+PA,stockertown,40.754917,-75.262935,0.970,gazetteer
+PA,strasburg,39.984516,-76.186183,0.957,gazetteer
+PA,tafton,41.404534,-75.182953,,nominatim
+PA,tamaqua,40.804055,-75.926617,9.562,gazetteer
+PA,towanda,41.770945,-76.446503,1.136,gazetteer
+PA,troy,41.783315,-76.792222,0.786,gazetteer
+PA,tunkhannock,41.541084,-75.949058,0.888,gazetteer
+PA,uniontown,39.899302,-79.724529,2.050,gazetteer
+PA,verona,40.505672,-79.841947,0.507,gazetteer
+PA,warren,41.842916,-79.143865,2.911,gazetteer
+PA,waterfall,40.127583,-78.062782,,nominatim
+PA,wayne,40.039604,-75.392660,2.124,gazetteer
+PA,waynesburg,39.898255,-80.185537,0.805,gazetteer
+PA,white haven,41.059700,-75.786946,1.200,gazetteer
+PA,wrightsville,40.023875,-76.531207,0.655,gazetteer
+PA,wysox,41.814540,-76.377646,22.740,gazetteer
+PA,york,39.964798,-76.731840,5.292,gazetteer
+PA,york springs,40.009301,-77.115883,0.198,gazetteer
+RI,johnston,41.827440,-71.519879,23.477,gazetteer
+RI,west greenwich,41.628605,-71.658874,50.297,gazetteer
+SC,abbeville,34.178544,-82.377687,6.216,gazetteer
+SC,aiken,33.531594,-81.725073,21.751,gazetteer
+SC,anderson,34.521487,-82.643517,16.013,gazetteer
+SC,aynor,34.000230,-79.207117,1.802,gazetteer
+SC,batesburg,33.907920,-81.547326,,nominatim
+SC,beech island,33.428596,-81.890318,4.921,gazetteer
+SC,bennettsville,34.628218,-79.685958,6.177,gazetteer
+SC,bishopville,34.220070,-80.247370,2.337,gazetteer
+SC,blacksburg,35.122089,-81.518119,1.871,gazetteer
+SC,blythewood,34.209247,-80.995293,10.629,gazetteer
+SC,bowman,33.348302,-80.684293,1.177,gazetteer
+SC,branchville,33.251712,-80.816078,3.167,gazetteer
+SC,campobello,35.125755,-82.149364,2.795,gazetteer
+SC,cayce,33.950498,-81.039806,16.880,gazetteer
+SC,charleston,32.828017,-79.972896,115.246,gazetteer
+SC,chesnee,35.146247,-81.862978,1.071,gazetteer
+SC,clinton,34.473887,-81.860899,10.451,gazetteer
+SC,columbia,34.040519,-80.906099,138.497,gazetteer
+SC,conway,33.834533,-79.049173,27.662,gazetteer
+SC,cowpens,35.018617,-81.804121,2.295,gazetteer
+SC,darlington,34.301383,-79.867174,4.712,gazetteer
+SC,dillon,34.424406,-79.367561,5.310,gazetteer
+SC,duncan,34.932426,-82.143688,6.621,gazetteer
+SC,elgin,34.665791,-80.720931,4.858,gazetteer
+SC,enoree,34.660485,-81.962520,1.549,gazetteer
+SC,fair play,34.508090,-82.986838,6.768,gazetteer
+SC,florence,34.178923,-79.792217,24.816,gazetteer
+SC,fort mill,35.005997,-80.940000,19.605,gazetteer
+SC,fountain inn,34.696650,-82.202129,8.598,gazetteer
+SC,gaffney,35.073558,-81.661532,9.071,gazetteer
+SC,gaston,33.817968,-81.099749,5.315,gazetteer
+SC,georgetown,33.372432,-79.280793,6.992,gazetteer
+SC,gilbert,33.924111,-81.391042,2.710,gazetteer
+SC,graniteville,33.564682,-81.809231,3.344,gazetteer
+SC,greenville,34.836902,-82.362997,30.298,gazetteer
+SC,greenwood,34.195397,-82.153665,16.691,gazetteer
+SC,greer,34.933286,-82.230803,23.508,gazetteer
+SC,hardeeville,32.295308,-81.040983,60.066,gazetteer
+SC,harleyville,33.213065,-80.447784,1.062,gazetteer
+SC,hartsville,34.366003,-80.083261,6.014,gazetteer
+SC,hemingway,33.753319,-79.446261,0.864,gazetteer
+SC,honea path,34.447619,-82.394957,3.514,gazetteer
+SC,inman,35.045786,-82.088485,1.765,gazetteer
+SC,jamestown,33.285876,-79.694592,0.606,gazetteer
+SC,johns island,32.740290,-80.034125,75.681,gazetteer
+SC,ladson,33.009482,-80.107993,6.928,gazetteer
+SC,lancaster,34.723916,-80.785701,7.201,gazetteer
+SC,latta,34.338940,-79.433564,1.096,gazetteer
+SC,laurens,34.502686,-82.021413,10.211,gazetteer
+SC,leesville,33.916532,-81.513437,,nominatim
+SC,lexington,33.992877,-81.221797,11.970,gazetteer
+SC,longs,33.953479,-78.773953,87.471,gazetteer
+SC,loris,34.057476,-78.888420,4.553,gazetteer
+SC,lugoff,34.211948,-80.697601,22.778,gazetteer
+SC,manning,33.693323,-80.216761,2.935,gazetteer
+SC,marion,34.178658,-79.395659,4.477,gazetteer
+SC,moncks corner,33.199763,-79.986603,11.502,gazetteer
+SC,newberry,34.279880,-81.600333,9.174,gazetteer
+SC,north augusta,33.523303,-81.956566,21.401,gazetteer
+SC,north charleston,32.917881,-80.065000,77.969,gazetteer
+SC,orangeburg,33.493596,-80.866880,9.012,gazetteer
+SC,pageland,34.770117,-80.385705,4.856,gazetteer
+SC,pelzer,34.642859,-82.460473,1.020,gazetteer
+SC,piedmont,34.705617,-82.466746,8.595,gazetteer
+SC,prosperity,34.213372,-81.528386,1.986,gazetteer
+SC,ravenel,32.776278,-80.231948,13.176,gazetteer
+SC,richburg,34.716622,-81.019577,0.876,gazetteer
+SC,rock hill,34.938216,-81.019177,44.491,gazetteer
+SC,roebuck,34.878987,-81.964442,4.292,gazetteer
+SC,round o,32.937115,-80.540935,,nominatim
+SC,saint george,33.186073,-80.579459,2.846,gazetteer
+SC,saint matthews,33.664640,-80.778753,1.922,gazetteer
+SC,saint stephen,33.402629,-79.925194,2.677,gazetteer
+SC,simpsonville,34.728538,-82.256377,9.705,gazetteer
+SC,society hill,34.509815,-79.853535,2.148,gazetteer
+SC,spartanburg,34.945627,-81.925944,20.253,gazetteer
+SC,summerton,33.601475,-80.352648,1.354,gazetteer
+SC,summerville,33.005836,-80.179306,22.598,gazetteer
+SC,sumter,33.940848,-80.395543,33.132,gazetteer
+SC,timmonsville,34.133127,-79.940961,2.826,gazetteer
+SC,townville,34.521037,-82.880237,36.136,gazetteer
+SC,travelers rest,34.960031,-82.445009,6.241,gazetteer
+SC,trenton,33.740557,-81.840937,1.290,gazetteer
+SC,walterboro,32.901334,-80.676234,6.959,gazetteer
+SC,west columbia,33.990130,-81.099354,9.414,gazetteer
+SC,williston,33.401663,-81.421899,8.953,gazetteer
+SC,winnsboro,34.368598,-81.091378,3.902,gazetteer
+SC,yemassee,32.678312,-80.847883,10.930,gazetteer
+SD,aberdeen,45.464678,-98.468104,16.574,gazetteer
+SD,belle fourche,44.663798,-103.859143,9.001,gazetteer
+SD,beresford,43.079646,-96.780224,1.784,gazetteer
+SD,blunt,44.515940,-99.988556,0.487,gazetteer
+SD,box elder,44.110941,-103.081066,14.834,gazetteer
+SD,brandon,43.592908,-96.583769,6.104,gazetteer
+SD,brookings,44.303364,-96.787339,13.956,gazetteer
+SD,burbank,42.746080,-96.832718,0.307,gazetteer
+SD,chamberlain,43.798718,-99.329604,4.479,gazetteer
+SD,colman,43.983473,-96.814745,1.884,gazetteer
+SD,elk point,42.681224,-96.680480,1.549,gazetteer
+SD,fort pierre,44.366596,-100.382329,3.119,gazetteer
+SD,freeman,43.347525,-97.430791,1.489,gazetteer
+SD,harrisburg,43.434258,-96.712429,4.769,gazetteer
+SD,hartford,43.621459,-96.934870,3.158,gazetteer
+SD,hermosa,43.840434,-103.189707,0.865,gazetteer
+SD,hot springs,43.419530,-103.465089,4.340,gazetteer
+SD,huron,44.362341,-98.209571,9.732,gazetteer
+SD,kadoka,43.828613,-101.501241,2.285,gazetteer
+SD,kimball,43.746962,-98.956559,3.437,gazetteer
+SD,lennox,43.349369,-96.894066,1.823,gazetteer
+SD,milbank,45.219432,-96.633696,2.774,gazetteer
+SD,mitchell,43.727072,-98.042192,11.546,gazetteer
+SD,murdo,43.889361,-100.714156,0.629,gazetteer
+SD,new underwood,44.098584,-102.840319,1.452,gazetteer
+SD,north sioux,42.535885,-96.494717,3.335,gazetteer
+SD,piedmont,44.217739,-103.375634,1.622,gazetteer
+SD,pierre,44.375163,-100.319996,13.027,gazetteer
+SD,plankinton,43.715421,-98.483616,0.763,gazetteer
+SD,rapid,44.071071,-103.217924,55.977,gazetteer
+SD,selby,45.505730,-100.032904,0.712,gazetteer
+SD,sioux falls,43.540696,-96.731962,83.577,gazetteer
+SD,spencer,43.727466,-97.591110,0.268,gazetteer
+SD,summit,45.305573,-97.039106,0.548,gazetteer
+SD,tea,43.455626,-96.823997,3.787,gazetteer
+SD,vivian,43.927267,-100.301123,1.729,gazetteer
+SD,volga,44.321832,-96.922207,1.145,gazetteer
+SD,watertown,44.909188,-97.155685,18.439,gazetteer
+SD,winfred,43.998795,-97.361614,1.001,gazetteer
+SD,wolsey,44.410763,-98.473892,2.265,gazetteer
+SD,yankton,42.889751,-97.392687,8.739,gazetteer
+TN,antioch,36.060060,-86.672219,,nominatim
+TN,ardmore,35.004441,-86.850713,4.698,gazetteer
+TN,athens,35.456809,-84.604522,15.562,gazetteer
+TN,baxter,36.153678,-85.634922,3.145,gazetteer
+TN,bristol,36.558549,-82.217001,32.710,gazetteer
+TN,bulls gap,36.261636,-83.078843,1.218,gazetteer
+TN,cedar grove,36.251720,-86.527772,,nominatim
+TN,charleston,35.285693,-84.760797,1.148,gazetteer
+TN,chattanooga,35.065958,-85.248386,142.352,gazetteer
+TN,christiana,35.719269,-86.412922,8.856,gazetteer
+TN,clarksville,36.566430,-87.345216,100.077,gazetteer
+TN,cleveland,35.180044,-84.871288,31.110,gazetteer
+TN,clinton,36.097338,-84.128945,11.627,gazetteer
+TN,columbia,35.625616,-87.044232,36.495,gazetteer
+TN,cookeville,36.146926,-85.512653,35.770,gazetteer
+TN,cornersville,35.363623,-86.857845,5.833,gazetteer
+TN,cross plains,36.541247,-86.676636,8.689,gazetteer
+TN,crossville,35.953422,-85.030249,20.445,gazetteer
+TN,crump,35.224859,-88.330789,5.081,gazetteer
+TN,cumberland,36.379739,-87.639869,5.005,gazetteer
+TN,dandridge,36.030124,-83.429831,6.105,gazetteer
+TN,dayton,35.495406,-85.008652,8.504,gazetteer
+TN,denmark,35.532855,-89.003952,,nominatim
+TN,dickson,36.063320,-87.368842,20.518,gazetteer
+TN,dyersburg,36.046823,-89.377970,17.319,gazetteer
+TN,fairview,35.982389,-87.127020,18.016,gazetteer
+TN,fayetteville,35.150178,-86.562298,9.087,gazetteer
+TN,franklin,35.914025,-86.852161,44.550,gazetteer
+TN,goodlettsville,36.333030,-86.704229,14.399,gazetteer
+TN,gordonsville,36.186129,-85.931490,7.111,gazetteer
+TN,greeneville,36.168016,-82.819669,16.997,gazetteer
+TN,hartford,35.816765,-83.143207,,nominatim
+TN,heiskell,36.081816,-84.053982,,nominatim
+TN,hillsboro,35.404432,-85.954094,4.118,gazetteer
+TN,holladay,35.871950,-88.144936,1.478,gazetteer
+TN,hurricane mills,35.971174,-87.781969,,nominatim
+TN,jackson,35.654170,-88.835335,58.730,gazetteer
+TN,jasper,35.068255,-85.621162,9.846,gazetteer
+TN,joelton,36.313108,-86.865277,,nominatim
+TN,kingsport,36.519370,-82.543393,53.085,gazetteer
+TN,kingston,35.872669,-84.504486,7.291,gazetteer
+TN,kingston springs,36.081868,-87.108965,10.053,gazetteer
+TN,knoxville,35.970680,-83.949270,98.733,gazetteer
+TN,kodak,35.974532,-83.626840,,nominatim
+TN,la vergne,36.022237,-86.559384,24.715,gazetteer
+TN,lawrenceburg,35.249713,-87.332502,12.665,gazetteer
+TN,lebanon,36.199381,-86.344634,40.676,gazetteer
+TN,lenoir,35.815836,-84.283015,8.626,gazetteer
+TN,loudon,35.737244,-84.362102,12.646,gazetteer
+TN,manchester,35.464125,-86.072895,15.338,gazetteer
+TN,maryville,35.747810,-83.980234,17.839,gazetteer
+TN,mason,35.412826,-89.541212,1.981,gazetteer
+TN,mc donald,35.108782,-84.985289,1.464,gazetteer
+TN,memphis,35.109164,-89.968511,289.767,gazetteer
+TN,monteagle,35.235845,-85.850242,9.044,gazetteer
+TN,morrison,35.607118,-85.907448,2.989,gazetteer
+TN,morristown,36.204351,-83.300032,27.902,gazetteer
+TN,mosheim,36.195903,-82.966679,6.386,gazetteer
+TN,mount juliet,36.199200,-86.509489,26.190,gazetteer
+TN,murfreesboro,35.853915,-86.421224,64.541,gazetteer
+TN,nashville,36.171800,-86.785002,475.570,gazetteer
+TN,newport,35.961624,-83.197624,5.533,gazetteer
+TN,niota,35.517166,-84.549854,2.298,gazetteer
+TN,paris,36.292739,-88.308057,12.909,gazetteer
+TN,pioneer,36.417580,-84.314099,,nominatim
+TN,pleasant view,36.389266,-87.045493,12.534,gazetteer
+TN,portland,36.597486,-86.526621,15.142,gazetteer
+TN,pulaski,35.193299,-87.033583,7.823,gazetteer
+TN,ramer,35.071873,-88.614889,1.791,gazetteer
+TN,ripley,35.746081,-89.534107,12.871,gazetteer
+TN,selmer,35.170593,-88.595102,9.550,gazetteer
+TN,smyrna,35.969019,-86.528617,34.145,gazetteer
+TN,stanton,35.461332,-89.401373,0.516,gazetteer
+TN,sweetwater,35.602623,-84.473378,8.975,gazetteer
+TN,tazewell,36.462502,-83.567034,4.341,gazetteer
+TN,unicoi,36.221771,-82.329224,16.190,gazetteer
+TN,union,36.427088,-89.047720,12.108,gazetteer
+TN,white house,36.464899,-86.668477,11.793,gazetteer
+TN,white pine,36.101255,-83.285661,2.872,gazetteer
+TN,wildersville,35.776654,-88.356143,1.684,gazetteer
+TX,abbott,31.885139,-97.074106,0.592,gazetteer
+TX,abilene,32.454514,-99.738147,106.669,gazetteer
+TX,aledo,32.698254,-97.608384,2.870,gazetteer
+TX,alice,27.755616,-98.065812,11.992,gazetteer
+TX,alvarado,32.409379,-97.210786,6.774,gazetteer
+TX,alvord,33.356968,-97.696026,1.523,gazetteer
+TX,amarillo,35.198064,-101.833107,103.618,gazetteer
+TX,anahuac,29.765163,-94.678502,2.074,gazetteer
+TX,andrews,32.321336,-102.551846,6.950,gazetteer
+TX,anna,33.348167,-96.553452,17.920,gazetteer
+TX,anthony,31.986731,-106.598634,6.392,gazetteer
+TX,asherton,28.446118,-99.760322,0.817,gazetteer
+TX,aspermont,33.140921,-100.224867,2.054,gazetteer
+TX,aubrey,33.308550,-96.979088,3.706,gazetteer
+TX,austin,30.298622,-97.754134,326.386,gazetteer
+TX,azle,32.895547,-97.539230,8.803,gazetteer
+TX,baird,32.396067,-99.395993,2.657,gazetteer
+TX,ballinger,31.739146,-99.955413,3.499,gazetteer
+TX,bangs,31.716130,-99.130320,1.496,gazetteer
+TX,bastrop,30.111100,-97.318152,9.224,gazetteer
+TX,beaumont,30.084912,-94.145330,82.140,gazetteer
+TX,beeville,28.405244,-97.748931,6.380,gazetteer
+TX,belton,31.052345,-97.479542,20.245,gazetteer
+TX,benjamin,33.583606,-99.792932,1.051,gazetteer
+TX,big lake,31.194112,-101.453406,2.388,gazetteer
+TX,big spring,32.238341,-101.485739,19.145,gazetteer
+TX,blanco,30.098594,-98.417106,3.488,gazetteer
+TX,bogata,33.469793,-95.213550,1.415,gazetteer
+TX,borger,35.659435,-101.402360,9.032,gazetteer
+TX,bowie,33.556959,-97.846101,5.519,gazetteer
+TX,brady,31.115378,-99.345935,8.943,gazetteer
+TX,breckenridge,32.756751,-98.912985,4.197,gazetteer
+TX,brenham,30.158160,-96.395616,13.055,gazetteer
+TX,bridgeport,33.210449,-97.772466,7.860,gazetteer
+TX,bronte,31.886052,-100.295123,1.436,gazetteer
+TX,brownfield,33.175514,-102.273429,6.512,gazetteer
+TX,brownsville,25.995689,-97.450848,133.392,gazetteer
+TX,brownwood,31.712856,-98.977053,14.921,gazetteer
+TX,bryan,30.666016,-96.381049,55.350,gazetteer
+TX,buda,30.080402,-97.855700,9.615,gazetteer
+TX,buffalo,31.458905,-96.066163,4.710,gazetteer
+TX,buna,30.442708,-93.960657,5.994,gazetteer
+TX,burnet,30.750600,-98.238227,10.495,gazetteer
+TX,caddo mills,33.074543,-96.226924,5.160,gazetteer
+TX,caldwell,30.529807,-96.699724,4.280,gazetteer
+TX,cameron,30.860768,-96.976198,5.239,gazetteer
+TX,canadian,35.909678,-100.383880,1.298,gazetteer
+TX,canton,32.554245,-95.863534,6.161,gazetteer
+TX,canutillo,31.918485,-106.601062,2.746,gazetteer
+TX,canyon,34.990291,-101.918951,8.076,gazetteer
+TX,carrizo springs,28.525843,-99.859255,3.090,gazetteer
+TX,carrollton,32.989386,-96.899940,36.657,gazetteer
+TX,carthage,32.152046,-94.337111,10.660,gazetteer
+TX,castroville,29.359864,-98.854749,3.546,gazetteer
+TX,catarina,28.350178,-99.615258,3.763,gazetteer
+TX,cedar creek,30.082341,-97.511120,18.001,gazetteer
+TX,centerville,31.258315,-95.979399,1.788,gazetteer
+TX,chappell hill,30.141529,-96.256719,,nominatim
+TX,childress,34.435452,-100.282382,8.260,gazetteer
+TX,chillicothe,34.255741,-99.514142,1.021,gazetteer
+TX,cisco,32.387425,-98.981920,5.370,gazetteer
+TX,clarendon,34.936913,-100.892111,2.994,gazetteer
+TX,claude,35.107367,-101.362882,1.716,gazetteer
+TX,clifton,31.782037,-97.581879,2.050,gazetteer
+TX,clint,31.590195,-106.228679,1.964,gazetteer
+TX,clyde,32.405586,-99.503918,3.284,gazetteer
+TX,coleman,31.831378,-99.422201,6.143,gazetteer
+TX,colorado,32.399486,-100.858304,5.332,gazetteer
+TX,comanche,31.900484,-98.604364,4.561,gazetteer
+TX,combes,26.246514,-97.726766,3.247,gazetteer
+TX,comfort,29.972311,-98.904698,3.467,gazetteer
+TX,converse,29.512488,-98.304625,9.445,gazetteer
+TX,corpus christi,27.754252,-97.173385,166.430,gazetteer
+TX,corrigan,30.998810,-94.827488,2.296,gazetteer
+TX,corsicana,32.082404,-96.466700,22.985,gazetteer
+TX,cotulla,28.436376,-99.236711,2.010,gazetteer
+TX,crane,31.391782,-102.350269,1.054,gazetteer
+TX,cross plains,32.127068,-99.165775,1.200,gazetteer
+TX,crowell,33.983561,-99.724374,1.886,gazetteer
+TX,cuero,29.102727,-97.287092,6.564,gazetteer
+TX,daingerfield,33.030488,-94.725880,2.455,gazetteer
+TX,dalhart,36.057423,-102.512212,4.782,gazetteer
+TX,dallas,32.793333,-96.766513,339.685,gazetteer
+TX,de leon,32.111350,-98.535156,2.242,gazetteer
+TX,decatur,33.225922,-97.586986,9.307,gazetteer
+TX,del rio,29.373045,-100.881851,20.460,gazetteer
+TX,denison,33.766936,-96.580667,29.019,gazetteer
+TX,denton,33.217449,-97.141346,96.948,gazetteer
+TX,denver,32.967871,-102.832225,2.609,gazetteer
+TX,devine,29.145834,-98.904985,3.214,gazetteer
+TX,diboll,31.188315,-94.782885,4.976,gazetteer
+TX,dilley,28.667517,-99.176465,2.331,gazetteer
+TX,donna,26.161050,-98.038929,8.292,gazetteer
+TX,dripping springs,30.195936,-98.093701,8.815,gazetteer
+TX,dublin,32.087765,-98.338865,3.587,gazetteer
+TX,dumas,35.862020,-101.964972,5.525,gazetteer
+TX,eagle pass,28.712803,-100.484812,9.448,gazetteer
+TX,early,31.742153,-98.936602,3.726,gazetteer
+TX,eastland,32.402156,-98.817671,4.384,gazetteer
+TX,eden,31.216246,-99.843965,2.379,gazetteer
+TX,edinburg,26.318285,-98.153449,46.591,gazetteer
+TX,el paso,31.847780,-106.431106,258.823,gazetteer
+TX,electra,34.032294,-98.920245,3.093,gazetteer
+TX,elgin,30.354376,-97.391397,7.184,gazetteer
+TX,elmendorf,29.253331,-98.323027,6.142,gazetteer
+TX,encinal,28.040475,-99.354489,0.432,gazetteer
+TX,ennis,32.325067,-96.633799,32.520,gazetteer
+TX,fabens,31.513974,-106.145258,4.325,gazetteer
+TX,fairfield,31.717440,-96.170483,5.459,gazetteer
+TX,falfurrias,27.224410,-98.145191,2.861,gazetteer
+TX,flatonia,29.689710,-97.105205,1.654,gazetteer
+TX,floresville,29.146743,-98.165173,7.691,gazetteer
+TX,fort stockton,30.892574,-102.884210,5.549,gazetteer
+TX,fort worth,32.781954,-97.348573,351.926,gazetteer
+TX,franklin,31.025014,-96.487494,1.170,gazetteer
+TX,freer,27.882178,-98.617385,4.123,gazetteer
+TX,friona,34.639434,-102.723118,1.406,gazetteer
+TX,fritch,35.643066,-101.596432,1.622,gazetteer
+TX,gainesville,33.638647,-97.148413,19.303,gazetteer
+TX,garland,32.909826,-96.630334,56.857,gazetteer
+TX,gatesville,31.438667,-97.746027,10.655,gazetteer
+TX,george west,28.330000,-98.118304,1.938,gazetteer
+TX,georgetown,30.668136,-97.698744,58.147,gazetteer
+TX,giddings,30.183667,-96.928029,5.277,gazetteer
+TX,glen rose,32.246824,-97.748052,4.002,gazetteer
+TX,godley,32.458882,-97.532908,3.867,gazetteer
+TX,goldthwaite,31.450806,-98.573520,2.019,gazetteer
+TX,gonzales,29.512549,-97.447205,6.080,gazetteer
+TX,gordon,32.545546,-98.367183,0.970,gazetteer
+TX,granbury,32.432805,-97.775149,17.229,gazetteer
+TX,grand prairie,32.686108,-97.020804,72.422,gazetteer
+TX,haltom,32.817698,-97.271152,12.351,gazetteer
+TX,hamilton,31.700387,-98.119669,3.467,gazetteer
+TX,hamshire,29.854808,-94.320712,2.975,gazetteer
+TX,hankamer,29.858276,-94.626862,,nominatim
+TX,harlingen,26.191204,-97.697383,40.268,gazetteer
+TX,harrold,34.067570,-99.033091,4.052,gazetteer
+TX,haskell,33.159775,-99.732032,3.598,gazetteer
+TX,haslet,32.966518,-97.337825,8.990,gazetteer
+TX,hawley,32.606696,-99.810163,2.930,gazetteer
+TX,hearne,30.877062,-96.595217,4.120,gazetteer
+TX,hebbronville,27.324984,-98.685665,6.481,gazetteer
+TX,henrietta,33.814307,-98.192773,5.106,gazetteer
+TX,hereford,34.822603,-102.400159,6.324,gazetteer
+TX,hermleigh,32.640775,-100.750485,9.050,gazetteer
+TX,hewitt,31.451248,-97.193315,6.887,gazetteer
+TX,hidalgo,26.108943,-98.246160,8.347,gazetteer
+TX,hillsboro,32.007831,-97.115652,10.983,gazetteer
+TX,hondo,29.354242,-99.161846,10.049,gazetteer
+TX,hooks,33.470695,-94.286542,2.086,gazetteer
+TX,horseshoe bay,30.540758,-98.380570,14.326,gazetteer
+TX,huntsville,30.700542,-95.554890,41.778,gazetteer
+TX,hutchins,32.643392,-96.709833,9.107,gazetteer
+TX,hutto,30.541624,-97.544249,14.789,gazetteer
+TX,idalou,33.662400,-101.683697,1.010,gazetteer
+TX,ingleside,27.870608,-97.207906,16.898,gazetteer
+TX,iowa park,33.962773,-98.680872,4.266,gazetteer
+TX,irving,32.857748,-96.970022,66.979,gazetteer
+TX,italy,32.186464,-96.885789,2.005,gazetteer
+TX,jacksboro,33.225763,-98.159169,7.227,gazetteer
+TX,jacksonville,31.959514,-95.265705,15.147,gazetteer
+TX,jarrell,30.810264,-97.615122,3.657,gazetteer
+TX,jasper,30.922681,-93.993251,10.446,gazetteer
+TX,jefferson,32.763494,-94.350835,4.448,gazetteer
+TX,joaquin,31.965579,-94.048368,2.306,gazetteer
+TX,jourdanton,28.914045,-98.540806,3.637,gazetteer
+TX,junction,30.490759,-99.773222,2.300,gazetteer
+TX,karnes,28.885410,-97.900505,2.321,gazetteer
+TX,kemp,32.437379,-96.226017,2.220,gazetteer
+TX,kermit,31.853923,-103.092395,2.533,gazetteer
+TX,killeen,31.077669,-97.731952,54.628,gazetteer
+TX,kingsville,27.509201,-97.861028,13.883,gazetteer
+TX,kosse,31.307383,-96.629361,1.290,gazetteer
+TX,kyle,29.994118,-97.883322,32.515,gazetteer
+TX,la feria,26.155307,-97.825027,4.392,gazetteer
+TX,la vernia,29.353106,-98.125777,2.389,gazetteer
+TX,la villa,26.296308,-97.926912,0.596,gazetteer
+TX,lamesa,32.733338,-101.953773,5.107,gazetteer
+TX,lampasas,31.064037,-98.182783,7.390,gazetteer
+TX,laredo,27.560379,-99.489181,109.093,gazetteer
+TX,leakey,29.725365,-99.763068,0.565,gazetteer
+TX,lenorah,32.304560,-101.876248,,nominatim
+TX,liberty,30.038834,-94.788803,44.521,gazetteer
+TX,liberty hill,30.663377,-97.905506,4.634,gazetteer
+TX,lindale,32.494132,-95.407344,6.184,gazetteer
+TX,littlefield,33.919183,-102.334804,6.283,gazetteer
+TX,livingston,30.710043,-94.937930,8.730,gazetteer
+TX,llano,30.751007,-98.676524,5.296,gazetteer
+TX,longview,32.520234,-94.761114,56.227,gazetteer
+TX,lorena,31.383111,-97.210204,3.852,gazetteer
+TX,lott,31.206257,-97.033576,1.010,gazetteer
+TX,lubbock,33.561901,-101.888883,143.189,gazetteer
+TX,lufkin,31.322904,-94.729026,34.208,gazetteer
+TX,luling,29.681747,-97.646696,5.510,gazetteer
+TX,lumberton,30.254992,-94.207963,13.410,gazetteer
+TX,lytle,29.234619,-98.793675,4.765,gazetteer
+TX,madisonville,30.954018,-95.909285,4.178,gazetteer
+TX,marble falls,30.560168,-98.277286,16.489,gazetteer
+TX,marion,29.572568,-98.142941,0.781,gazetteer
+TX,marlin,31.308039,-96.893180,4.517,gazetteer
+TX,marshall,32.539159,-94.353173,29.758,gazetteer
+TX,mason,30.747713,-99.228603,3.653,gazetteer
+TX,mathis,28.090918,-97.817048,3.316,gazetteer
+TX,maxwell,29.881897,-97.795642,,nominatim
+TX,mcallen,26.224966,-98.246083,62.369,gazetteer
+TX,memphis,34.726734,-100.541655,2.244,gazetteer
+TX,mentone,31.707438,-103.598875,0.170,gazetteer
+TX,mercedes,26.153818,-97.912907,11.799,gazetteer
+TX,meridian,31.926600,-97.649091,2.085,gazetteer
+TX,merkel,32.469731,-100.011096,2.798,gazetteer
+TX,mesquite,32.759550,-96.584164,49.104,gazetteer
+TX,mexia,31.680693,-96.483203,7.198,gazetteer
+TX,midland,32.024642,-102.113467,76.158,gazetteer
+TX,midlothian,32.469436,-96.990670,63.725,gazetteer
+TX,milford,32.121506,-96.950010,2.461,gazetteer
+TX,millsap,32.749910,-98.011469,1.468,gazetteer
+TX,mineral wells,32.823483,-98.078798,20.399,gazetteer
+TX,mission,26.204060,-98.325221,36.332,gazetteer
+TX,monahans,31.655721,-103.083694,28.920,gazetteer
+TX,moore,29.057906,-99.005800,6.101,gazetteer
+TX,morton,33.724820,-102.759210,1.505,gazetteer
+TX,mount enterprise,31.911639,-94.682767,1.485,gazetteer
+TX,mount pleasant,33.158236,-94.974468,20.332,gazetteer
+TX,mount vernon,33.177431,-95.224447,4.312,gazetteer
+TX,muleshoe,34.229179,-102.728380,3.431,gazetteer
+TX,nacogdoches,31.612364,-94.652046,27.609,gazetteer
+TX,natalia,29.185467,-98.852054,1.391,gazetteer
+TX,navasota,30.386399,-96.090734,8.350,gazetteer
+TX,nederland,29.969288,-94.001714,5.667,gazetteer
+TX,new boston,33.461110,-94.419096,4.244,gazetteer
+TX,new braunfels,29.699306,-98.115127,45.025,gazetteer
+TX,new deal,33.732334,-101.844475,2.332,gazetteer
+TX,nixon,29.269670,-97.765876,1.563,gazetteer
+TX,odem,27.946241,-97.587518,1.274,gazetteer
+TX,odessa,31.880461,-102.345314,52.045,gazetteer
+TX,odonnell,32.965202,-101.830842,0.860,gazetteer
+TX,olmito,26.027593,-97.540059,0.640,gazetteer
+TX,orange,30.123528,-93.754548,21.332,gazetteer
+TX,orange grove,27.956203,-97.938553,1.082,gazetteer
+TX,orla,31.825015,-103.909010,,nominatim
+TX,ozona,30.707399,-101.206059,4.665,gazetteer
+TX,paige,30.212944,-97.125841,2.152,gazetteer
+TX,palmer,32.425136,-96.667109,3.083,gazetteer
+TX,pampa,35.547852,-100.965032,9.020,gazetteer
+TX,panhandle,35.346300,-101.380508,2.124,gazetteer
+TX,paris,33.668929,-95.546616,35.190,gazetteer
+TX,pearsall,28.892921,-99.097169,6.548,gazetteer
+TX,pecos,31.471918,-103.701761,1838.684,gazetteer
+TX,perryton,36.392868,-100.797656,4.798,gazetteer
+TX,pflugerville,30.447765,-97.602116,25.983,gazetteer
+TX,pharr,26.163436,-98.193890,24.170,gazetteer
+TX,plains,33.188330,-102.821478,1.498,gazetteer
+TX,plainview,34.191119,-101.723501,13.895,gazetteer
+TX,pleasanton,28.964207,-98.495690,8.980,gazetteer
+TX,post,33.190910,-101.381519,3.745,gazetteer
+TX,prairie hill,31.654254,-96.782864,139.723,gazetteer
+TX,premont,27.358516,-98.124430,1.694,gazetteer
+TX,pyote,31.538066,-103.122483,1.274,gazetteer
+TX,quanah,34.295366,-99.742889,3.476,gazetteer
+TX,queen,33.150196,-94.153230,3.543,gazetteer
+TX,ranger,32.469491,-98.675740,6.998,gazetteer
+TX,rankin,31.225360,-101.939438,1.055,gazetteer
+TX,red oak,32.509552,-96.783980,16.236,gazetteer
+TX,refugio,28.307445,-97.274981,1.573,gazetteer
+TX,rhome,33.078895,-97.493199,4.592,gazetteer
+TX,rice,32.239260,-96.497380,2.671,gazetteer
+TX,rio grande,26.380999,-98.821478,11.351,gazetteer
+TX,riviera,27.299534,-97.798090,3.688,gazetteer
+TX,roanoke,33.014743,-97.229034,6.888,gazetteer
+TX,roans prairie,30.583655,-95.943324,,nominatim
+TX,robert lee,31.895705,-100.485006,1.139,gazetteer
+TX,robstown,27.793971,-97.669163,12.986,gazetteer
+TX,rockport,28.047649,-97.049971,16.545,gazetteer
+TX,rockwall,32.918056,-96.438050,29.587,gazetteer
+TX,ropesville,33.413336,-102.155104,0.363,gazetteer
+TX,roscoe,32.441934,-100.532231,3.223,gazetteer
+TX,round mountain,30.394346,-98.361174,2.304,gazetteer
+TX,royse,32.975927,-96.314662,20.181,gazetteer
+TX,salado,30.948383,-97.528337,3.101,gazetteer
+TX,san angelo,31.441078,-100.450499,60.061,gazetteer
+TX,san antonio,29.462809,-98.524635,498.949,gazetteer
+TX,san augustine,31.529899,-94.110894,4.717,gazetteer
+TX,san marcos,29.873610,-97.936725,39.929,gazetteer
+TX,sanger,33.382098,-97.165412,11.759,gazetteer
+TX,santa anna,31.736914,-99.325425,1.994,gazetteer
+TX,santo,32.605585,-98.213845,1.204,gazetteer
+TX,schertz,29.563327,-98.250866,33.132,gazetteer
+TX,seagoville,32.653383,-96.545058,18.812,gazetteer
+TX,seguin,29.590227,-97.968607,40.026,gazetteer
+TX,seminole,32.722204,-102.649814,4.156,gazetteer
+TX,seymour,33.595233,-99.258469,2.923,gazetteer
+TX,shamrock,35.215401,-100.246085,2.047,gazetteer
+TX,sierra blanca,31.183426,-105.339540,4.782,gazetteer
+TX,silverton,34.471372,-101.304049,1.005,gazetteer
+TX,sinton,28.037188,-97.501457,5.113,gazetteer
+TX,slaton,33.445473,-101.650918,5.400,gazetteer
+TX,smyer,33.587382,-102.163501,0.797,gazetteer
+TX,snyder,32.713561,-100.911902,8.935,gazetteer
+TX,sonora,30.570654,-100.641768,2.226,gazetteer
+TX,sour lake,30.137746,-94.404277,2.302,gazetteer
+TX,springtown,32.969300,-97.680424,3.036,gazetteer
+TX,spur,33.476582,-100.850215,1.603,gazetteer
+TX,stamford,33.046193,-99.597021,5.961,gazetteer
+TX,stanton,32.131695,-101.792457,1.989,gazetteer
+TX,stephenville,32.214544,-98.219885,11.965,gazetteer
+TX,sterling,31.839175,-100.985878,0.979,gazetteer
+TX,stockdale,29.235974,-97.963888,1.688,gazetteer
+TX,stratford,36.337568,-102.076030,2.308,gazetteer
+TX,sudan,34.066414,-102.524194,1.023,gazetteer
+TX,sulphur springs,33.143108,-95.614702,20.540,gazetteer
+TX,sweetwater,32.469389,-100.408651,11.066,gazetteer
+TX,teague,31.629487,-96.280818,5.051,gazetteer
+TX,temple,31.104936,-97.388512,73.041,gazetteer
+TX,tenaha,31.943709,-94.245706,3.744,gazetteer
+TX,terrell,32.725827,-96.298003,33.201,gazetteer
+TX,texarkana,33.449204,-94.085008,31.991,gazetteer
+TX,texline,36.376494,-103.018876,1.016,gazetteer
+TX,three rivers,28.466853,-98.177947,1.463,gazetteer
+TX,tilden,28.459855,-98.548677,0.348,gazetteer
+TX,timpson,31.906912,-94.397056,2.512,gazetteer
+TX,trenton,33.426257,-96.344594,1.873,gazetteer
+TX,trinity,30.944452,-95.373563,3.791,gazetteer
+TX,troy,31.193982,-97.300358,4.654,gazetteer
+TX,tulia,34.537864,-101.774434,3.557,gazetteer
+TX,tuscola,32.211560,-99.798256,0.854,gazetteer
+TX,tye,32.452218,-99.866537,4.801,gazetteer
+TX,uvalde,29.215184,-99.777215,7.686,gazetteer
+TX,van horn,31.040672,-104.834154,2.838,gazetteer
+TX,vega,35.245302,-102.429247,1.338,gazetteer
+TX,vernon,34.147664,-99.300427,7.890,gazetteer
+TX,vidor,30.128139,-93.991733,12.015,gazetteer
+TX,von ormy,29.277391,-98.657373,1.891,gazetteer
+TX,waco,31.557994,-97.189750,91.005,gazetteer
+TX,wall,31.374346,-100.303660,,nominatim
+TX,waxahachie,32.402480,-96.844493,49.757,gazetteer
+TX,weatherford,32.753190,-97.771944,27.793,gazetteer
+TX,weslaco,26.160549,-97.987654,16.917,gazetteer
+TX,white deer,35.433397,-101.175846,1.740,gazetteer
+TX,whitesboro,33.659580,-96.903694,3.341,gazetteer
+TX,whitney,31.952447,-97.319770,1.860,gazetteer
+TX,wichita falls,33.906654,-98.525848,72.198,gazetteer
+TX,wickett,31.567325,-103.005948,0.705,gazetteer
+TX,wilmer,32.599015,-96.681585,12.144,gazetteer
+TX,winfield,33.165434,-95.111225,0.777,gazetteer
+TX,wink,31.754497,-103.154117,1.167,gazetteer
+TX,winnie,29.816716,-94.380673,3.955,gazetteer
+TX,winters,31.949127,-99.959308,2.357,gazetteer
+TX,wolfforth,33.509016,-102.005082,4.862,gazetteer
+TX,woodville,30.774433,-94.422454,3.145,gazetteer
+TX,woodway,31.498334,-97.230789,6.586,gazetteer
+TX,wylie,33.029144,-96.527041,21.164,gazetteer
+UT,american fork,40.377877,-111.795074,11.390,gazetteer
+UT,beaver,38.275872,-112.638098,6.735,gazetteer
+UT,brigham,41.505904,-112.051418,24.633,gazetteer
+UT,castle dale,39.221661,-111.022676,2.263,gazetteer
+UT,cedar,37.683818,-113.095540,36.213,gazetteer
+UT,clearfield,41.097012,-112.017920,7.696,gazetteer
+UT,corinne,41.551464,-112.125015,3.786,gazetteer
+UT,draper,40.497150,-111.864636,28.348,gazetteer
+UT,fillmore,38.964264,-112.338679,7.190,gazetteer
+UT,green river,38.993460,-110.173424,27.152,gazetteer
+UT,gunnison,39.156930,-111.813516,4.790,gazetteer
+UT,helper,39.689628,-110.859599,1.809,gazetteer
+UT,logan,41.740256,-111.841764,18.083,gazetteer
+UT,magna,40.753425,-112.108516,112.302,gazetteer
+UT,moab,38.570085,-109.547813,4.806,gazetteer
+UT,mona,39.811804,-111.841529,2.665,gazetteer
+UT,monticello,37.868534,-109.336200,3.351,gazetteer
+UT,myton,40.193265,-110.062512,1.013,gazetteer
+UT,nephi,39.704697,-111.833350,5.475,gazetteer
+UT,north salt lake,40.847116,-111.918780,8.637,gazetteer
+UT,ogden,41.228391,-111.968147,27.531,gazetteer
+UT,orem,40.298065,-111.699445,18.617,gazetteer
+UT,park,40.657328,-111.493756,22.262,gazetteer
+UT,parowan,37.832579,-112.829623,6.880,gazetteer
+UT,plymouth,41.873587,-112.146778,0.872,gazetteer
+UT,richfield,38.761311,-112.092861,6.182,gazetteer
+UT,riverton,40.517634,-111.963515,12.605,gazetteer
+UT,roosevelt,40.287727,-109.987983,7.038,gazetteer
+UT,saint george,37.077006,-113.576534,77.403,gazetteer
+UT,salina,38.938839,-111.865209,5.873,gazetteer
+UT,salt lake,40.776928,-111.930991,110.891,gazetteer
+UT,santaquin,39.969893,-111.794431,10.548,gazetteer
+UT,scipio,39.249080,-112.104411,1.037,gazetteer
+UT,snowville,41.972822,-112.716407,1.553,gazetteer
+UT,springville,40.164273,-111.619525,14.475,gazetteer
+UT,tooele,40.539396,-112.307843,24.114,gazetteer
+UT,tremonton,41.718352,-112.187837,8.324,gazetteer
+UT,vernal,40.451701,-109.538007,4.623,gazetteer
+UT,washington,37.126676,-113.487759,36.125,gazetteer
+UT,wellington,39.535860,-110.734374,5.113,gazetteer
+UT,wellsville,41.623416,-111.942094,7.307,gazetteer
+UT,wendover,40.724025,-114.025097,8.928,gazetteer
+UT,west jordan,40.602666,-112.001255,32.586,gazetteer
+UT,willard,41.403172,-112.042539,5.800,gazetteer
+UT,woods cross,40.873190,-111.917773,3.834,gazetteer
+VA,amelia court house,37.335858,-77.986639,3.767,gazetteer
+VA,ashland,37.760417,-77.472414,7.198,gazetteer
+VA,atkins,36.866981,-81.398577,6.180,gazetteer
+VA,austinville,36.851018,-80.914507,0.113,gazetteer
+VA,bassett,36.761517,-79.986551,3.455,gazetteer
+VA,bastian,37.153528,-81.152495,1.175,gazetteer
+VA,bealeton,38.583015,-77.778763,5.511,gazetteer
+VA,blairs,36.699268,-79.378910,3.475,gazetteer
+VA,bland,37.099492,-81.115765,2.068,gazetteer
+VA,bracey,36.581233,-78.113798,13.005,gazetteer
+VA,bristol,36.616954,-82.157564,12.871,gazetteer
+VA,broadway,38.608485,-78.801366,2.378,gazetteer
+VA,cape charles,37.249726,-76.014156,3.553,gazetteer
+VA,chantilly,38.889180,-77.442088,12.002,gazetteer
+VA,charlottesville,38.037658,-78.485381,10.245,gazetteer
+VA,chesapeake,36.679376,-76.301788,338.456,gazetteer
+VA,chester,37.352045,-77.433695,13.160,gazetteer
+VA,chesterfield,37.377793,-77.504670,,nominatim
+VA,christiansburg,37.140663,-80.404512,14.722,gazetteer
+VA,clear brook,39.256491,-78.096111,,nominatim
+VA,colonial heights,37.261685,-77.396804,7.519,gazetteer
+VA,covington,37.781060,-79.985434,5.469,gazetteer
+VA,cross junction,39.320378,-78.293338,,nominatim
+VA,culpeper,38.470292,-77.999764,7.543,gazetteer
+VA,danville,36.583334,-79.408071,42.803,gazetteer
+VA,disputanta,37.123551,-77.224856,2.756,gazetteer
+VA,doswell,37.860140,-77.464149,,nominatim
+VA,drewryville,36.735948,-77.311206,58.297,gazetteer
+VA,dublin,37.105503,-80.689700,1.350,gazetteer
+VA,duffield,36.719629,-82.795967,0.614,gazetteer
+VA,elliston,37.223009,-80.215723,1.092,gazetteer
+VA,emporia,36.696182,-77.535975,6.629,gazetteer
+VA,fairfax,38.853183,-77.299025,6.241,gazetteer
+VA,fancy gap,36.671304,-80.701083,4.048,gazetteer
+VA,franklin,36.684014,-76.941396,8.277,gazetteer
+VA,fredericksburg,38.299272,-77.486658,10.450,gazetteer
+VA,front royal,38.924952,-78.183426,10.274,gazetteer
+VA,glade spring,36.789944,-81.772253,1.216,gazetteer
+VA,gladstone,37.546809,-78.849462,,nominatim
+VA,gordonsville,38.135552,-78.187406,0.948,gazetteer
+VA,gum spring,37.775526,-77.896811,,nominatim
+VA,hampton,37.047961,-76.297293,51.461,gazetteer
+VA,harrisonburg,38.436255,-78.873303,17.336,gazetteer
+VA,henrico,37.629476,-77.518903,,nominatim
+VA,hillsville,36.761614,-80.736704,9.738,gazetteer
+VA,hopewell,37.291010,-77.298944,10.354,gazetteer
+VA,keysville,37.038989,-78.480437,1.176,gazetteer
+VA,king george,38.279436,-77.184308,10.774,gazetteer
+VA,lambsburg,36.585408,-80.761182,,nominatim
+VA,lanexa,37.423757,-76.901075,,nominatim
+VA,leesburg,39.106396,-77.559195,12.580,gazetteer
+VA,lexington,37.782332,-79.444320,2.499,gazetteer
+VA,lorton,38.698722,-77.216649,5.327,gazetteer
+VA,lynchburg,37.399016,-79.195458,48.917,gazetteer
+VA,madison heights,37.450301,-79.108210,19.172,gazetteer
+VA,manassas,38.746808,-77.482633,9.843,gazetteer
+VA,martinsville,36.683527,-79.863647,10.956,gazetteer
+VA,max meadows,36.978941,-80.961796,4.587,gazetteer
+VA,meadowview,36.763746,-81.883540,4.371,gazetteer
+VA,midlothian,37.484382,-77.649577,8.568,gazetteer
+VA,montvale,37.385171,-79.725502,2.414,gazetteer
+VA,mount crawford,38.360875,-78.941035,0.504,gazetteer
+VA,mount jackson,38.738878,-78.650918,3.810,gazetteer
+VA,new church,37.983247,-75.529065,1.892,gazetteer
+VA,newport news,37.076136,-76.521980,68.996,gazetteer
+VA,norfolk,36.923015,-76.244641,53.275,gazetteer
+VA,orange,38.247845,-78.113187,3.361,gazetteer
+VA,petersburg,37.204730,-77.392368,22.720,gazetteer
+VA,portsmouth,36.859339,-76.356973,33.301,gazetteer
+VA,pound,37.126086,-82.607340,2.605,gazetteer
+VA,powhatan,37.542121,-77.927083,2.074,gazetteer
+VA,providence forge,37.442426,-77.043958,,nominatim
+VA,quinton,37.532789,-77.115445,,nominatim
+VA,raphine,37.937355,-79.232810,,nominatim
+VA,richmond,37.531399,-77.476009,59.925,gazetteer
+VA,ridgeway,36.578174,-79.858290,0.956,gazetteer
+VA,roanoke,37.278458,-79.958174,42.521,gazetteer
+VA,rockville,37.725978,-77.678324,,nominatim
+VA,rocky mount,37.004398,-79.884762,6.829,gazetteer
+VA,rosedale,36.959278,-81.931235,,nominatim
+VA,ruckersville,38.228054,-78.377478,2.757,gazetteer
+VA,rural retreat,36.905132,-81.277250,2.276,gazetteer
+VA,rustburg,37.272189,-79.100105,12.510,gazetteer
+VA,ruther glen,37.940875,-77.461865,,nominatim
+VA,salem,37.285333,-80.055241,14.517,gazetteer
+VA,sandston,37.513062,-77.313008,9.865,gazetteer
+VA,skippers,36.611817,-77.546646,,nominatim
+VA,south boston,36.711825,-78.913354,13.062,gazetteer
+VA,south hill,36.725662,-78.128886,9.856,gazetteer
+VA,springfield,38.781571,-77.183921,7.845,gazetteer
+VA,staunton,38.157978,-79.061876,19.920,gazetteer
+VA,sterling,39.004733,-77.405368,5.454,gazetteer
+VA,stony creek,36.948010,-77.400067,0.576,gazetteer
+VA,suffolk,36.697157,-76.634781,399.167,gazetteer
+VA,toms brook,38.946542,-78.440046,0.126,gazetteer
+VA,townsend,37.184981,-75.958473,,nominatim
+VA,troutville,37.416654,-79.878096,0.692,gazetteer
+VA,troy,37.950974,-78.246393,,nominatim
+VA,virginia beach,36.779525,-76.029142,244.720,gazetteer
+VA,warfield,36.895984,-77.818997,2.152,gazetteer
+VA,warrenton,38.717817,-77.797316,4.380,gazetteer
+VA,warsaw,37.960351,-76.760950,3.025,gazetteer
+VA,waynesboro,38.067157,-78.901420,14.970,gazetteer
+VA,winchester,39.173869,-78.176356,9.193,gazetteer
+VA,woodford,38.113189,-77.408871,,nominatim
+VA,wytheville,36.953385,-81.088438,14.489,gazetteer
+VT,alburgh,44.976728,-73.302570,0.638,gazetteer
+VT,bellows falls,43.134554,-72.459088,1.359,gazetteer
+VT,brattleboro,42.861623,-72.559216,4.200,gazetteer
+VT,derby,44.951696,-72.136303,48.983,gazetteer
+VT,fair haven,43.592783,-73.268898,2.694,gazetteer
+VT,ferrisburgh,44.203133,-73.279196,47.483,gazetteer
+VT,montpelier,44.266448,-72.571524,10.057,gazetteer
+VT,rutland,43.609670,-72.977788,7.553,gazetteer
+VT,saint albans,44.811538,-73.084462,1.955,gazetteer
+VT,saint johnsbury,44.430445,-72.008582,12.821,gazetteer
+VT,springfield,43.296641,-72.481870,3.342,gazetteer
+VT,swanton,44.924538,-73.119353,0.762,gazetteer
+VT,wells river,44.156476,-72.067979,1.890,gazetteer
+WA,arlington,48.170372,-122.144553,9.970,gazetteer
+WA,bellingham,48.753442,-122.470179,28.198,gazetteer
+WA,blaine,48.987190,-122.748770,5.586,gazetteer
+WA,castle rock,46.271858,-122.903925,2.095,gazetteer
+WA,chehalis,46.664176,-122.965425,5.807,gazetteer
+WA,ellensburg,47.000124,-120.549540,8.677,gazetteer
+WA,federal way,47.311596,-122.337757,22.315,gazetteer
+WA,ferndale,48.853366,-122.590232,7.201,gazetteer
+WA,george,47.083149,-119.861683,1.378,gazetteer
+WA,granger,46.345295,-120.192673,1.728,gazetteer
+WA,kalama,46.017142,-122.841937,3.602,gazetteer
+WA,kent,47.387970,-122.212727,33.833,gazetteer
+WA,longview,46.145707,-122.964299,14.801,gazetteer
+WA,marysville,48.080214,-122.154312,20.753,gazetteer
+WA,moses lake,47.127850,-119.276384,18.136,gazetteer
+WA,north bend,47.487967,-121.768786,4.348,gazetteer
+WA,olympia,47.040604,-122.895000,18.221,gazetteer
+WA,omak,48.422338,-119.530623,3.767,gazetteer
+WA,pasco,46.266113,-119.121426,38.963,gazetteer
+WA,prosser,46.209022,-119.767753,5.168,gazetteer
+WA,ritzville,47.123041,-118.375332,2.207,gazetteer
+WA,rock island,47.373167,-120.142076,1.127,gazetteer
+WA,seattle,47.619335,-122.351538,84.000,gazetteer
+WA,spokane,47.666935,-117.433322,68.760,gazetteer
+WA,sprague,47.304889,-117.971290,1.052,gazetteer
+WA,sumner,47.227215,-122.236264,7.554,gazetteer
+WA,sunnyside,46.315712,-120.005762,7.552,gazetteer
+WA,tacoma,47.252199,-122.459832,49.722,gazetteer
+WA,thorp,47.065483,-120.670837,1.221,gazetteer
+WA,toledo,46.444721,-122.852230,0.394,gazetteer
+WA,toppenish,46.380242,-120.312583,2.173,gazetteer
+WA,tumwater,46.989463,-122.917277,17.744,gazetteer
+WA,wapato,46.443632,-120.421507,1.156,gazetteer
+WA,wenatchee,47.435985,-120.329266,10.639,gazetteer
+WA,yakima,46.590938,-120.549400,28.085,gazetteer
+WI,abbotsford,44.943486,-90.317339,2.964,gazetteer
+WI,adams,43.955240,-89.816548,2.945,gazetteer
+WI,altoona,44.799963,-91.439585,5.155,gazetteer
+WI,amery,45.304590,-92.363356,3.108,gazetteer
+WI,antigo,45.141269,-89.155225,6.455,gazetteer
+WI,appleton,44.278873,-88.388284,25.422,gazetteer
+WI,arcadia,44.248575,-91.491545,3.276,gazetteer
+WI,ashland,46.581760,-90.871898,13.365,gazetteer
+WI,baldwin,44.954482,-92.371588,3.252,gazetteer
+WI,baraboo,43.468072,-89.738387,7.559,gazetteer
+WI,barneveld,43.012213,-89.898168,2.099,gazetteer
+WI,barron,45.402192,-91.844350,2.912,gazetteer
+WI,bear creek,44.531318,-88.727536,0.922,gazetteer
+WI,beaver dam,43.468105,-88.830900,7.424,gazetteer
+WI,belgium,43.501807,-87.847551,2.149,gazetteer
+WI,belleville,42.864018,-89.539616,1.589,gazetteer
+WI,belmont,42.737670,-90.334326,0.855,gazetteer
+WI,beloit,42.523506,-89.017660,17.370,gazetteer
+WI,berlin,43.969729,-88.950033,5.918,gazetteer
+WI,big bend,42.883895,-88.203596,3.251,gazetteer
+WI,black earth,43.134619,-89.747354,0.844,gazetteer
+WI,black river falls,44.298452,-90.842787,4.185,gazetteer
+WI,blair,44.327131,-91.299402,4.298,gazetteer
+WI,bloomer,45.102828,-91.491540,2.912,gazetteer
+WI,bonduel,44.737994,-88.451350,2.262,gazetteer
+WI,boscobel,43.147132,-90.705141,3.244,gazetteer
+WI,brillion,44.173510,-88.067823,3.090,gazetteer
+WI,bristol,42.532323,-88.009098,32.700,gazetteer
+WI,brodhead,42.616836,-89.375604,1.795,gazetteer
+WI,brownsville,43.614608,-88.495215,0.613,gazetteer
+WI,burlington,42.675249,-88.271871,7.724,gazetteer
+WI,butler,43.108448,-88.072232,0.782,gazetteer
+WI,cadott,44.949802,-91.153760,3.402,gazetteer
+WI,cameron,45.403592,-91.739750,2.588,gazetteer
+WI,camp douglas,43.919721,-90.269703,1.005,gazetteer
+WI,cedar grove,43.568247,-87.822969,2.389,gazetteer
+WI,chilton,44.030188,-88.161667,4.040,gazetteer
+WI,chippewa falls,44.934653,-91.389165,11.370,gazetteer
+WI,clintonville,44.622120,-88.751714,4.441,gazetteer
+WI,colgate,43.192830,-88.206774,,nominatim
+WI,coloma,44.038651,-89.531148,1.486,gazetteer
+WI,columbus,43.336805,-89.029988,4.539,gazetteer
+WI,combined locks,44.261995,-88.309534,1.715,gazetteer
+WI,cottage grove,43.092222,-89.205337,4.690,gazetteer
+WI,crivitz,45.233350,-88.006947,1.621,gazetteer
+WI,cumberland,45.536073,-92.024753,4.156,gazetteer
+WI,curtiss,44.952767,-90.439585,0.686,gazetteer
+WI,darien,42.599001,-88.714273,1.517,gazetteer
+WI,darlington,42.676355,-90.120520,1.695,gazetteer
+WI,de forest,43.227335,-89.345702,9.418,gazetteer
+WI,de pere,44.430990,-88.079936,11.956,gazetteer
+WI,denmark,44.349336,-87.831198,1.972,gazetteer
+WI,dodgeville,42.966011,-90.129717,4.060,gazetteer
+WI,durand,44.622405,-91.960308,1.748,gazetteer
+WI,east troy,42.785184,-88.395573,4.571,gazetteer
+WI,eau claire,44.818343,-91.494769,34.331,gazetteer
+WI,edgar,44.922851,-89.962611,1.808,gazetteer
+WI,edgerton,42.838947,-89.069571,4.159,gazetteer
+WI,elkhorn,42.671601,-88.536256,8.162,gazetteer
+WI,endeavor,43.714386,-89.469166,0.631,gazetteer
+WI,fennimore,42.979388,-90.649170,1.731,gazetteer
+WI,fond du lac,43.772182,-88.440264,19.237,gazetteer
+WI,fort atkinson,42.923982,-88.845488,5.847,gazetteer
+WI,fox lake,43.561568,-88.914752,1.646,gazetteer
+WI,francis creek,44.200532,-87.720911,1.136,gazetteer
+WI,franksville,42.760019,-87.913413,,nominatim
+WI,fremont,44.259933,-88.870137,1.064,gazetteer
+WI,friendship,43.971746,-89.820016,0.900,gazetteer
+WI,green bay,44.521542,-87.986568,45.479,gazetteer
+WI,hartford,43.322467,-88.377737,8.980,gazetteer
+WI,hartland,43.102352,-88.335595,5.460,gazetteer
+WI,hayward,46.006588,-91.489684,3.727,gazetteer
+WI,hixton,44.383081,-91.014800,1.141,gazetteer
+WI,holmen,43.970767,-91.265783,7.643,gazetteer
+WI,horicon,43.445001,-88.640328,3.502,gazetteer
+WI,hortonville,44.335766,-88.636599,3.392,gazetteer
+WI,hudson,44.963882,-92.730253,6.825,gazetteer
+WI,janesville,42.684698,-89.013170,34.642,gazetteer
+WI,jefferson,43.003955,-88.808473,5.832,gazetteer
+WI,johnson creek,43.079053,-88.771069,3.028,gazetteer
+WI,kaukauna,44.277748,-88.265130,8.234,gazetteer
+WI,kenosha,42.587526,-87.879996,29.066,gazetteer
+WI,kewaskum,43.518028,-88.231528,2.482,gazetteer
+WI,kieler,42.582306,-90.605183,0.840,gazetteer
+WI,la crosse,43.824685,-91.224616,21.709,gazetteer
+WI,ladysmith,45.460974,-91.097573,4.226,gazetteer
+WI,lake mills,43.077639,-88.906411,4.182,gazetteer
+WI,larsen,44.191650,-88.623999,,nominatim
+WI,lena,44.953037,-88.047325,1.063,gazetteer
+WI,little chute,44.291128,-88.320399,6.452,gazetteer
+WI,lomira,43.594248,-88.443216,2.196,gazetteer
+WI,luxemburg,44.544662,-87.706567,2.512,gazetteer
+WI,lyndon station,43.708788,-89.893654,2.113,gazetteer
+WI,madison,43.087815,-89.429856,83.617,gazetteer
+WI,manitowoc,44.097981,-87.678945,17.949,gazetteer
+WI,maribel,44.278597,-87.802126,1.166,gazetteer
+WI,marinette,45.086794,-87.632443,7.036,gazetteer
+WI,marshall,43.170486,-89.062647,2.143,gazetteer
+WI,marshfield,44.663291,-90.171736,13.801,gazetteer
+WI,mauston,43.799976,-90.079554,4.470,gazetteer
+WI,medford,45.135433,-90.343502,4.537,gazetteer
+WI,menasha,44.212338,-88.427357,6.044,gazetteer
+WI,menomonie,44.889200,-91.909570,13.774,gazetteer
+WI,merrill,45.180635,-89.700339,7.485,gazetteer
+WI,middleton,43.106959,-89.506340,9.400,gazetteer
+WI,milton,42.774675,-88.939991,4.706,gazetteer
+WI,milwaukee,43.063348,-87.966695,96.173,gazetteer
+WI,mondovi,44.570255,-91.666851,3.897,gazetteer
+WI,monroe,42.603019,-89.637626,5.759,gazetteer
+WI,mount horeb,43.005999,-89.731575,3.246,gazetteer
+WI,mukwonago,42.852988,-88.320626,8.033,gazetteer
+WI,necedah,44.022091,-90.075051,2.760,gazetteer
+WI,neenah,44.164925,-88.479628,9.592,gazetteer
+WI,neillsville,44.560316,-90.590781,2.745,gazetteer
+WI,new berlin,42.972000,-88.129168,36.426,gazetteer
+WI,new holstein,43.949222,-88.094881,2.509,gazetteer
+WI,new lisbon,43.875292,-90.162379,2.841,gazetteer
+WI,new london,44.395910,-88.738610,5.574,gazetteer
+WI,new richmond,45.124977,-92.547938,11.495,gazetteer
+WI,oak creek,42.878693,-87.898676,28.447,gazetteer
+WI,oakdale,43.962167,-90.379118,0.741,gazetteer
+WI,omro,44.038973,-88.736994,2.448,gazetteer
+WI,onalaska,43.889658,-91.204356,10.612,gazetteer
+WI,oostburg,43.624134,-87.788108,2.026,gazetteer
+WI,osceola,45.319253,-92.695792,4.060,gazetteer
+WI,oshkosh,44.023168,-88.562260,27.545,gazetteer
+WI,osseo,44.579831,-91.213829,2.058,gazetteer
+WI,park falls,45.936339,-90.444272,3.765,gazetteer
+WI,peshtigo,45.056922,-87.744077,2.913,gazetteer
+WI,pewaukee,43.066141,-88.244465,19.544,gazetteer
+WI,phillips,45.694035,-90.401420,2.659,gazetteer
+WI,plainfield,44.217499,-89.496926,1.558,gazetteer
+WI,platteville,42.727923,-90.468103,6.182,gazetteer
+WI,plover,44.462020,-89.537971,10.641,gazetteer
+WI,plymouth,43.745274,-87.965322,5.362,gazetteer
+WI,portage,43.548951,-89.465866,8.924,gazetteer
+WI,poynette,43.392165,-89.404787,2.569,gazetteer
+WI,prairie du chien,43.041618,-91.135408,5.901,gazetteer
+WI,prairie du sac,43.293928,-89.735231,1.993,gazetteer
+WI,prentice,45.541224,-90.292805,2.019,gazetteer
+WI,pulaski,44.668206,-88.234279,2.946,gazetteer
+WI,redgranite,44.053283,-89.115869,2.363,gazetteer
+WI,reedsburg,43.535051,-89.995509,6.096,gazetteer
+WI,rhinelander,45.634283,-89.429947,9.108,gazetteer
+WI,rice lake,45.481992,-91.745762,8.975,gazetteer
+WI,richfield,43.239390,-88.234017,35.915,gazetteer
+WI,richland center,43.340476,-90.383420,4.692,gazetteer
+WI,ripon,43.843560,-88.837936,5.048,gazetteer
+WI,river falls,44.860850,-92.625708,7.426,gazetteer
+WI,roberts,44.973298,-92.550082,3.017,gazetteer
+WI,saint croix falls,45.411370,-92.624694,5.002,gazetteer
+WI,saukville,43.388946,-87.943896,3.540,gazetteer
+WI,schofield,44.913348,-89.621478,2.115,gazetteer
+WI,seymour,44.514416,-88.327340,2.790,gazetteer
+WI,sheboygan,43.738713,-87.731531,16.185,gazetteer
+WI,sheboygan falls,43.729279,-87.826235,5.494,gazetteer
+WI,shullsburg,42.573323,-90.234765,1.332,gazetteer
+WI,somerset,45.125706,-92.672961,3.318,gazetteer
+WI,sparta,43.938249,-90.812705,8.003,gazetteer
+WI,spencer,44.753615,-90.298465,1.970,gazetteer
+WI,spooner,45.825917,-91.886125,4.034,gazetteer
+WI,stanley,44.959383,-90.943719,4.294,gazetteer
+WI,stevens point,44.525300,-89.550377,17.303,gazetteer
+WI,sturgeon bay,44.822676,-87.369806,9.893,gazetteer
+WI,sturtevant,42.698900,-87.901553,4.104,gazetteer
+WI,suamico,44.626729,-88.033045,36.338,gazetteer
+WI,superior,46.692119,-92.080356,36.622,gazetteer
+WI,sussex,43.134854,-88.226041,8.448,gazetteer
+WI,thorp,44.957957,-90.802185,1.480,gazetteer
+WI,tomah,43.988010,-90.501380,7.872,gazetteer
+WI,trego,45.905802,-91.831060,1.145,gazetteer
+WI,turtle lake,45.390622,-92.149832,2.880,gazetteer
+WI,two rivers,44.156137,-87.577352,6.056,gazetteer
+WI,verona,42.991265,-89.539247,8.275,gazetteer
+WI,viroqua,43.560622,-90.886155,4.519,gazetteer
+WI,watertown,43.189405,-88.728910,12.065,gazetteer
+WI,waukesha,43.009084,-88.245062,25.523,gazetteer
+WI,waupaca,44.350048,-89.070003,7.917,gazetteer
+WI,waupun,43.631547,-88.737534,4.670,gazetteer
+WI,wausau,44.961766,-89.646538,19.228,gazetteer
+WI,west bend,43.417492,-88.181685,15.565,gazetteer
+WI,west salem,43.898534,-91.087453,3.349,gazetteer
+WI,whitewater,42.837439,-88.734282,8.842,gazetteer
+WI,wilson,44.958611,-92.170494,1.706,gazetteer
+WI,windsor,43.245704,-89.281518,27.515,gazetteer
+WI,winneconne,44.111314,-88.711977,1.483,gazetteer
+WI,wisconsin dells,43.638365,-89.775760,7.838,gazetteer
+WI,wisconsin rapids,44.392923,-89.826749,13.902,gazetteer
+WI,wittenberg,44.826881,-89.166583,1.811,gazetteer
+WI,wonewoc,43.653477,-90.224242,1.117,gazetteer
+WI,woodruff,45.894436,-89.691154,1.415,gazetteer
+WV,beckley,37.773148,-81.161550,9.498,gazetteer
+WV,bruceton mills,39.659396,-79.640606,0.055,gazetteer
+WV,buckhannon,38.992734,-80.228243,2.849,gazetteer
+WV,charleston,38.348692,-81.632324,31.397,gazetteer
+WV,chester,40.612924,-80.562730,0.999,gazetteer
+WV,elkins,38.923719,-79.854260,3.695,gazetteer
+WV,ellenboro,39.270009,-81.055655,1.125,gazetteer
+WV,fairmont,39.476877,-80.149089,8.601,gazetteer
+WV,falling waters,39.563771,-77.887544,1.257,gazetteer
+WV,gassaway,38.666723,-80.770361,1.155,gazetteer
+WV,huntington,38.410651,-82.434689,16.219,gazetteer
+WV,hurricane,38.427474,-82.018082,3.714,gazetteer
+WV,inwood,39.353822,-78.055191,2.854,gazetteer
+WV,ivydale,38.310097,-81.704569,,nominatim
+WV,jane lew,39.110783,-80.408009,0.239,gazetteer
+WV,kearneysville,39.388156,-77.885552,,nominatim
+WV,martinsburg,39.457769,-77.978212,6.631,gazetteer
+WV,mineral wells,39.181198,-81.513616,1.536,gazetteer
+WV,moorefield,39.067419,-78.962411,2.666,gazetteer
+WV,morgantown,39.637487,-79.946856,10.180,gazetteer
+WV,mount nebo,39.602305,-79.707830,,nominatim
+WV,new martinsville,39.645553,-80.862670,2.673,gazetteer
+WV,nitro,38.411614,-81.807811,5.345,gazetteer
+WV,parkersburg,39.261278,-81.543350,11.782,gazetteer
+WV,richwood,38.222444,-80.537959,1.610,gazetteer
+WV,ripley,38.821616,-81.709312,3.223,gazetteer
+WV,sutton,38.667772,-80.713461,0.777,gazetteer
+WV,teays,38.441757,-81.952912,,nominatim
+WV,valley grove,40.086261,-80.577049,0.547,gazetteer
+WV,west union,39.296785,-80.776020,0.360,gazetteer
+WY,alpine,43.160393,-111.014752,1.011,gazetteer
+WY,buffalo,44.338545,-106.715344,4.540,gazetteer
+WY,burns,41.190871,-104.359035,3.052,gazetteer
+WY,casper,42.842120,-106.321282,26.753,gazetteer
+WY,cheyenne,41.128702,-104.790778,36.474,gazetteer
+WY,cokeville,42.079237,-110.951898,1.277,gazetteer
+WY,douglas,42.754773,-105.397802,6.598,gazetteer
+WY,evanston,41.260088,-110.963739,10.265,gazetteer
+WY,evansville,42.875985,-106.267750,3.927,gazetteer
+WY,fort bridger,41.318335,-110.389387,1.991,gazetteer
+WY,gillette,44.272580,-105.498936,23.192,gazetteer
+WY,green river,41.512922,-109.470796,13.808,gazetteer
+WY,laramie,41.305955,-105.608637,18.495,gazetteer
+WY,little america,41.549363,-109.884876,2.709,gazetteer
+WY,lovell,44.835801,-108.391889,1.102,gazetteer
+WY,lusk,42.761259,-104.458403,2.068,gazetteer
+WY,lyman,41.327540,-110.297449,1.572,gazetteer
+WY,midwest,43.410768,-106.277289,0.485,gazetteer
+WY,mills,42.849882,-106.390830,5.093,gazetteer
+WY,moorcroft,44.264483,-104.947564,1.263,gazetteer
+WY,newcastle,43.850271,-104.196487,2.561,gazetteer
+WY,pine bluffs,41.180212,-104.074782,3.974,gazetteer
+WY,rawlins,41.785130,-107.224653,8.248,gazetteer
+WY,riverton,43.026256,-108.381303,10.358,gazetteer
+WY,rock springs,41.594705,-109.220921,19.752,gazetteer
+WY,sheridan,44.796219,-106.964166,12.717,gazetteer
+WY,sinclair,41.776084,-107.119940,2.431,gazetteer
+WY,thayne,42.919886,-110.995255,1.709,gazetteer
+WY,thermopolis,43.647615,-108.214538,2.388,gazetteer
+WY,torrington,42.065050,-104.173528,3.788,gazetteer
+WY,wamsutter,41.667977,-107.979142,1.627,gazetteer
+WY,wheatland,42.051706,-104.959472,4.111,gazetteer
+WY,worland,44.020402,-107.961653,4.588,gazetteer
+WY,wright,43.749153,-105.494834,3.039,gazetteer
