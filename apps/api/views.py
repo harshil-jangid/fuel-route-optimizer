@@ -3,6 +3,8 @@ from urllib.parse import urlencode
 
 from django.conf import settings
 from django.db import DatabaseError, connection
+from django.http import HttpResponse
+from django.shortcuts import render
 from django.urls import reverse
 from rest_framework import status
 from rest_framework.request import Request
@@ -10,7 +12,11 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 
 from apps.api.errors import PROBLEM_CONTENT_TYPE
-from apps.api.serializers import RoutePlanQuerySerializer, serialize_route_plan
+from apps.api.serializers import (
+    RoutePlanQuerySerializer,
+    build_geojson_feature_collection,
+    serialize_route_plan,
+)
 from apps.planner.container import get_route_plan_service, get_station_index
 from apps.planner.domain import Vehicle
 from apps.planner.service import PlanRequest
@@ -52,7 +58,7 @@ def build_map_url(request: Request, validated: dict[str, Any]) -> str:
     if validated["start_fuel_gallons"] > 0:
         params["start_fuel_gallons"] = f"{validated['start_fuel_gallons']:g}"
 
-    base_url = request.build_absolute_uri(f"{reverse('route-plan')}/map")
+    base_url = request.build_absolute_uri(reverse("route-plan-map"))
     return f"{base_url}?{urlencode(params)}"
 
 
@@ -63,6 +69,25 @@ class RoutePlanView(APIView):
         payload = serialize_route_plan(result, map_url=build_map_url(request, validated))
         headers = {"X-Cache": "HIT" if result.cache_hit else "MISS"}
         return Response(payload, status=status.HTTP_200_OK, headers=headers)
+
+
+class RoutePlanMapView(APIView):
+    def get(self, request: Request) -> HttpResponse:
+        plan_request, _ = parse_plan_request(request)
+        result = get_route_plan_service().plan(plan_request)
+        plan = result.plan
+        geojson = build_geojson_feature_collection(plan)
+        payload = serialize_route_plan(result, map_url=request.build_absolute_uri())
+        response = render(
+            request,
+            "api/map.html",
+            {
+                "plan": payload,
+                "geojson": geojson,
+            },
+        )
+        response["X-Cache"] = "HIT" if result.cache_hit else "MISS"
+        return response
 
 
 class HealthView(APIView):

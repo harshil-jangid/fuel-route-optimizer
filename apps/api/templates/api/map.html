@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ plan.start.label }} → {{ plan.finish.label }} · Fuel Route Optimizer</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #0f172a;
+      background: #f8fafc;
+      height: 100vh;
+      display: grid;
+      grid-template-columns: 360px 1fr;
+    }
+    .sidebar {
+      background: #ffffff;
+      border-right: 1px solid #e2e8f0;
+      padding: 20px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .header h1 {
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #0f172a;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #f1f5f9;
+      color: #334155;
+    }
+    .badge.cost { background: #dcfce7; color: #166534; }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .metric {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .metric .label { font-size: 11px; color: #64748b; text-transform: uppercase; letter-spacing: 0.04em; }
+    .metric .value { font-size: 18px; font-weight: 700; margin-top: 2px; color: #0f172a; }
+    .stops-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #64748b;
+    }
+    .stop-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .stop-card {
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 11px 12px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .stop-card:hover { border-color: #2563eb; background: #eff6ff; }
+    .stop-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .stop-name { font-size: 13px; font-weight: 700; color: #0f172a; }
+    .stop-cost { font-size: 13px; font-weight: 700; color: #15803d; white-space: nowrap; }
+    .stop-sub { font-size: 12px; color: #475569; margin-top: 3px; }
+    .stop-meta { font-size: 11px; color: #64748b; margin-top: 4px; }
+    .empty { font-size: 13px; color: #64748b; padding: 12px; background: #f8fafc; border-radius: 8px; }
+    #map { width: 100%; height: 100%; }
+    .pin {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.35);
+    }
+    .pin.start { background: #16a34a; }
+    .pin.finish { background: #dc2626; }
+    .pin.stop { background: #2563eb; }
+    @media (max-width: 820px) {
+      body { grid-template-columns: 1fr; grid-template-rows: 45vh 55vh; }
+      .sidebar { border-right: none; border-bottom: 1px solid #e2e8f0; }
+    }
+  </style>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="header">
+      <h1>{{ plan.start.label }} → {{ plan.finish.label }}</h1>
+      <div class="badges">
+        <span class="badge cost">Total: ${{ plan.summary.total_fuel_cost }}</span>
+        <span class="badge">{{ plan.meta.strategy }}</span>
+        <span class="badge">{{ plan.meta.route_preference }}</span>
+        <span class="badge">cache: {{ plan.meta.cache }}</span>
+      </div>
+    </div>
+
+    <div class="metrics">
+      <div class="metric">
+        <div class="label">Distance</div>
+        <div class="value">{{ plan.route.distance_miles }} mi</div>
+      </div>
+      <div class="metric">
+        <div class="label">Duration</div>
+        <div class="value">{{ plan.route.duration_hours }} h</div>
+      </div>
+      <div class="metric">
+        <div class="label">Fuel Bought</div>
+        <div class="value">{{ plan.summary.gallons_bought }} gal</div>
+      </div>
+      <div class="metric">
+        <div class="label">Fuel Stops</div>
+        <div class="value">{{ plan.summary.stops_count }}</div>
+      </div>
+    </div>
+
+    <div class="stops-title">Fuel Stops</div>
+    <div class="stop-list">
+      {% if plan.fuel_stops %}
+        {% for stop in plan.fuel_stops %}
+          <div class="stop-card" data-stop-seq="{{ stop.sequence }}">
+            <div class="stop-top">
+              <span class="stop-name">#{{ stop.sequence }} · {{ stop.name }}</span>
+              <span class="stop-cost">${{ stop.cost }}</span>
+            </div>
+            <div class="stop-sub">{{ stop.address }} · {{ stop.city }}, {{ stop.state }}</div>
+            <div class="stop-meta">
+              Mile {{ stop.mile_marker }} · {{ stop.gallons }} gal @ ${{ stop.price_per_gallon }}/gal
+            </div>
+          </div>
+        {% endfor %}
+      {% else %}
+        <div class="empty">No fuel stops required for this trip.</div>
+      {% endif %}
+    </div>
+  </aside>
+
+  <main id="map"></main>
+
+  {{ geojson|json_script:"route-plan-data" }}
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script>
+    (function () {
+      const dataEl = document.getElementById("route-plan-data");
+      const geojson = JSON.parse(dataEl.textContent);
+      const map = L.map("map");
+
+      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 18,
+        attribution: "&copy; OpenStreetMap contributors"
+      }).addTo(map);
+
+      function makePin(kind, text) {
+        return L.divIcon({
+          className: "",
+          html: '<div class="pin ' + kind + '">' + text + "</div>",
+          iconSize: [28, 28],
+          iconAnchor: [14, 14],
+          popupAnchor: [0, -14]
+        });
+      }
+
+      function buildPopup(props) {
+        const box = document.createElement("div");
+        const title = document.createElement("strong");
+        if (props.kind === "fuel_stop") {
+          title.textContent = "#" + props.sequence + " " + props.name;
+          box.appendChild(title);
+          const lines = [
+            props.address + " — " + props.city + ", " + props.state,
+            "Mile " + props.mile_marker + " (" + props.off_route_miles + " mi off route)",
+            props.gallons + " gal @ $" + props.price_per_gallon + "/gal = $" + props.cost
+          ];
+          lines.forEach(function (line) {
+            const p = document.createElement("div");
+            p.textContent = line;
+            box.appendChild(p);
+          });
+        } else {
+          title.textContent = (props.kind === "start" ? "Start: " : "Finish: ") + props.label;
+          box.appendChild(title);
+        }
+        return box;
+      }
+
+      const stopMarkers = {};
+      const layer = L.geoJSON(geojson, {
+        style: function () {
+          return { color: "#1d4ed8", weight: 4, opacity: 0.85 };
+        },
+        pointToLayer: function (feature, latlng) {
+          const props = feature.properties || {};
+          if (props.kind === "start") {
+            return L.marker(latlng, { icon: makePin("start", "A") });
+          }
+          if (props.kind === "finish") {
+            return L.marker(latlng, { icon: makePin("finish", "B") });
+          }
+          const marker = L.marker(latlng, { icon: makePin("stop", String(props.sequence)) });
+          stopMarkers[String(props.sequence)] = marker;
+          return marker;
+        },
+        onEachFeature: function (feature, featureLayer) {
+          if (feature.geometry.type === "Point") {
+            featureLayer.bindPopup(buildPopup(feature.properties || {}));
+          }
+        }
+      }).addTo(map);
+
+      const bounds = layer.getBounds();
+      if (bounds.isValid()) {
+        map.fitBounds(bounds.pad(0.08));
+      } else {
+        map.setView([39.5, -98.35], 4);
+      }
+
+      document.querySelectorAll(".stop-card").forEach(function (card) {
+        card.addEventListener("click", function () {
+          const marker = stopMarkers[card.getAttribute("data-stop-seq")];
+          if (marker) {
+            map.panTo(marker.getLatLng());
+            marker.openPopup();
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
