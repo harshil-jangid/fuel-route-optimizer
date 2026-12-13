@@ -1,8 +1,8 @@
 # Fuel Route Optimizer
 
-Django API: given a start and finish location in the USA, returns the route, cost-optimal fuel stops (500-mile range, 10 MPG) and the total fuel cost, with one routing call per uncached request.
+Django API: given a start and finish location in the USA, returns the route, fuel stops (500-mile range, 10 MPG) and the total fuel cost, with one routing call per uncached request. Stops minimize cost by default; other strategies are selectable per request.
 
-Work in progress. The design, assumptions and API contract are in [docs/design.md](docs/design.md) and [docs/openapi.yaml](docs/openapi.yaml).
+Work in progress. Requirements, assumptions, design and plan live in [docs/](docs/README.md); the API contract is [docs/openapi.yaml](docs/openapi.yaml).
 
 ## Quick start
 
@@ -17,5 +17,6 @@ curl localhost:8000/healthz
 ## Development
 
 ```bash
-make check   # ruff, mypy, pytest
+make check      # ruff, mypy, pytest
+make docs-zip   # dist/fuel-route-optimizer-docs.zip for sharing the docs
 ```
