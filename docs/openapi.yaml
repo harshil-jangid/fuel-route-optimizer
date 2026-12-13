@@ -1,0 +1,337 @@
+openapi: 3.1.0
+info:
+  title: Fuel Route Planner API
+  version: 1.0.0
+  description: >
+    Plans a US truck route and the cheapest fuel stops for a vehicle with a
+    500-mile range at 10 miles per gallon.
+servers:
+  - url: http://localhost:8000
+paths:
+  /api/v1/route-plan:
+    get:
+      operationId: getRoutePlan
+      summary: Plan a route with cost-optimal fuel stops
+      parameters:
+        - $ref: '#/components/parameters/Start'
+        - $ref: '#/components/parameters/Finish'
+        - name: start_fuel_gallons
+          in: query
+          required: false
+          description: >
+            Fuel in the tank at the start. Defaults to 0: the truck leaves empty
+            and buys its first fuel at the cheapest station near the start.
+          schema:
+            type: number
+            minimum: 0
+            maximum: 50
+            default: 0
+      responses:
+        '200':
+          description: Route, fuel stops and total cost
+          headers:
+            X-Cache:
+              description: HIT when the plan came from the cache, MISS otherwise
+              schema:
+                type: string
+                enum: [HIT, MISS]
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RoutePlan'
+              examples:
+                chicagoToDallas:
+                  $ref: '#/components/examples/ChicagoToDallas'
+        '400':
+          $ref: '#/components/responses/Problem'
+        '422':
+          $ref: '#/components/responses/Problem'
+        '429':
+          $ref: '#/components/responses/Problem'
+        '503':
+          $ref: '#/components/responses/Problem'
+  /api/v1/route-plan/map:
+    get:
+      operationId: getRoutePlanMap
+      summary: HTML map of the same plan
+      description: Reads the cached plan for the same inputs; makes no routing call on a cache hit.
+      parameters:
+        - $ref: '#/components/parameters/Start'
+        - $ref: '#/components/parameters/Finish'
+      responses:
+        '200':
+          description: Leaflet page with the route line and a marker per stop
+          content:
+            text/html:
+              schema:
+                type: string
+        '422':
+          $ref: '#/components/responses/Problem'
+  /healthz:
+    get:
+      operationId: health
+      summary: Liveness and readiness
+      responses:
+        '200':
+          description: Database reachable and station index loaded
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [status, stations_indexed, data_checksum]
+                properties:
+                  status:
+                    type: string
+                    enum: [ok]
+                  stations_indexed:
+                    type: integer
+                  data_checksum:
+                    type: string
+components:
+  parameters:
+    Start:
+      name: start
+      in: query
+      required: true
+      description: '"City, ST", a US street address, or "lat,lng".'
+      schema:
+        type: string
+        minLength: 2
+        maxLength: 200
+      examples:
+        city:
+          value: Chicago, IL
+        coordinates:
+          value: 41.8781,-87.6298
+    Finish:
+      name: finish
+      in: query
+      required: true
+      description: '"City, ST", a US street address, or "lat,lng".'
+      schema:
+        type: string
+        minLength: 2
+        maxLength: 200
+      examples:
+        city:
+          value: Dallas, TX
+  responses:
+    Problem:
+      description: Error in RFC 9457 problem details format
+      content:
+        application/problem+json:
+          schema:
+            $ref: '#/components/schemas/Problem'
+  schemas:
+    Point:
+      type: object
+      required: [lat, lng]
+      properties:
+        lat:
+          type: number
+          format: double
+        lng:
+          type: number
+          format: double
+    Place:
+      type: object
+      required: [query, label, point]
+      properties:
+        query:
+          type: string
+        label:
+          type: string
+        point:
+          $ref: '#/components/schemas/Point'
+    LineString:
+      type: object
+      required: [type, coordinates]
+      properties:
+        type:
+          type: string
+          const: LineString
+        coordinates:
+          type: array
+          description: '[lng, lat] pairs, simplified to about 100 m'
+          items:
+            type: array
+            minItems: 2
+            maxItems: 2
+            items:
+              type: number
+    Route:
+      type: object
+      required: [distance_miles, duration_hours, geometry]
+      properties:
+        distance_miles:
+          type: number
+        duration_hours:
+          type: number
+        geometry:
+          $ref: '#/components/schemas/LineString'
+    FuelStop:
+      type: object
+      required:
+        [sequence, truck_stop_id, name, address, city, state, point, mile_marker,
+         off_route_miles, price_per_gallon, gallons, cost]
+      properties:
+        sequence:
+          type: integer
+          minimum: 1
+        truck_stop_id:
+          type: integer
+          description: OPIS truck stop ID
+        name:
+          type: string
+        address:
+          type: string
+        city:
+          type: string
+        state:
+          type: string
+          pattern: '^[A-Z]{2}$'
+        point:
+          $ref: '#/components/schemas/Point'
+        mile_marker:
+          type: number
+          description: Miles from the start along the route
+        off_route_miles:
+          type: number
+        price_per_gallon:
+          type: string
+          description: USD, 3 decimals
+          examples: ['3.059']
+        gallons:
+          type: string
+          description: Gallons bought here, 3 decimals
+          examples: ['43.120']
+        cost:
+          type: string
+          description: USD, 2 decimals
+          examples: ['131.90']
+    Summary:
+      type: object
+      required:
+        [total_fuel_cost, gallons_bought, gallons_used, stops_count, mpg, range_miles,
+         start_fuel_gallons]
+      properties:
+        total_fuel_cost:
+          type: string
+          description: USD, sum of stop costs
+        gallons_bought:
+          type: string
+        gallons_used:
+          type: string
+          description: Route distance divided by mpg
+        stops_count:
+          type: integer
+        mpg:
+          type: number
+        range_miles:
+          type: number
+        start_fuel_gallons:
+          type: number
+    Meta:
+      type: object
+      required: [cache, routing_calls, routing_provider, data_checksum, took_ms]
+      properties:
+        cache:
+          type: string
+          enum: [hit, miss]
+        routing_calls:
+          type: integer
+          minimum: 0
+          maximum: 3
+        routing_provider:
+          type: string
+          examples: [openrouteservice]
+        data_checksum:
+          type: string
+        took_ms:
+          type: integer
+    RoutePlan:
+      type: object
+      required: [start, finish, route, fuel_stops, summary, map_url, meta]
+      properties:
+        start:
+          $ref: '#/components/schemas/Place'
+        finish:
+          $ref: '#/components/schemas/Place'
+        route:
+          $ref: '#/components/schemas/Route'
+        fuel_stops:
+          type: array
+          items:
+            $ref: '#/components/schemas/FuelStop'
+        summary:
+          $ref: '#/components/schemas/Summary'
+        map_url:
+          type: string
+          format: uri
+        meta:
+          $ref: '#/components/schemas/Meta'
+    Problem:
+      type: object
+      required: [type, title, status]
+      properties:
+        type:
+          type: string
+          examples: [/problems/no-feasible-plan]
+        title:
+          type: string
+        status:
+          type: integer
+        detail:
+          type: string
+        gap_start_mile:
+          type: number
+        gap_end_mile:
+          type: number
+        retry_after_seconds:
+          type: integer
+  examples:
+    ChicagoToDallas:
+      summary: Shape only; numbers are placeholders, not real results
+      value:
+        start:
+          query: Chicago, IL
+          label: Chicago, IL
+          point: {lat: 41.8781, lng: -87.6298}
+        finish:
+          query: Dallas, TX
+          label: Dallas, TX
+          point: {lat: 32.7767, lng: -96.797}
+        route:
+          distance_miles: 967.4
+          duration_hours: 14.6
+          geometry:
+            type: LineString
+            coordinates: [[-87.6298, 41.8781], [-96.797, 32.7767]]
+        fuel_stops:
+          - sequence: 1
+            truck_stop_id: 12345
+            name: EXAMPLE TRAVEL CENTER
+            address: I-44, EXIT 100
+            city: Example
+            state: MO
+            point: {lat: 37.0, lng: -93.0}
+            mile_marker: 480.5
+            off_route_miles: 1.4
+            price_per_gallon: '3.059'
+            gallons: '46.740'
+            cost: '142.98'
+        summary:
+          total_fuel_cost: '142.98'
+          gallons_bought: '96.740'
+          gallons_used: '96.740'
+          stops_count: 2
+          mpg: 10
+          range_miles: 500
+          start_fuel_gallons: 0
+        map_url: http://localhost:8000/api/v1/route-plan/map?start=Chicago%2C%20IL&finish=Dallas%2C%20TX
+        meta:
+          cache: miss
+          routing_calls: 1
+          routing_provider: openrouteservice
+          data_checksum: 3f9a2c1e
+          took_ms: 640
