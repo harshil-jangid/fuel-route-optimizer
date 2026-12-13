@@ -1,0 +1,197 @@
+{
+  "info": {
+    "name": "Fuel Route Optimizer API",
+    "description": "Postman collection for the Django Fuel Route Optimizer API (500-mile range, 10 MPG, optimal fuel stops and interactive Leaflet map).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Health Check",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/healthz",
+          "host": ["{{base_url}}"],
+          "path": ["healthz"]
+        }
+      }
+    },
+    {
+      "name": "2. Chicago to Dallas (Default Cheapest)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route-plan?start=Chicago, IL&finish=Dallas, TX",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "route-plan"],
+          "query": [
+            {"key": "start", "value": "Chicago, IL"},
+            {"key": "finish", "value": "Dallas, TX"}
+          ]
+        }
+      }
+    },
+    {
+      "name": "3. Chicago to Dallas (Fewest Stops — 0 Extra ORS Calls)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route-plan?start=Chicago, IL&finish=Dallas, TX&strategy=fewest-stops",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "route-plan"],
+          "query": [
+            {"key": "start", "value": "Chicago, IL"},
+            {"key": "finish", "value": "Dallas, TX"},
+            {"key": "strategy", "value": "fewest-stops"}
+          ]
+        }
+      }
+    },
+    {
+      "name": "4. Chicago to Dallas (Exact MILP with $10 Stop Penalty)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route-plan?start=Chicago, IL&finish=Dallas, TX&strategy=cheapest-exact&stop_penalty=10",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "route-plan"],
+          "query": [
+            {"key": "start", "value": "Chicago, IL"},
+            {"key": "finish", "value": "Dallas, TX"},
+            {"key": "strategy", "value": "cheapest-exact"},
+            {"key": "stop_penalty", "value": "10"}
+          ]
+        }
+      }
+    },
+    {
+      "name": "5. Coast-to-Coast: New York to Los Angeles",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route-plan?start=New York, NY&finish=Los Angeles, CA",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "route-plan"],
+          "query": [
+            {"key": "start", "value": "New York, NY"},
+            {"key": "finish", "value": "Los Angeles, CA"}
+          ]
+        }
+      }
+    },
+    {
+      "name": "6. Coast-to-Coast: New York to Los Angeles (Fewest Stops)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route-plan?start=New York, NY&finish=Los Angeles, CA&strategy=fewest-stops",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "route-plan"],
+          "query": [
+            {"key": "start", "value": "New York, NY"},
+            {"key": "finish", "value": "Los Angeles, CA"},
+            {"key": "strategy", "value": "fewest-stops"}
+          ]
+        }
+      }
+    },
+    {
+      "name": "7. Short Trip (<500 mi): Austin to Dallas (Empty Start)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route-plan?start=Austin, TX&finish=Dallas, TX",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "route-plan"],
+          "query": [
+            {"key": "start", "value": "Austin, TX"},
+            {"key": "finish", "value": "Dallas, TX"}
+          ]
+        }
+      }
+    },
+    {
+      "name": "8. Short Trip (<500 mi): Austin to Dallas (Full 50-gal Tank)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route-plan?start=Austin, TX&finish=Dallas, TX&start_fuel_gallons=50",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "route-plan"],
+          "query": [
+            {"key": "start", "value": "Austin, TX"},
+            {"key": "finish", "value": "Dallas, TX"},
+            {"key": "start_fuel_gallons", "value": "50"}
+          ]
+        }
+      }
+    },
+    {
+      "name": "9. ZIP Code Input (60601 to 75201)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route-plan?start=60601&finish=75201",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "route-plan"],
+          "query": [
+            {"key": "start", "value": "60601"},
+            {"key": "finish", "value": "75201"}
+          ]
+        }
+      }
+    },
+    {
+      "name": "10. Interactive Leaflet Map HTML (Chicago to Dallas)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route-plan/map?start=Chicago, IL&finish=Dallas, TX",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "route-plan", "map"],
+          "query": [
+            {"key": "start", "value": "Chicago, IL"},
+            {"key": "finish", "value": "Dallas, TX"}
+          ]
+        }
+      }
+    },
+    {
+      "name": "11. Error: Outside US — Toronto Coordinates (422)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route-plan?start=43.6532,-79.3832&finish=Chicago, IL",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "route-plan"],
+          "query": [
+            {"key": "start", "value": "43.6532,-79.3832"},
+            {"key": "finish", "value": "Chicago, IL"}
+          ]
+        }
+      }
+    },
+    {
+      "name": "12. Error: Unknown Strategy (400)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route-plan?start=Chicago, IL&finish=Dallas, TX&strategy=unknown",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "route-plan"],
+          "query": [
+            {"key": "start", "value": "Chicago, IL"},
+            {"key": "finish", "value": "Dallas, TX"},
+            {"key": "strategy", "value": "unknown"}
+          ]
+        }
+      }
+    }
+  ]
+}

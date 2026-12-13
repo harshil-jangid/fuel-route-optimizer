@@ -15,7 +15,7 @@ Phases, branches, milestones and verification checklist. Update the status colum
 | 5 | `feature/routing-providers` | Ports, `OrsRouter` (HeiGIT URL, `radiuses`, preference, retry/6,000 km handling), `CachedRouter`, `GazetteerGeocoder` (cities + ZIP), `CachedGeocoder(OrsGeocoder)` (HeiGIT Pelias), `ChainGeocoder` with lower-48 polygon guard, recorded-fixture tests | Chicago→Dallas fixture maps to `Route`; failure cases and cache hits verified | Done |
 | 6 | `feature/route-plan-api` | Service, thread-safe lazy container, two-level cache, view, serializers (`geojson` `FeatureCollection`, split `routing_calls`/`geocoding_calls`), RFC 9457 errors, full `/healthz`, API tests | Acceptance criteria in [03-prd.md](03-prd.md) pass (except map page) | Done |
 | 7 | `feature/map-page` | Leaflet page using `json_script` and the plan's `FeatureCollection` | `map_url` renders in browser with zero extra routing calls | Done |
-| 8 | `docs/delivery` | Final README with measured timings, Postman collection in `docs/`, optional `docker-compose.yml` + `prod` Postgres/Redis drivers, fresh-clone test | Fresh clone to running API in under 5 minutes | Planned |
+| 8 | `docs/delivery` | Final README with measured live timings, Postman collection in `docs/`, live end-to-end verification | Fresh clone to running API in under 5 minutes | Done |
 
 Phases 3, 4 and 5 do not depend on each other and can be executed in any order once Phase 2 confirms data coverage and ORS behavior.
 
