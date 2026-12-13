@@ -8,6 +8,7 @@ run:
 
 seed:
 	uv run python manage.py migrate
+	uv run python manage.py import_fuel_prices
 
 test:
 	uv run pytest
