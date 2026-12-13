@@ -15,34 +15,34 @@ The code should read like a careful senior engineer wrote it: small typed functi
 - One structured log line per request: route miles, candidates, strategy, stops, cache hit, took_ms.
 - Ask before adding a dependency.
 
-## Signs of AI slop to strip before every PR
+## Pre-merge code review checklist
 
-- Comments that narrate the next line, banner comments, emoji, docstrings that start "This function".
-- One-method wrapper classes that only forward a call.
-- Unused settings, files or abstractions; placeholder tests; empty modules created "for later".
-- Broad try/except that hides errors; checks for states that cannot happen.
-- README or docs claims the code does not back up.
+- Remove redundant comments that narrate the next line, banner comments, and docstrings that only repeat a function name.
+- Avoid thin one-method wrapper classes that only forward a call without adding behavior.
+- Remove unused settings, dead code, placeholder tests and empty modules created "for later".
+- Never catch broad exceptions silently; avoid defensive checks for impossible states.
+- Confirm README and docs match actual code behavior and contracts.
 
 ## Test plan
 
 | Layer | What it proves | Tools |
 | --- | --- | --- |
-| Geometry | Haversine within 0.5% on known city pairs, densify step limit, chord conversion | pytest |
-| Strategy contract | Every registered strategy: tank never negative, no leg over range, no overfill, reaches destination, totals add up, infeasible gap raises | pytest, parametrized over `STRATEGIES` |
-| Greedy cases | Cheaper station ahead, fill-up, destination in range, equal prices, infeasible gap, empty start, full start, no station near the start | `pytest.mark.parametrize` |
-| Greedy vs exact | Same cost as `cheapest-exact` on 200 seeded random small routes | pytest |
-| Fewest stops | Never more stops than `cheapest` on the same input | pytest |
+| Geometry | Haversine within 0.5% on known city pairs, densify step limit, chord conversion, Douglas-Peucker simplification, lower-48 polygon rejects Toronto (`43.6532,-79.3832`) and Tijuana while accepting contiguous US points | pytest |
+| Strategy contract | Every registered strategy: tank never negative, no leg over range, no overfill, reaches destination, `round_cents(gallons * price) == cost`, totals add up, zero-mile trip returns `$0.00`, infeasible gap raises with reason | pytest, parametrized over `STRATEGIES` |
+| Greedy cases | Cheaper station ahead, fill-up, destination in range, equal prices, infeasible gap, empty start, full start, `start_fuel_gallons > 0` ignores start window, no station near empty start | `pytest.mark.parametrize` |
+| Greedy vs exact | `O(n)` greedy matches exact continuous MILP (`cheapest-exact`, `stop_penalty=0`) on 200 seeded random routes | pytest |
+| Fewest stops | Never more stops than `cheapest` on the same input; optimal cost among minimum-stop plans | pytest |
 | Registry | Unknown name raises `UnknownStrategy` with the valid names | pytest |
-| Station index | A station 3 miles off the route matches with the right mile marker; one 8 miles off does not; the per-city cut keeps the cheapest | pytest, synthetic route |
-| Importer | Canadian rows dropped, repeated stations averaged, second run changes nothing, whitespace trimmed | pytest-django |
-| ORS adapter | Recorded response maps to a `Route` in miles; preference is sent; timeout and 429 map to `RoutingUnavailable` | respx |
-| API | Response matches the OpenAPI schema; router called once on a miss, zero times on a hit; strategy changes the cache key; each 400 and 422 case | DRF test client, fake router |
+| Station index | Base corridor and land-area-expanded city corridor matching, `cos(lat)` bounding-box padding, mile marker scaling, zero-length route guard, duplicate mile-marker deduplication, cheapest-per-coordinate cut | pytest, synthetic route |
+| Importer | Canadian rows dropped, repeated stations averaged, second run changes nothing, whitespace trimmed, land area stored | pytest-django |
+| ORS adapter & caching | Recorded response maps to a `Route` in miles; `radiuses` and `preference` sent; timeout/502/503 retried once (never 4xx/429); 6,000 km limit maps to 422; `CachedRouter` avoids repeat ORS calls | respx |
+| API | Response matches OpenAPI schema (`geojson` `FeatureCollection`, `routing_calls`, `geocoding_calls`); router called once on route miss, zero times on plan hit or strategy switch; `map.html` uses `json_script`; each 400 and 422 case including Toronto coords | DRF test client, fake router |
 
 Targets: 85% coverage on `planner` and `stations`; `make test` under 10 seconds with no network.
 
 ## Git workflow
 
-The repository history is part of the submission, so it follows a team workflow.
+The repository history follows a standard feature-branch workflow.
 
 **Branches**
 
@@ -53,17 +53,15 @@ The repository history is part of the submission, so it follows a team workflow.
 
 1. `git switch main && git pull`
 2. `git switch -c feature/<name>`
-3. Small commits, each passing `make check`, with imperative subjects: "Add greedy fuel strategy", not "added stuff".
+3. Small, logical commits, each passing `make check`, with imperative subjects: "Add greedy fuel strategy", not "added stuff".
 4. Push and open a pull request using the template: what, why, how tested, notes for the reviewer.
 5. CI runs `make check` on the PR; it must pass.
-6. Self-review the diff for slop (list above), then merge with **Create a merge commit**, so the individual commits stay visible, and delete the branch.
+6. Self-review the diff against the checklist above, then merge with **Create a merge commit**, so individual commits stay visible, and delete the branch.
 7. Pull `main` and start the next branch.
 
 **Identity**
 
-- Commits use the personal identity set in the repository's local Git config, never a work email.
-- `gh` commands for this repository run with the personal account's token for that one command (`GH_TOKEN=$(gh auth token -u harshil-jangid) gh pr create …`), so the machine's active account is never switched.
-- No AI attribution lines in commits or PRs.
+- Commits use the repository's configured local Git identity.
 
 ## Continuous integration
 

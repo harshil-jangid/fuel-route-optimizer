@@ -14,14 +14,9 @@ The single source of truth for the fuel route optimizer: requirements, design, p
 | 06 | [Fuel strategies](06-algorithms.md) | How each strategy picks stops, why the default is optimal, edge cases |
 | 07 | [API](07-api.md) | Endpoints, parameters, example, errors; contract in [openapi.yaml](openapi.yaml) |
 | 08 | [Engineering](08-engineering.md) | Coding standards, test plan, Git workflow, CI |
-| 09 | [Delivery plan](09-delivery-plan.md) | Phases and branches, status, Loom script, submission checklist |
+| 09 | [Delivery plan](09-delivery-plan.md) | Phases, branches, status, verification checklist |
 | 10 | [Decision log](10-decisions.md) | Why each major choice was made and what was rejected |
 
 ## Status at a glance
 
-- **Deadline**: 10 PM IST Monday, Dec 14, 2026 (cutoff about 2:25 AM IST Tuesday, Dec 15)
 - **Current phase**: see the status column in [09-delivery-plan.md](09-delivery-plan.md)
-
-## Sharing
-
-`make docs-zip` writes `dist/fuel-route-optimizer-docs.zip` with this folder, for sharing outside GitHub. `dist/` is not committed.
