@@ -9,3 +9,9 @@ db.sqlite3
 .idea/
 .vscode/
 staticfiles/
+dist/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/

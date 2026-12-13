@@ -1,4 +1,4 @@
-.PHONY: install run seed test lint format check
+.PHONY: install run seed test lint format check docs-zip
 
 install:
 	uv sync
@@ -22,3 +22,9 @@ format:
 	uv run ruff format .
 
 check: lint test
+
+docs-zip:
+	mkdir -p dist
+	rm -f dist/fuel-route-optimizer-docs.zip
+	zip -qr dist/fuel-route-optimizer-docs.zip docs
+	@echo dist/fuel-route-optimizer-docs.zip
