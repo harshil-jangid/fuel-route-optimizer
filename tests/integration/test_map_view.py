@@ -73,7 +73,7 @@ def test_map_page_reads_cached_plan_with_zero_extra_routing_calls(seeded_map_db:
         assert map_resp["X-Cache"] == "HIT"
         html = map_resp.content.decode("utf-8")
         assert '<script id="route-plan-data" type="application/json">' in html
-        assert "basemaps.cartocdn.com/rastertiles/voyager" in html
+        assert "server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map" in html
         assert "FeatureCollection" in html
         assert "Chicago, IL" in html
         assert "Dallas, TX" in html
