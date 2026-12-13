@@ -58,7 +58,16 @@ Station 105, TA at I-75 exit 144-B in Bridgeport, MI, appears 6 times with the s
 
 ## Placing stations: city points
 
-The second data file is the US Census Gazetteer places file: one row per US city, town or census-designated place, with state, name, land area and one "internal point" latitude and longitude. The internal point is Census's choice of a spot inside the place's boundary, roughly its center. It is not where the truck stops are. Exact columns are confirmed when the file is added in Phase 2.
+The second data file is the 2024 US Census Gazetteer (`places` + `county subdivisions`, trimmed into `data/us_places.csv` with 46,153 lower-48 entries): one row per US city, town, township or census-designated place, with state, name, `land_area_sqmi` (`ALAND_SQMI`) and internal point latitude/longitude. The internal point is Census's choice of a spot inside the place's boundary, roughly its center.
+
+### Measured Phase 2 geocoding coverage
+
+| Source | Cities | Share |
+| --- | --- | --- |
+| 2024 US Census Gazetteer (`places` + `cousubs`, normalized + compact fallback) | 3,676 | 96.56% |
+| Nominatim fallback (unincorporated highway towns, offline one-time seed) | 131 | 3.44% |
+| Unmatched | 0 | 0.00% |
+| **Total committed in `data/city_coordinates.csv`** | **3,807** | **100.00%** (6,626 / 6,626 US stations) |
 
 ```text
                     actual truck stop, at the exit, on the highway
