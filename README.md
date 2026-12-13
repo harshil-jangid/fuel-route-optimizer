@@ -18,5 +18,4 @@ curl localhost:8000/healthz
 
 ```bash
 make check      # ruff, mypy, pytest
-make docs-zip   # dist/fuel-route-optimizer-docs.zip for sharing the docs
 ```

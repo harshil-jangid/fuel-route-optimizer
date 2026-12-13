@@ -10,16 +10,16 @@ What the supplied file holds, how it is cleaned, and how a station without coord
 | Canadian rows (AB, BC, MB, NB, NS, ON, QC, SK, YT) | 620 | Dropped at import |
 | US rows | 7,531 | |
 | Unique US stations (OPIS ID) | 6,626 | One truck stop each |
-| US station IDs listed more than once | 568, always the same address and rack | Collapsed to one station |
+| US station IDs listed more than once | 567 after exact dedup (568 raw); always same address, city, state and rack; 227 vary slightly in name | Collapsed to one station |
 | ...of which with different prices | 487; spread $0.10 median, $0.90 max | Price is the average (A8) |
 | Exact duplicate rows | 26 | Dropped |
 | Unique US city and state pairs | 3,808 after trimming and case folding | Geocode per city, not per station |
-| Cities with exactly one station | 2,244 | |
+| Cities with one station / multiple stations | 2,417 single / 1,391 multi (Phoenix: 22 stations, $3.12 spread; San Antonio: 19; Amarillo: 17; Dallas: 13) | Large metros need radius-aware corridor or exit coordinates |
 | City names with stray spaces | 976 rows | Trimmed at import |
-| Coordinates | None | Stations take their city's point |
-| Price range | $2.687 to $6.399 per gallon | Stored to 6 decimals, shown to 3 |
+| Coordinates | None | Stations take exit or city coordinates |
+| Price range | $2.68733333 to $6.399 per gallon | Stored to 6 decimals, priced and shown to 3 |
 | Prices with 8 decimals | 2,134, such as 3.00733333 | Look like averages already; kept as given |
-| DC rows | 0 | |
+| AK, HI and DC rows | 0 | All US rows are in the 48 contiguous states |
 
 ## Columns
 
@@ -51,7 +51,7 @@ Station 105, TA at I-75 exit 144-B in Bridgeport, MI, appears 6 times with the s
 ## Cleaning rules
 
 1. Trim and collapse whitespace in every field; fold case for matching city names.
-2. Drop rows outside the 50 states and DC.
+2. Drop rows outside the 48 contiguous states and DC (matches A2; AK and HI currently have 0 rows).
 3. Drop exact duplicate rows.
 4. Group by OPIS ID; average the prices; keep the first name, address and rack.
 5. Reject prices that are not positive numbers.
@@ -75,9 +75,9 @@ The second data file is the US Census Gazetteer places file: one row per US city
 - "Off the route" is measured from that point, so it measures the city, not the station.
 - Most stations sit at an exit on the highway itself, so the real detour is close to zero. The 5-mile corridor absorbs the error of the city point; it does not mean the truck drives 5 miles out.
 - Small towns are a mile or two across, so the error is small.
-- Large cities are the risk. The point for Phoenix or San Antonio can sit more than 10 miles from a station on the ring road, so the station may miss the corridor or match the wrong stretch of route. The Phase 2 coverage check measures this before anything builds on it.
-- Stations in one city share a point, so only the cheapest of them can ever be chosen; the index keeps that one.
+- Large cities are the risk: Phoenix (22 stations, $3.12 spread), San Antonio (19), Amarillo (17) and Dallas (13) span 10–15 miles from their Census internal point to ring-road interstates. To prevent dropping major-metro truck stops, city-placed stations use an effective corridor of `CORRIDOR_MILES + min(sqrt(land_area_sqmi / pi), MAX_CITY_RADIUS_MILES)` computed from the Census Gazetteer's `ALAND_SQMI` column. Small towns (~2 sq mi, radius ~0.8 mi) stay tight near 5 miles; large metros automatically absorb their footprint.
+- Stations sharing exact coordinates (same city point) are reduced to the cheapest per coordinate before planning; stations with distinct exit coordinates remain separate candidates.
 
-## Possible upgrade: exit coordinates
+## Upgrade: offline highway-exit coordinates
 
-58% of addresses carry an exit number, and OpenStreetMap tags interstate exits with their number and exact position. A one-time offline lookup could place about 4,400 stations at their real exit instead of their city's point, at no cost per request. Optional in Phase 2 if time allows; otherwise listed as a next step.
+58.3% of US addresses carry an interstate and exit number (e.g. `I-80, EXIT 73`), and OpenStreetMap tags interstate exits (`highway=motorway_junction`) with their `ref` and exact coordinates. A one-time offline lookup in Phase 2 can match highway+exit pairs into a committed seed file, giving ~4,000+ stations pinpoint highway placement with the tight 5-mile corridor and zero runtime API cost. Unmatched stations fall back to their city's Census point with the land-area corridor.
